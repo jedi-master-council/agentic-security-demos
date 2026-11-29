@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (DSN 2027 status, 29 November 2026)
+- Demos 14, 16, 52, 84 and 85 are marked green (submitted); demo 21 was already green.
+- Demo 23 remains orange pending portal submission.
+
 ### Changed (journal-first re-plan and demos 91–93, 28 November 2026)
 - Demo 59 (Foresight Delphi) Option A is now Technological Forecasting & Social Change (rolling journal); FAccT 2028 moves to Option B, CSCW to Option C.
 - Demo 63 (Policy-Coding Reliability) Option A is now Science and Engineering Ethics (rolling journal); AIED 2027 moves to Option B, FAccT 2028 stays Option C.
