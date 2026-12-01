@@ -3,6 +3,8 @@
 **Duration**: 1.5 hours | **Difficulty**: ⭐⭐⭐ | **Prerequisites**: Module 1
 **Demo directory**: `demo-03-eval-invariants/`
 
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-03-eval-invariants` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+
 ---
 
 ## 🎯 Learning Objectives
@@ -293,7 +295,7 @@ Record in your notes: baseline headline vs clean mean, verified headline vs clea
 cd demo-03-eval-invariants && python3 -m pytest tests/ -v && cd ..
 ```
 
-**What this does**: Runs all 25 tests (expect `25 passed`). Every invariant is tested both ways — it passes on the healthy fixture and fails on a mutated copy that has the defect it guards against — so a check that always passes cannot survive the suite. Notable:
+**What this does**: Runs all 28 tests (expect `28 passed`). Every invariant is tested both ways — it passes on the healthy fixture and fails on a mutated copy that has the defect it guards against — so a check that always passes cannot survive the suite. Notable:
 
 | Test | Proves |
 |------|--------|

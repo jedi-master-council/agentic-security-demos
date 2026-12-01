@@ -1,6 +1,6 @@
 # Contributing to agentic-security-demos
 
-This repository holds **93 teaching demos** (85 here and eight in separate repositories) and maintains high standards for reproducibility, scientific rigor and venue alignment.
+This repository holds **90 teaching demos** (folders `demo-01` … `demo-90`), plus three journal-first demos (91–93) that are listed for the venue plan with code in separate repositories. It maintains high standards for reproducibility, scientific rigor and venue alignment.
 
 ## 📋 Table of Contents
 - [Code of Conduct](#code-of-conduct)

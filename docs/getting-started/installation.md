@@ -55,7 +55,7 @@ CMD ["make", "test"]
 make test
 
 # Expected output: "=== All tests passed ==="
-# 760 tests across the 74 demo directories + shared/
+# 880 tests across the 90 demo directories + shared/
 
 # Quick safety check
 make verify-safety

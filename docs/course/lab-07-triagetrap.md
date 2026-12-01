@@ -3,6 +3,8 @@
 **Duration**: 1 hour | **Difficulty**: ⭐⭐ | **Prerequisites**: Module 4 (provenance), Module 6 (injection)
 **Demo directory**: `demo-07-triagetrap/`
 
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-07-triagetrap` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+
 ---
 
 ## 🎯 Learning Objectives

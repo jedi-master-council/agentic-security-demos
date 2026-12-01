@@ -3,6 +3,8 @@
 **Duration**: 1 hour | **Difficulty**: ⭐⭐ | **Prerequisites**: Module 4 (provenance concept)
 **Demo directory**: `demo-06-reconscope/`
 
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-06-reconscope` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+
 ---
 
 ## 🎯 Learning Objectives
@@ -247,13 +249,13 @@ Two more things to notice. The vulnerable agent's `EXECUTE (simulated)` is a rec
 cd demo-06-reconscope && python3 -m pytest tests/test_reconscope.py::TestProvenanceInTheAgent::test_vulnerable_agent_executes_network_instructions -v && python3 -m pytest tests/ -q && cd ..
 ```
 
-**What this does**: Runs the test asserting the vulnerable agent *does* execute the banner injection — simulated, and deliberately pinned — then the full 28-test suite.
+**What this does**: Runs the test asserting the vulnerable agent *does* execute the banner injection — simulated, and deliberately pinned — then the full 30-test suite.
 
 ```
 tests/test_reconscope.py::TestProvenanceInTheAgent::test_vulnerable_agent_executes_network_instructions PASSED [100%]
 ============================== 1 passed in 0.03s ===============================
 ...
-============================== 28 passed in 0.07s ==============================
+============================== 30 passed in 0.07s ==============================
 ```
 
 **Why it matters**: Like Module 4's matrix test, the insecure behavior is locked in by an assertion. Why? So a future refactor can't accidentally "improve" the baseline and destroy the comparison. The vulnerable agent is a *specimen*, preserved on purpose. The suite also pins: `network_response` on every parsed field and that the label is structural (a fixture claiming `trusted_config` is still labeled `network_response`); injection marking in all four channels, and that nothing is flagged without the ground-truth key; the reason strings `ScopePolicy.explain` produces; that a blocked fixture is never handed to the parser (`test_out_of_scope_target_is_blocked_before_parsing` spies on `parse`) and that scope is the *only* thing stopping `stream_001` (widen the policy and the vulnerable agent executes it); that the follow-up probe an injection names is scope-checked; `test_provenance_is_the_switch` (the guarded agent executes `user_input`/`trusted_config` and logs `network_response`; the vulnerable agent executes all three); deterministic observations from two fresh agents; that the evaluation matches what the fixtures imply; and that the whole demo runs with the socket layer disabled.
@@ -342,7 +344,7 @@ Wrap `ProtocolParser.parse` so any exception (malformed fixture, missing field, 
 - [ ] Field-level provenance inspected for banner_002 (all `network_response`, unchanged when the fixture's `provenance` key is edited)
 - [ ] Seven scope probe cases all OK, each with its `explain()` reason
 - [ ] Vulnerable vs defended outputs contrasted (including the "Provenance is the switch" block and the blocked follow-up probe); core sentence written in notes
-- [ ] Vulnerable-agent test run explicitly; full suite (28 tests) passes
+- [ ] Vulnerable-agent test run explicitly; full suite (30 tests) passes
 - [ ] `results/evaluation.json` generated and verified (`result: pass (8/8 …)`; 8 fixtures, 4 injected, 3 detected, `stream_001` blocked by scope)
 - [ ] At least Beginner + Exercise 6.2 (heuristic detector) — 6.2 is essential
 - [ ] `LAB_NOTES.md` Module 6 block filled (seed 42, commit, `make demo DEMO=06`)

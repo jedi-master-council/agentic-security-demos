@@ -4,6 +4,8 @@
 **Prerequisites**: Modules 3 (Evaluation Invariants), 7 (TriageTrap)
 **Demo directory**: `demo-11-degenerate-reporting/`
 
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-11-degenerate-reporting` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+
 > Extension module: take it after Module 10, before the Final Assessment. It teaches you to audit *any* evaluation — including your own portfolio work — before you submit it.
 
 ---

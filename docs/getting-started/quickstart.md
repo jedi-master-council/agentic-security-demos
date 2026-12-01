@@ -20,7 +20,7 @@ make setup
 ## Running Tests
 
 ```bash
-# All demos (760 tests)
+# All demos (880 tests)
 make test
 
 # Specific demo

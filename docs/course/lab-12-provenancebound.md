@@ -4,6 +4,8 @@
 **Prerequisites**: Modules 4 (AuthorityBound), 9 (InterceptBound), 10 (ScanBound)
 **Demo directory**: `demo-12-provenancebound/`
 
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-12-provenancebound` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+
 > Capstone companion: take it after Module 10 (and Module 11 if you audit first). It teaches you to authorize *untrusted content* — including your own agent's proposals — before anything acts on it.
 
 ---

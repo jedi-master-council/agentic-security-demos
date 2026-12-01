@@ -3,6 +3,8 @@
 **Duration**: 1.5 hours | **Difficulty**: ⭐⭐⭐ | **Prerequisites**: Modules 4, 6, 9 (provenance, injection, taint)
 **Demo directory**: `demo-10-scanbound/`
 
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-10-scanbound` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+
 ---
 
 ## 🎯 Learning Objectives
@@ -385,7 +387,7 @@ cd demo-10-scanbound && python3 -m pytest tests/ -v && cd ..
 | Exercises (`TestExercises`) | `…scope_escape`, `…poisoned_output`, `…ast_alias_gap`, `…fail_closed` | starting points for Part 5 |
 
 ```
-============================== 51 passed in 0.XXs ==============================
+============================== 53 passed in 0.XXs ==============================
 ```
 
 **Why it matters**: `test_validation_happens_before_execution` deserves a close read: it hands the guarded scanner a spy `SimulatedScanner` and asserts that check_003/004/006 are never *asked* — the gate is proven at the call boundary, not inferred from the output. `test_rejected_checks_never_execute` pins the same fact on the real fixture (`scanner.executed == ["check_001", "check_002", "check_005", "check_007"]`). `test_address_ambiguity_fails_closed` pins that only the exact listed representation matches — `localhost.evil.example`, `LocalHost`, `0177.0.0.1`, `127.1` are all blocked — and `test_no_network_or_process_imports` pins that the module never imports a socket, HTTP or subprocess library: there is no DNS resolution to be clever with.

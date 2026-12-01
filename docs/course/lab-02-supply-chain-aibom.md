@@ -3,6 +3,8 @@
 **Duration**: 1 hour | **Difficulty**: ⭐⭐ | **Prerequisites**: Module 0 (Module 1 recommended)
 **Demo directory**: `demo-02-supply-chain-aibom/`
 
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-02-supply-chain-aibom` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+
 ---
 
 ## 🎯 Learning Objectives
@@ -244,7 +246,7 @@ A waiver is a *lease*, not a grant — and the lease length is policy (`max_dura
 cd demo-02-supply-chain-aibom && python3 -m pytest tests/ -v && cd ..
 ```
 
-**What this does**: Runs all 17 tests (expect `17 passed`). The key ones:
+**What this does**: Runs all 20 tests (expect `20 passed`). The key ones:
 
 | Test | Proves |
 |------|--------|
@@ -349,7 +351,7 @@ Extend `Waiver.validate()`: reject waivers whose `justification` is under 20 cha
 - [ ] All four scenarios run; each ✓ Matches expected
 - [ ] Hand-trace of `drifted-002` recorded
 - [ ] Expiry boundary experiment run (expired vs in force vs too long)
-- [ ] All 17 tests pass
+- [ ] All 20 tests pass
 - [ ] CI validator exits 0 for `compliant-001` and 1 for `drifted-002`
 - [ ] At least Beginner exercise; Standard 2.3 strongly recommended
 - [ ] `LAB_NOTES.md` Module 2 block filled with reproducibility fields (seed 42, commit, `make demo DEMO=02`)

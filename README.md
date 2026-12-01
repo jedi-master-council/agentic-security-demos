@@ -4,7 +4,7 @@
 
 <h1 align="center">Agentic AI Security Demos</h1>
 <p align="center">
-  <strong>93 reproducible teaching demos for agentic AI security: prompt injection, tool authority, supply chains, memory, provenance and evaluation. Research prototypes target venues including IEEE S&amp;P, USENIX Security, CCS, NDSS, EuroS&amp;P and DSN. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
+  <strong>90 reproducible teaching demos for agentic AI security, plus three journal-first demos (91–93) whose code lives in separate repositories: prompt injection, tool authority, supply chains, memory, provenance and evaluation. Research prototypes target venues including IEEE S&amp;P, USENIX Security, CCS, NDSS, EuroS&amp;P and DSN. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
 </p>
 
 > **Teaching demos, not publications.** A demo may later become a paper; none is a publication claim. Venue names are intended targets only. Fixtures are synthetic and run offline.
@@ -79,10 +79,10 @@
 | 42 | **Patch Lifecycle** | Vulnerability lifecycle and patch adoption lag | 🟠 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
 | 43 | **Terms Coding** | Accountability in platform terms; confirmation steps missing from state-altering tool schemas | 🟢 <a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">WWW</a> |
 | 44 | **Toolflow Taint** | Cross-tool dataflow integrity tracking | 🟢 <a href="https://eurosp2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">EuroS&P</a> |
-| 45 | **Exact Nulls for Localisation Claims** | Exact nulls for localisation claims; code in the private `demo-45-localisation-nulls` repo | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
-| 46 | **Embedding-swap Cosine Shift** | `1 − cosine` shift against the frozen mean 0.1222; code in the private `demo-46-simulated-embedding-drift-aibom` repo | 🟠 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
-| 47 | **Pre-reveal Seal** | Pre-reveal hash of a localisation commitment; code in the private `demo-47-blind-verification-eval-sais` repo | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
-| 48 | **OAuth Over-privilege** | OAuth scope over-privilege and scope creep; code in the private `demo-48-scope-creep-oauth-overprivilege-tops` repo | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
+| 45 | **Exact Nulls for Localisation Claims** | Exact nulls for localisation claims; teaching extract of the private research demo | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
+| 46 | **Embedding-swap Cosine Shift** | `1 − cosine` shift against the frozen mean 0.1222; teaching extract of the private research demo | 🟠 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
+| 47 | **Pre-reveal Seal** | Pre-reveal hash of a localisation commitment; teaching extract of the private research demo | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
+| 48 | **OAuth Over-privilege** | OAuth scope over-privilege and scope creep; teaching extract of the private research demo | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
 | 49 | **Tier Fallback** | Authority invariance when an orchestrator changes model tier mid-task | 🟡 <a href="https://csf2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">CSF Winter</a> |
 | 50 | **Budget Delegation** | Token and cost budgets conserved across a multi-agent delegation tree | 🟠 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
 | 51 | **Guardrail Equity** | Accessibility-related false-positive disparity in input guardrails | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
@@ -125,9 +125,9 @@
 | 88 | **Detection Benchmark: Injected Actions** | A labelled injected-action detection benchmark with baseline detectors and per-stratum metrics | 🔵 <a href="https://raid2027.org/" target="_blank" rel="noopener noreferrer">RAID 2027</a> |
 | 89 | **Tool-Schema Interpretation Divergence** | Where frameworks interpret the same tool schema differently | 🔵 <a href="https://conf.researchr.org/track/icse-2028/icse-2028-papers" target="_blank" rel="noopener noreferrer">ICSE 2028</a> |
 | 90 | **The Unread Manual** | Whether coding agents read the repository guidance they can see | 🟡 <a href="https://link.springer.com/journal/10664" target="_blank" rel="noopener noreferrer">EMSE</a> |
-| 91 | **Tutor Feedback Fidelity** | LLM-generated tutor replies against authentic tutor replies on OULAD forum threads: moves, personalisation, safety | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence" target="_blank" rel="noopener noreferrer">Computers &amp; Education: AI</a> |
-| 92 | **Adversarial Testimony** | Epistemic trust and deference for agent reports whose information channels can be corrupted | 🔵 <a href="https://link.springer.com/journal/11023" target="_blank" rel="noopener noreferrer">Minds and Machines</a> |
-| 93 | **Pipeline Reliability** | Failure-mode taxonomy, hazard rates and Bayesian fault trees from public execution traces | 🔵 <a href="https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety" target="_blank" rel="noopener noreferrer">Reliability Eng. &amp; System Safety</a> |
+| 91 | **Tutor Feedback Fidelity** | LLM-generated tutor replies against authentic tutor replies on OULAD forum threads: moves, personalisation, safety (code in a separate repository) | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence" target="_blank" rel="noopener noreferrer">Computers &amp; Education: AI</a> |
+| 92 | **Adversarial Testimony** | Epistemic trust and deference for agent reports whose information channels can be corrupted (code in a separate repository) | 🔵 <a href="https://link.springer.com/journal/11023" target="_blank" rel="noopener noreferrer">Minds and Machines</a> |
+| 93 | **Pipeline Reliability** | Failure-mode taxonomy, hazard rates and Bayesian fault trees from public execution traces (code in a separate repository) | 🔵 <a href="https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety" target="_blank" rel="noopener noreferrer">Reliability Eng. &amp; System Safety</a> |
 
 Each demo is self-contained and reproducible. Its README has a **How it works** section: a procedure figure, a step-by-step list mapped to files, and a worked example from the demo's own output. Figures rebuild with `python3 tools/figures/build.py` (see `tools/figures/README.md`). Each demo also has:
 
@@ -153,7 +153,7 @@ pip install -e ".[dev]"
 # Run every demo's test suite
 make test
 
-# Run one demo's suite (folders demo-01 … demo-93)
+# Run one demo's suite (folders demo-01 … demo-90)
 make test DEMO=01
 ```
 
@@ -161,11 +161,24 @@ make test DEMO=01
 
 ## 🚀 Quick Start
 
+**First run?** The commands below must run from the repository root. If you have
+just opened a terminal in your home folder, this is the step that is missing:
+
+```bash
+git clone https://github.com/jedi-master-council/agentic-security-demos.git
+cd agentic-security-demos
+```
+
+Check that you are in the right place: `pwd` ends with `agentic-security-demos`
+and `ls` shows `demo-01-blind-verification` … `demo-90-unread-manual`.
+`cd demo-01-blind-verification` only works **after** the `cd` above; from your
+home folder it fails with `no such file or directory`.
+
 All demos run offline from the repository root — no API keys, no network.
 Each demo folder also has step-by-step `INSTRUCTIONS.md` with expected outputs.
 
 ```bash
-# Run a teaching demo (folders demo-01 … demo-93)
+# Run a teaching demo (folders demo-01 … demo-90)
 make demo DEMO=01   # Blind Verification
 make demo DEMO=04   # Prompt Injection & Tool Authority
 make demo DEMO=07   # Malware Triage
@@ -182,6 +195,12 @@ make verify-safety
 ```
 
 All demos follow the same pattern: replace `DEMO=01` with any folder number.
+Demos 91–93 are journal-first studies listed for the venue plan; their code is
+in separate repositories and they have no folder here.
+
+To work inside one demo instead, `cd demo-06-reconscope` and follow its
+`INSTRUCTIONS.md`. Every such file opens with a "Where to run this" note and a
+recovery step for the `no such file or directory` error.
 
 ### 30-second wiring check
 

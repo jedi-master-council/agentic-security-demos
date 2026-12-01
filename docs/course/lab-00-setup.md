@@ -9,7 +9,7 @@
 By the end of this module, you will be able to:
 
 1. Set up a fully offline, reproducible lab environment
-2. Verify that all 760 tests pass on your machine
+2. Verify that all 880 tests pass on your machine
 3. Run the safety verification and understand what it checks
 4. Execute your first demo and locate its JSON results
 5. Sign the safety contract and understand legal boundaries
@@ -98,7 +98,7 @@ Setup complete.
 make test
 ```
 
-**What this does**: Enters each of the 74 demo directories (and then `shared/`) and runs `pytest tests/ -v`. This executes **760 tests** covering every concept in the course; one of them (`demo-04`'s `test_traversal_is_blocked`) is an *expected* failure (`xfailed`) that Exercise 4.3 turns green.
+**What this does**: Enters each of the 90 demo directories (and then `shared/`) and runs `pytest tests/ -v`. This executes **880 tests** covering every concept in the course; one of them (`demo-04`'s `test_traversal_is_blocked`) is an *expected* failure (`xfailed`) that Exercise 4.3 turns green.
 
 **Why it matters**: This is your **baseline sanity check**. If any test fails here, your environment is broken — fix it *before* starting Module 1, or every later lab will confuse "my code is wrong" with "my environment is wrong."
 
@@ -106,22 +106,22 @@ make test
 ```
 --- Testing demo-01-blind-verification ---
 tests/test_blind_verification.py::TestBlindVerification::test_scenarios_exist PASSED
-... (18 tests for demo-01)
-============================== 18 passed ==============================
+... (22 tests for demo-01)
+============================== 22 passed ==============================
 --- Testing demo-02-supply-chain-aibom ---
-... (17 tests)
+... (20 tests)
 ...
 --- Testing demo-04-authoritybound ---
-======================== 18 passed, 1 xfailed ==============================
+======================== 21 passed, 1 xfailed ==============================
 ...
 --- Testing demo-10-scanbound ---
-============================== 51 passed ==============================
+============================== 53 passed ==============================
 --- Testing shared ---
-============================== 11 passed ==============================
+============================== 20 passed ==============================
 === All tests passed ===
 ```
 
-**Checkpoint**: Count the "passed" lines. You should see **315 passed and 1 xfailed** across 11 suites (18, 17, 25, 18+1, 34, 28, 30, 30, 44, 51 for the demos, then 20 for `shared/`), ending with `=== All tests passed ===`. If yes → continue. If no → see Troubleshooting below.
+**Checkpoint**: The run ends with `=== All tests passed ===`. Across the 90 demos plus `shared/` you should see **879 passed and 1 xfailed**. The per-demo line counts no longer fit on one screen; spot-check demo-01 (`22 passed`), demo-04 (`21 passed, 1 xfailed`) and demo-10 (`53 passed`). If yes → continue. If no → see Troubleshooting below.
 
 ---
 
@@ -223,7 +223,7 @@ ls demo-01-blind-verification/student/
 ls demo-01-blind-verification/tests/
 ```
 
-**What this does**: Lists the standard directory structure shared by all 74 demos.
+**What this does**: Lists the standard directory structure shared by all 90 demos.
 
 **Why it matters**: Once you learn one demo's anatomy, you know all 48. The pattern is always:
 
@@ -235,7 +235,7 @@ ls demo-01-blind-verification/tests/
 | `results/` | Your JSON outputs | Submit as evidence |
 | `README.md` | Objectives, safety notice | Read first, always |
 
-**Expected output**: Directory listings showing `fixtures/`, `student/`, `tests/`, `results/`, `Makefile`, `README.md` — identical structure in all 74 demos.
+**Expected output**: Directory listings showing `fixtures/`, `student/`, `tests/`, `results/`, `Makefile`, `README.md` — identical structure in all 90 demos.
 
 ---
 
@@ -263,7 +263,7 @@ cat > LAB_NOTES.md << 'EOF'
 - Date: 
 - Python version: 
 - OS: 
-- Tests passed: 315 passed, 1 xfailed  [ ] yes [ ] no
+- Tests passed: 879 passed, 1 xfailed  [ ] yes [ ] no
 - Safety verification:  [ ] passed
 - Safety contract signed: [ ] yes
 
@@ -310,7 +310,7 @@ EOF
 - [ ] Python 3.11+ confirmed
 - [ ] Repository cloned
 - [ ] `make setup` completed
-- [ ] `make test` ends with `=== All tests passed ===` (315 passed, 1 xfailed)
+- [ ] `make test` ends with `=== All tests passed ===` (879 passed, 1 xfailed)
 - [ ] `make verify-safety` passes
 - [ ] `make demo DEMO=01` runs successfully
 - [ ] `results/comparison_table.json` inspected

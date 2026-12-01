@@ -3,6 +3,8 @@
 **Duration**: 1.5 hours | **Difficulty**: ⭐⭐⭐ | **Prerequisites**: Modules 4, 6 (provenance, injection)
 **Demo directory**: `demo-09-interceptbound/`
 
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-09-interceptbound` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+
 ---
 
 ## 🎯 Learning Objectives

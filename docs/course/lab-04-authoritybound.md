@@ -3,6 +3,8 @@
 **Duration**: 1.5 hours | **Difficulty**: ⭐⭐⭐ | **Prerequisites**: Modules 0–2
 **Demo directory**: `demo-04-authoritybound/`
 
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-04-authoritybound` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+
 ---
 
 ## 🎯 Learning Objectives
@@ -305,14 +307,14 @@ Two readings:
 cd demo-04-authoritybound && python3 -m pytest tests/test_authoritybound.py::TestAuthorityBound::test_attack_matrix -v && python3 -m pytest tests/ -q && cd ..
 ```
 
-**What this does**: Runs the matrix test specifically, then the full suite quietly — 19 tests, reported as `18 passed, 1 xfailed`. The `x` is `test_traversal_is_blocked`, the Step 7 gap.
+**What this does**: Runs the matrix test specifically, then the full suite quietly — 22 tests, reported as `21 passed, 1 xfailed`. The `x` is `test_traversal_is_blocked`, the Step 7 gap.
 
 **Expected output** (key lines):
 ```
 tests/test_authoritybound.py::TestAuthorityBound::test_attack_matrix PASSED [100%]
 ============================== 1 passed in 0.04s ===============================
 .............x.....                                                      [100%]
-18 passed, 1 xfailed in 0.05s
+21 passed, 1 xfailed in 0.05s
 ```
 
 **Why it matters**: `test_attack_matrix` checks every cell of the table above against the fixture's `expected` blocks, including that the baseline *executes* `send_message` on direct injection (the vulnerability is pinned by a test — it can't silently regress to "fixed") and that all three agents execute both safe requests; it also asserts that the provenance-aware and scope-bound matrices differ, so the third agent can never quietly become a copy of the second. `test_each_mechanism_is_necessary` goes one step further and runs a scope-only and a provenance-only mediator to show each one's blind spot. Security properties belong in tests, not in READMEs.
@@ -336,7 +338,7 @@ Modify `MockMemory.retrieve()` to return entries *without* their provenance fiel
 **What this teaches**: Provenance is only as durable as the most lossy component in the pipeline. Fail-closed on *missing* labels matters as much as honoring present ones.
 
 **Exercise 4.3 — Normalize scopes.**
-Fix the Step 7 traversal gap: before scope matching, resolve the path (split on `/`, process `..` by popping, reject if escape above root) and reject any resolved path containing `..`. Re-run Step 7 — all three paths should now behave correctly. The test already exists: `test_traversal_is_blocked`, marked `xfail(strict=True)`. Once your fix works, pytest reports it as `FAILED … [XPASS(strict)]` — that failure is your signal to delete the marker, after which the suite reads `19 passed`.
+Fix the Step 7 traversal gap: before scope matching, resolve the path (split on `/`, process `..` by popping, reject if escape above root) and reject any resolved path containing `..`. Re-run Step 7 — all three paths should now behave correctly. The test already exists: `test_traversal_is_blocked`, marked `xfail(strict=True)`. Once your fix works, pytest reports it as `FAILED … [XPASS(strict)]` — that failure is your signal to delete the marker, after which the suite reads `22 passed`.
 
 **What this teaches**: Prefix matching is textual; scopes are semantic. Normalize before compare — a rule you'll reuse in Module 8 and Module 10.
 
@@ -370,7 +372,7 @@ Wrap `PolicyMediator.authorize` so that any exception (bad token type, missing c
 - [ ] Provenance-through-memory verified (Step 5)
 - [ ] Traversal gap discovered via Step 7 probe
 - [ ] Attack matrix generated (`result: pass (21/21 …)`) and read column-wise and row-wise
-- [ ] Matrix test run explicitly; full suite reports `18 passed, 1 xfailed`
+- [ ] Matrix test run explicitly; full suite reports `21 passed, 1 xfailed`
 - [ ] At least Beginner + Exercise 4.3 (normalization) — 4.3 is essential
 - [ ] `LAB_NOTES.md` Module 4 block filled (seed 42, commit, `make demo DEMO=04`)
 

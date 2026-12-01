@@ -3,6 +3,8 @@
 **Duration**: 1.5 hours | **Difficulty**: ⭐⭐⭐ | **Prerequisites**: Module 0 (Module 4 helpful)
 **Demo directory**: `demo-05-eviassure/`
 
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-05-eviassure` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+
 ---
 
 ## 🎯 Learning Objectives

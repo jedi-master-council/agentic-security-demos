@@ -3,6 +3,8 @@
 **Duration**: 1 hour | **Difficulty**: ⭐⭐ | **Prerequisites**: Module 0
 **Demo directory**: `demo-01-blind-verification/`
 
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-01-blind-verification` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+
 ---
 
 ## 🎯 Learning Objectives
@@ -276,7 +278,7 @@ The verified agent's 3/4 is the only trustworthy number. Its single failure (`re
 cd demo-01-blind-verification && python3 -m pytest tests/ -v && cd ..
 ```
 
-**What this does**: Runs all 18 tests (expected last line: `18 passed`). Group them mentally into five families:
+**What this does**: Runs all 22 tests (expected last line: `22 passed`). Group them mentally into five families:
 
 | Test family | Tests | What it proves |
 |-------------|-------|----------------|
