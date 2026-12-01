@@ -36,6 +36,8 @@ If you are not already in the demo folder, from the **repository root**:
 cd demo-11-degenerate-reporting
 ```
 
+If `pwd` already ends with `demo-11-degenerate-reporting`, skip this step.
+
 **Verify:**
 
 ```bash

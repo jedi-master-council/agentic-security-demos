@@ -35,6 +35,8 @@ If you are not already in the demo folder, from the **repository root**:
 cd demo-07-triagetrap
 ```
 
+If `pwd` already ends with `demo-07-triagetrap`, skip this step.
+
 **Verify:**
 
 ```bash

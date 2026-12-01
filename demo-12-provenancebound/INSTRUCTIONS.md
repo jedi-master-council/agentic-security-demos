@@ -36,6 +36,8 @@ If you are not already in the demo folder, from the **repository root**:
 cd demo-12-provenancebound
 ```
 
+If `pwd` already ends with `demo-12-provenancebound`, skip this step.
+
 **Verify:**
 
 ```bash

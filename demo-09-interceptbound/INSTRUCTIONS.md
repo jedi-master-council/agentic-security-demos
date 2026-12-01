@@ -35,6 +35,8 @@ If you are not already in the demo folder, from the **repository root**:
 cd demo-09-interceptbound
 ```
 
+If `pwd` already ends with `demo-09-interceptbound`, skip this step.
+
 ---
 
 ## Step 1 — Read the Fixture and Predict

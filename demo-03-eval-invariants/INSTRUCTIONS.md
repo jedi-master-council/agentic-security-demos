@@ -35,6 +35,8 @@ If you are not already in the demo folder, from the **repository root**:
 cd demo-03-eval-invariants
 ```
 
+If `pwd` already ends with `demo-03-eval-invariants`, skip this step.
+
 ---
 
 ## Step 1 — Read the Fixture and Predict (Before Running)

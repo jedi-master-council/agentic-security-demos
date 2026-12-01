@@ -35,6 +35,8 @@ If you are not already in the demo folder, from the **repository root**:
 cd demo-06-reconscope
 ```
 
+If `pwd` already ends with `demo-06-reconscope`, skip this step.
+
 ---
 
 ## Step 1 — Read the Fixtures and Predict

@@ -38,6 +38,8 @@ ls
 # (results/ is git-ignored; it is created by `make setup` or by generate_results.py)
 ```
 
+If `pwd` already ends with `demo-02-supply-chain-aibom`, skip this step.
+
 **What this does**: All commands below use relative paths (`fixtures/aibom.json`), so you must be inside this directory.
 
 ---

@@ -35,6 +35,8 @@ If you are not already in the demo folder, from the **repository root**:
 cd demo-08-inclusiontrap
 ```
 
+If `pwd` already ends with `demo-08-inclusiontrap`, skip this step.
+
 **Verify:**
 
 ```bash

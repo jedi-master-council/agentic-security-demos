@@ -35,6 +35,8 @@ If you are not already in the demo folder, from the **repository root**:
 cd demo-04-authoritybound
 ```
 
+If `pwd` already ends with `demo-04-authoritybound`, skip this step.
+
 ---
 
 ## Step 1 — Read the Fixture and Predict
