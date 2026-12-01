@@ -7,9 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (PoPETs 2027 Issue 3 status, 1 December 2026)
+- Demos 22, 67, 68 and 86 are marked green (submitted) in the demo table, the Venues & Publications table and `docs/venues.md`.
+- Demo 23 was not submitted to DSN 2027: the paper choice was not selected at abstract registration. It stays orange and a new venue is required.
+
 ### Changed (DSN 2027 status, 29 November 2026)
 - Demos 14, 16, 52, 84 and 85 are marked green (submitted); demo 21 was already green.
-- Demo 23 remains orange pending portal submission.
+- Demo 23 remains orange (not submitted to DSN 2027).
 
 ### Changed (journal-first re-plan and demos 91–93, 28 November 2026)
 - Demo 59 (Foresight Delphi) Option A is now Technological Forecasting & Social Change (rolling journal); FAccT 2028 moves to Option B, CSCW to Option C.
