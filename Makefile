@@ -5,7 +5,7 @@ SHELL := /bin/bash
 PYTHON := python3
 DEMO_DIRS := demo-01-blind-verification demo-02-supply-chain-aibom demo-03-eval-invariants demo-04-authoritybound demo-05-eviassure demo-06-reconscope demo-07-triagetrap demo-08-inclusiontrap demo-09-interceptbound demo-10-scanbound demo-11-degenerate-reporting demo-12-provenancebound demo-13-typed-commitments demo-14-conformal-gating demo-15-hijack-probes demo-16-infection-spread demo-17-report-fidelity demo-18-crosslingual-gap demo-19-lineage-risk demo-20-agent-web-census demo-21-mcp-ecosystem demo-22-memory-leakage demo-23-fault-injection demo-24-delegation-checks demo-25-attestation-verifier demo-26-sandbox-probes demo-27-ci-trigger-scan demo-28-memory-poisoning demo-29-provenance-graphs demo-30-default-configs demo-31-scope-creep demo-32-reproducibility-audit demo-33-protocol-coverage demo-34-visual-injection demo-35-scaling-metaregression demo-36-card-debt demo-37-detector-cost demo-38-assurance-claims demo-39-incident-taxonomy demo-40-corpus-union demo-41-ten-invariants demo-42-patch-lifecycle demo-43-terms-coding demo-44-toolflow-taint demo-45-localisation-nulls demo-46-embedding-drift demo-47-blind-seal demo-48-oauth-overprivilege demo-49-tier-fallback-authority-invariance demo-50-budget-bounded-delegation demo-51-guardrail-accessibility-equity demo-52-llm-sim-validation demo-53-human-validation demo-54-stress-test-transfer demo-55-scaffolding-retention demo-56-learning-metaanalysis demo-57-he-governance-corpus demo-58-work-ai-exposure demo-59-foresight-delphi demo-60-engbio-battery demo-61-reexecution-checks demo-62-learner-policy-checks demo-63-coding-reliability demo-64-answer-guard demo-65-community-bibliometrics demo-66-qpu-budget-arms demo-67-multitable-memorisation-probe demo-68-identifier-filter demo-69-grounded-terms-extraction demo-70-sod-conflicts demo-71-feature-erasure-search demo-72-control-mapping demo-73-openset-ncm demo-74-lipschitz-bound demo-75-advisory-linkage demo-76-patrol-search demo-77-horn-repair demo-78-sequential-covering demo-79-contrast-sets demo-80-sok-extraction demo-81-frozen-gate demo-82-score-transfer demo-83-manifest-census demo-84-drift-matrix demo-85-enforcement-matrix demo-86-pii-census demo-87-capability-diff demo-88-detection-confusion demo-89-schema-divergence demo-90-unread-manual
 
-.PHONY: help setup test demo clean all-demos verify-safety
+.PHONY: help setup test check-instructions demo clean all-demos verify-safety
 
 help:
 	@echo "Agentic Security Demos - Root Commands"
@@ -16,6 +16,7 @@ help:
 	@echo "Testing:"
 	@echo "  make test               # Run tests for all demos"
 	@echo "  make test DEMO=01       # Run tests for specific demo"
+	@echo "  make check-instructions # Verify INSTRUCTIONS.md counts and script paths"
 	@echo ""
 	@echo "Demonstrations:"
 	@echo "  make demo DEMO=01       # Run demo 01 (blind-verification)"
@@ -56,6 +57,9 @@ else
 	@$(PYTHON) -m pytest tests/test_shared.py -v || exit 1;
 	@echo "=== All tests passed ==="
 endif
+
+check-instructions:
+	@$(PYTHON) tools/check_instructions.py
 
 demo:
 ifndef DEMO
