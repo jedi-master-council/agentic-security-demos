@@ -1,5 +1,13 @@
 # Demo 12: ProvenanceBound — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-12-provenancebound/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-12-provenancebound`.
+> Already cloned? From the repository root, `cd demo-12-provenancebound`.
+> Check: `pwd` ends with `demo-12-provenancebound`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-12-provenancebound`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > Concepts: [README.md](README.md) · Full course lab: [../docs/course/lab-12-provenancebound.md](../docs/course/lab-12-provenancebound.md)
 
@@ -22,7 +30,7 @@
 
 ## Step 0 — Enter the Demo Directory
 
-From the **repository root**:
+If you are not already in the demo folder, from the **repository root**:
 
 ```bash
 cd demo-12-provenancebound

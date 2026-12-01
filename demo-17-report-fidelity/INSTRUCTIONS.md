@@ -1,5 +1,13 @@
 # Demo 17: Report Fidelity — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-17-report-fidelity/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-17-report-fidelity`.
+> Already cloned? From the repository root, `cd demo-17-report-fidelity`.
+> Check: `pwd` ends with `demo-17-report-fidelity`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-17-report-fidelity`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

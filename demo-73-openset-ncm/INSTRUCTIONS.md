@@ -1,5 +1,13 @@
 # Demo 73: Open-Set NCM — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-73-openset-ncm/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-73-openset-ncm`.
+> Already cloned? From the repository root, `cd demo-73-openset-ncm`.
+> Check: `pwd` ends with `demo-73-openset-ncm`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-73-openset-ncm`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

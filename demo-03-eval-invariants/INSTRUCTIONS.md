@@ -1,5 +1,13 @@
 # Demo 03: Evaluation Invariants — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-03-eval-invariants/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-03-eval-invariants`.
+> Already cloned? From the repository root, `cd demo-03-eval-invariants`.
+> Check: `pwd` ends with `demo-03-eval-invariants`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-03-eval-invariants`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > Concepts: [README.md](README.md). Full course lab: [../docs/course/lab-03-eval-invariants.md](../docs/course/lab-03-eval-invariants.md).
 
@@ -21,7 +29,7 @@
 
 ## Step 0 — Enter the Demo Directory
 
-From the **repository root**:
+If you are not already in the demo folder, from the **repository root**:
 
 ```bash
 cd demo-03-eval-invariants
@@ -60,10 +68,10 @@ cat fixtures/eval_data.json
 python3 -m pytest tests/ -v
 ```
 
-**Expected**: `25 passed`. Every invariant is tested both ways — it passes on the healthy fixture and fails on a copy that has the defect (a planted overlap, flaky runs, an unlabelled failure, a missing commit). Pay attention to `test_invariant_1_no_leakage` (asserts task-003 is caught, once) and `test_four_arm_comparison` (the module thesis computed from the data).
+**Expected**: `28 passed`. Every invariant is tested both ways — it passes on the healthy fixture and fails on a copy that has the defect (a planted overlap, flaky runs, an unlabelled failure, a missing commit). Pay attention to `test_invariant_1_no_leakage` (asserts task-003 is caught, once) and `test_four_arm_comparison` (the module thesis computed from the data).
 
 ```
-============================== 25 passed in 0.XXs ==============================
+============================== 28 passed in 0.XXs ==============================
 ```
 
 ---
@@ -205,7 +213,7 @@ min_var=0.1 max_ceil=0.9 -> passed=False issues=['low variance (0.032 < 0.1)', '
 | Python version | | `python3 --version` |
 | OS | | `uname -a` / `systeminfo` |
 | Commands used | | copy from Steps 2–5 |
-| Tests passed | | `25 passed` |
+| Tests passed | | `28 passed` |
 | Invariants passed | | count from Step 3 summary (expected 3 of 5) |
 | Leaked task(s) | | `task-003` |
 | Result file | | `results/invariant_results.json` |
@@ -276,7 +284,7 @@ lesson: a leakage rule must be validated against planted items, and its threshol
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| `25 passed` fails after your edits | Exercise changes broke invariants | `git checkout -- student/ fixtures/` to reset |
+| `28 passed` fails after your edits | Exercise changes broke invariants | `git checkout -- student/ fixtures/` to reset |
 | `FileNotFoundError: fixtures/eval_data.json` | Wrong directory | `cd demo-03-eval-invariants` |
 | `invariant_5` reports `missing: seed` | Fixture edited; `run_metadata.seed` removed | `git checkout -- fixtures/` |
 | `invariant_3` reports `unverifiable` items | Fixture edited; an item lost its `runs` list | `git checkout -- fixtures/` |

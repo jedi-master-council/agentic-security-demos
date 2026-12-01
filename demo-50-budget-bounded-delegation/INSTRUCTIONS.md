@@ -1,5 +1,13 @@
 # Demo 50: Budget-Bounded Delegation — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-50-budget-bounded-delegation/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-50-budget-bounded-delegation`.
+> Already cloned? From the repository root, `cd demo-50-budget-bounded-delegation`.
+> Check: `pwd` ends with `demo-50-budget-bounded-delegation`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-50-budget-bounded-delegation`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ## ⏱️ Overview

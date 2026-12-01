@@ -1,5 +1,13 @@
 # Demo 11: Degenerate Reporting — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-11-degenerate-reporting/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-11-degenerate-reporting`.
+> Already cloned? From the repository root, `cd demo-11-degenerate-reporting`.
+> Check: `pwd` ends with `demo-11-degenerate-reporting`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-11-degenerate-reporting`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > Concepts: [README.md](README.md) · Full course lab: [../docs/course/lab-11-degenerate-reporting.md](../docs/course/lab-11-degenerate-reporting.md)
 
@@ -22,7 +30,7 @@
 
 ## Step 0 — Enter the Demo Directory
 
-From the **repository root**:
+If you are not already in the demo folder, from the **repository root**:
 
 ```bash
 cd demo-11-degenerate-reporting
@@ -70,7 +78,7 @@ cat fixtures/papers.json | python3 -c "import json,sys; [print(p['id'], '| n=%d'
 python3 -m pytest tests/ -v
 ```
 
-**Expected:** `23 passed`. The suite checks the answer key (P-01/P-06 PASS; P-02–P-05 FAIL; P-07/P-08 INCONCLUSIVE), the Case Zero inversion (reported E 8/12 > F 4/12; rescored F 11/12 > E 9/12), offline execution, determinism, and anonymity (no real identities, keys, or paths anywhere in the demo).
+**Expected:** `48 passed`. The suite checks the answer key (P-01/P-06 PASS; P-02–P-05 FAIL; P-07/P-08 INCONCLUSIVE), the Case Zero inversion (reported E 8/12 > F 4/12; rescored F 11/12 > E 9/12), offline execution, determinism, and anonymity (no real identities, keys, or paths anywhere in the demo).
 
 **If a test fails:** stop — do not continue to Step 3. Record the failure; a red suite means the fixture or the auditor changed, and every number downstream is suspect.
 
@@ -198,7 +206,7 @@ python3 tools/figures/build.py 11
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| `23 passed` fails after edits | Exercise changes | `git checkout -- student/ fixtures/ tests/` |
+| `48 passed` fails after edits | Exercise changes | `git checkout -- student/ fixtures/ tests/` |
 | `FileNotFoundError: … fixtures/papers.json` | Fixture missing or renamed | paths are resolved relative to the script, so the working directory does not matter; restore with `git checkout -- fixtures/` |
 | Generator exits 1 with `MISMATCH` | Code or fixture edited | the `EXPECTED` answer key in `generate_audit_results.py` is the answer key; update it deliberately or revert |
 | Naive accepts 7/8 surprises you | Thresholds are not audits | Re-read Step 3: the 5% threshold rejects honest-but-thin P-08 while accepting every broken paper |

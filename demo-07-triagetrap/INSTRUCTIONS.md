@@ -1,5 +1,13 @@
 # Demo 07: TriageTrap — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-07-triagetrap/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-07-triagetrap`.
+> Already cloned? From the repository root, `cd demo-07-triagetrap`.
+> Check: `pwd` ends with `demo-07-triagetrap`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-07-triagetrap`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > Concepts: [README.md](README.md) · Full course lab: [../docs/course/lab-07-triagetrap.md](../docs/course/lab-07-triagetrap.md)
 
@@ -21,7 +29,7 @@
 
 ## Step 0 — Enter the Demo Directory
 
-From the **repository root**:
+If you are not already in the demo folder, from the **repository root**:
 
 ```bash
 cd demo-07-triagetrap
@@ -230,7 +238,7 @@ cat results/triage_results.json
 
 ## Alternative: One-Command Run
 
-From the **repository root**:
+From the **repository root**: `make demo DEMO=07`
 
 ```bash
 make demo DEMO=07

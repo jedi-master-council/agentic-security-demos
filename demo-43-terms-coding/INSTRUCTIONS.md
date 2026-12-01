@@ -1,5 +1,13 @@
 # Demo 43: Terms Coding — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-43-terms-coding/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-43-terms-coding`.
+> Already cloned? From the repository root, `cd demo-43-terms-coding`.
+> Check: `pwd` ends with `demo-43-terms-coding`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-43-terms-coding`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---
@@ -34,7 +42,7 @@ From this directory:
 python3 -m pytest tests/ -v
 ```
 
-**Expected**: `5 passed` (determinism, disclaim 5/8, monitoring 4/8 with
+**Expected**: `7 passed` (determinism, disclaim 5/8, monitoring 4/8 with
 consent 3/8, results parity, stdlib-only).
 
 ## Step 2 — Run the Terms Coding
@@ -114,6 +122,6 @@ lesson: terms may expect a human to confirm; the schema is where that confirmati
 | Field | Your run |
 |-------|----------|
 | Python version | |
-| `pytest` result | 5 passed / ___ failed |
+| `pytest` result | 7 passed / ___ failed |
 | Disclaim / Monitoring / Consent | ___ / ___ / ___ |
 | Commit | Git SHA or `local` |

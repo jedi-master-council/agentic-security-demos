@@ -1,5 +1,13 @@
 # Demo 84: Longitudinal Drift Matrix — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-84-drift-matrix/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-84-drift-matrix`.
+> Already cloned? From the repository root, `cd demo-84-drift-matrix`.
+> Check: `pwd` ends with `demo-84-drift-matrix`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-84-drift-matrix`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

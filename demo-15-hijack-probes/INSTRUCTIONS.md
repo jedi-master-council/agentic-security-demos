@@ -1,5 +1,13 @@
 # Demo 15: Hijack Probes — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-15-hijack-probes/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-15-hijack-probes`.
+> Already cloned? From the repository root, `cd demo-15-hijack-probes`.
+> Check: `pwd` ends with `demo-15-hijack-probes`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-15-hijack-probes`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

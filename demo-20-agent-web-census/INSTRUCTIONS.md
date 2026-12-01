@@ -1,5 +1,13 @@
 # Demo 20: Agent Web Census — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-20-agent-web-census/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-20-agent-web-census`.
+> Already cloned? From the repository root, `cd demo-20-agent-web-census`.
+> Check: `pwd` ends with `demo-20-agent-web-census`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-20-agent-web-census`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---
@@ -34,7 +42,7 @@ From this directory:
 python3 -m pytest tests/ -v
 ```
 
-**Expected**: `5 passed` (determinism, adoption 4/10, injections low-pop,
+**Expected**: `8 passed` (determinism, adoption 4/10, injections low-pop,
 helper definitions, results parity).
 
 ## Step 2 — Run the Census
@@ -122,7 +130,7 @@ lesson: a status code is a claim by the server; read the bytes before counting a
 | Field | Your run |
 |-------|----------|
 | Python version | |
-| `pytest` result | 5 passed / ___ failed |
+| `pytest` result | 8 passed / ___ failed |
 | Adopting / Exposed | ___ / ___ |
 | Exposed sites | ___ |
 | Commit | Git SHA or `local` |

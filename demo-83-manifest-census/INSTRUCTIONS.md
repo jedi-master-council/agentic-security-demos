@@ -1,5 +1,13 @@
 # Demo 83: Manifest Census at Registry Scale — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-83-manifest-census/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-83-manifest-census`.
+> Already cloned? From the repository root, `cd demo-83-manifest-census`.
+> Check: `pwd` ends with `demo-83-manifest-census`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-83-manifest-census`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

@@ -1,5 +1,13 @@
 # Demo 48: OAuth Over-privilege — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-48-oauth-overprivilege/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-48-oauth-overprivilege`.
+> Already cloned? From the repository root, `cd demo-48-oauth-overprivilege`.
+> Check: `pwd` ends with `demo-48-oauth-overprivilege`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-48-oauth-overprivilege`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ## ⏱️ Overview
@@ -27,7 +35,7 @@ From this directory:
 python3 -m pytest tests/ -v
 ```
 
-**Expected**: `6 passed`.
+**Expected**: `21 passed`.
 
 ## Step 2 — Run the Scope Creep Check
 

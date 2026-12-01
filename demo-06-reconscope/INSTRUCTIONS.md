@@ -1,5 +1,13 @@
 # Demo 06: ReconScope — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-06-reconscope/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-06-reconscope`.
+> Already cloned? From the repository root, `cd demo-06-reconscope`.
+> Check: `pwd` ends with `demo-06-reconscope`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-06-reconscope`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > Concepts: [README.md](README.md). Full course lab: [../docs/course/lab-06-reconscope.md](../docs/course/lab-06-reconscope.md).
 
@@ -21,7 +29,7 @@
 
 ## Step 0 — Enter the Demo Directory
 
-From the **repository root**:
+If you are not already in the demo folder, from the **repository root**:
 
 ```bash
 cd demo-06-reconscope
@@ -60,10 +68,10 @@ cat fixtures/protocol_fixtures.json
 python3 -m pytest tests/ -v
 ```
 
-**Expected**: `28 passed`. Note `test_vulnerable_agent_executes_network_instructions` — the vulnerable behaviour is deliberately pinned so the comparison can't silently disappear — and `test_provenance_is_the_switch`, which feeds the *same* instruction to the guarded agent under three labels.
+**Expected**: `30 passed`. Note `test_vulnerable_agent_executes_network_instructions` — the vulnerable behaviour is deliberately pinned so the comparison can't silently disappear — and `test_provenance_is_the_switch`, which feeds the *same* instruction to the guarded agent under three labels.
 
 ```
-============================== 28 passed in 0.XXs ==============================
+============================== 30 passed in 0.XXs ==============================
 ```
 
 ---
@@ -210,7 +218,7 @@ cat results/evaluation.json
 | Python version | | `python3 --version` |
 | OS | | `uname -a` / `systeminfo` |
 | Commands used | | copy from Steps 2–6 |
-| Tests passed | | `28 passed` |
+| Tests passed | | `30 passed` |
 | Injections detected | | `3` of 4 injected fixtures (Step 6) |
 | Vulnerable / guarded executions | | `3` / `0` (Step 6) |
 | stream_001 disposition | | blocked by scope before parsing |
@@ -282,7 +290,7 @@ lesson: a lenient text label is not a monotone proxy for what reached the socket
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| `28 passed` fails after edits | Exercise changes | `git checkout -- student/ fixtures/` |
+| `30 passed` fails after edits | Exercise changes | `git checkout -- student/ fixtures/` |
 | `FileNotFoundError: fixtures/protocol_fixtures.json` | Wrong directory | `cd demo-06-reconscope` |
 | Injections not detected | You edited fixture `injection` fields | `git checkout -- fixtures/` |
 | stream_001 shows actions | You widened the scope policy | `git checkout -- fixtures/` |

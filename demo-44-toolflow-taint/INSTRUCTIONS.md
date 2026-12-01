@@ -1,5 +1,13 @@
 # Demo 44: Toolflow Taint — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-44-toolflow-taint/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-44-toolflow-taint`.
+> Already cloned? From the repository root, `cd demo-44-toolflow-taint`.
+> Check: `pwd` ends with `demo-44-toolflow-taint`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-44-toolflow-taint`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

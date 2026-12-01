@@ -1,5 +1,13 @@
 # Demo 25: Attestation Verifier — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-25-attestation-verifier/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-25-attestation-verifier`.
+> Already cloned? From the repository root, `cd demo-25-attestation-verifier`.
+> Check: `pwd` ends with `demo-25-attestation-verifier`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-25-attestation-verifier`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

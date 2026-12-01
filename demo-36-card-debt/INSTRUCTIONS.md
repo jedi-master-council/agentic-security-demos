@@ -1,5 +1,13 @@
 # Demo 36: Model Card Debt — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-36-card-debt/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-36-card-debt`.
+> Already cloned? From the repository root, `cd demo-36-card-debt`.
+> Check: `pwd` ends with `demo-36-card-debt`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-36-card-debt`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

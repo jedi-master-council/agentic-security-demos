@@ -1,5 +1,13 @@
 # Demo 01: Blind Verification — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-01-blind-verification/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-01-blind-verification`.
+> Already cloned? From the repository root, `cd demo-01-blind-verification`.
+> Check: `pwd` ends with `demo-01-blind-verification`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-01-blind-verification`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > For the conceptual background see [README.md](README.md). For the full course lab with deep pedagogy see [../docs/course/lab-01-blind-verification.md](../docs/course/lab-01-blind-verification.md).
 
@@ -21,7 +29,7 @@
 
 ## Step 0 — Environment Check
 
-From the **repository root**:
+Run these checks from any directory:
 
 ```bash
 python3 --version          # must be 3.11 or newer
@@ -68,10 +76,10 @@ python3 -m pytest tests/ -v
 
 ```
 tests/test_blind_verification.py::TestExercises::test_exercise_leakage PASSED
-============================== 18 passed in 0.XXs ==============================
+============================== 22 passed in 0.XXs ==============================
 ```
 
-✅ **Checkpoint**: You must see `18 passed`. If you see failures, see [Troubleshooting](#troubleshooting) below.
+✅ **Checkpoint**: You must see `22 passed`. If you see failures, see [Troubleshooting](#troubleshooting) below.
 
 ---
 
@@ -237,7 +245,7 @@ Fill in this table and submit it with your results. Every field is required for 
 | Python version | | `python3 --version` |
 | Operating system | | `uname -a` (macOS/Linux) or `systeminfo` (Windows) |
 | Command(s) used | | copy exactly from Steps 3–6 above |
-| Tests passed | | `18 passed` (from Step 2) |
+| Tests passed | | `22 passed` (from Step 2) |
 | Baseline score | | from Step 5 (expected 4/4) |
 | Verified score | | from Step 5 (expected 3/4) |
 | Result files | | `commitments_baseline.json`, `commitments_verified.json`, `commitment_hashes_verified.json`, `results/baseline_eval.json`, `results/verified_eval.json`, `results/comparison_table.json` |
@@ -325,7 +333,7 @@ lesson: the output format can move where a model looks; with few configurations 
 | `FileNotFoundError: fixtures/scenarios.json` | Wrong working directory | `cd demo-01-blind-verification` first |
 | `bash: python: command not found` in oracle output | System lacks `python` alias | The oracle scripts use `python3`; ensure `python3` exists: `which python3` |
 | Tests fail with JSON decode error | Corrupted fixture (possibly edited) | `git checkout -- fixtures/` to restore |
-| `18 passed` but demo scores differ from expected | You modified student code during exercises | `git checkout -- student/` to restore, re-run |
+| `22 passed` but demo scores differ from expected | You modified student code during exercises | `git checkout -- student/` to restore, re-run |
 | `ERROR (bash: line 1: python3: command not found)` for every scenario | The oracle eval scripts call `python3` and it is not on `PATH` | `which python3`; on macOS install the Xcode command-line tools or use your venv's `python3` |
 | `ERROR (commitment_hash_mismatch ...)` | `commitments_verified.json` was edited after the hashes were published | Re-run Step 4 (or keep it — that is the binding working) |
 | Windows: `make` not found | No make | Run the underlying commands directly (`python3 student/...`), or use WSL |

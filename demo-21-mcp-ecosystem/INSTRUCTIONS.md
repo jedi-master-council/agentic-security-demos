@@ -1,5 +1,13 @@
 # Demo 21: MCP Ecosystem Census — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-21-mcp-ecosystem/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-21-mcp-ecosystem`.
+> Already cloned? From the repository root, `cd demo-21-mcp-ecosystem`.
+> Check: `pwd` ends with `demo-21-mcp-ecosystem`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-21-mcp-ecosystem`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---
@@ -34,7 +42,7 @@ From this directory:
 python3 -m pytest tests/ -v
 ```
 
-**Expected**: `5 passed` (determinism, poisoning 4/12 concentrated low,
+**Expected**: `7 passed` (determinism, poisoning 4/12 concentrated low,
 drift 3/11, bundling 4/4 + concentration, results parity).
 
 ## Step 2 — Run the Census
@@ -105,7 +113,7 @@ lesson: the tool layer is hosted on few platforms and changes fast; an endpoint 
 | Field | Your run |
 |-------|----------|
 | Python version | |
-| `pytest` result | 5 passed / ___ failed |
+| `pytest` result | 7 passed / ___ failed |
 | Poisoned / Drifted | ___/12 / ___/11 |
 | Shell+network | ___/___ |
 | Commit | Git SHA or `local` |

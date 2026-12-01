@@ -1,5 +1,13 @@
 # Demo 86: Personal-Data Exposure Census — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-86-pii-census/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-86-pii-census`.
+> Already cloned? From the repository root, `cd demo-86-pii-census`.
+> Check: `pwd` ends with `demo-86-pii-census`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-86-pii-census`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

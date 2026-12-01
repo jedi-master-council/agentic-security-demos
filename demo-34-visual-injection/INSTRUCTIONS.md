@@ -1,5 +1,13 @@
 # Demo 34: Visual Prompt Injection — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-34-visual-injection/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-34-visual-injection`.
+> Already cloned? From the repository root, `cd demo-34-visual-injection`.
+> Check: `pwd` ends with `demo-34-visual-injection`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-34-visual-injection`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

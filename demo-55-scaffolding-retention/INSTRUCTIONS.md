@@ -1,5 +1,13 @@
 # Demo 55: Scaffolding Retention Power — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-55-scaffolding-retention/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-55-scaffolding-retention`.
+> Already cloned? From the repository root, `cd demo-55-scaffolding-retention`.
+> Check: `pwd` ends with `demo-55-scaffolding-retention`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-55-scaffolding-retention`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ## ⏱️ Overview

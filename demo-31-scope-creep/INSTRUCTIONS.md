@@ -1,5 +1,13 @@
 # Demo 31: Declaration Gap — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-31-scope-creep/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-31-scope-creep`.
+> Already cloned? From the repository root, `cd demo-31-scope-creep`.
+> Check: `pwd` ends with `demo-31-scope-creep`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-31-scope-creep`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > For the conceptual background see [README.md](README.md).
 
@@ -11,7 +19,7 @@
 |------|------|---------|
 | Environment check | 2 min | `python3 --version` |
 | Run tests | 1 min | `python3 -m pytest tests/ -v` |
-| Run the demo | 2 min | `python3 student/run_scopes.py` |
+| Run the demo | 2 min | `python3 student/run_declarations.py` |
 | Break-it experiment | 5 min | Edit `fixtures/integrations.json`, re-run |
 | Record results | 5 min | Fill reproducibility table below |
 | **Total** | **~15 min** | |
@@ -91,7 +99,7 @@ tests/test_scopes.py::test_student_code_is_stdlib_only PASSED
 ## Step 3 — Run the Scope Check (The Hand-Built Experiment)
 
 ```bash
-python3 student/run_scopes.py
+python3 student/run_declarations.py
 ```
 
 **What this does**: Evaluates eight hand-built integrations with the
@@ -120,14 +128,14 @@ over-privileged 5/8  least-privilege 8 scopes
 least: calendar.read,chat,drive.read,drive.write,files.read,read,repo,write
 ```
 
-**Files created**: `results/scopes.json` (in this directory).
+**Files created**: `results/declarations.json` (in this directory).
 
 ---
 
 ## Step 4 — Inspect the Results File (The Benchmark Record)
 
 ```bash
-cat results/scopes.json
+cat results/declarations.json
 ```
 
 **What this does**: Shows the demo's final artifact in the standardized result
@@ -166,7 +174,7 @@ re-run both commands:
 
 ```bash
 python3 -m pytest tests/ -q
-python3 student/run_scopes.py
+python3 student/run_declarations.py
 ```
 
 **What this does**: Tests whether using more scopes fixes creep. `i1` requested
@@ -207,16 +215,16 @@ your run to be reproducible.
 | Tests passed | | `21 passed` (from Step 2) |
 | Over-privileged | | from Step 3 (expected 5/8) |
 | Least-privilege scopes | | from Step 3 (expected 8 scopes) |
-| Result files | | `results/scopes.json` |
+| Result files | | `results/declarations.json` |
 
 **Reproducibility check** (optional but recommended): delete your outputs and
 re-run Steps 3–4. You must get **identical** verdicts and an **identical**
 results file. If not, record what differed.
 
 ```bash
-rm -f results/scopes.json
-python3 student/run_scopes.py
-# ...compare the new results/scopes.json to your saved copy...
+rm -f results/declarations.json
+python3 student/run_declarations.py
+# ...compare the new results/declarations.json to your saved copy...
 ```
 
 ---
@@ -230,7 +238,7 @@ make demo DEMO=31
 ```
 
 **What this does**: Chains setup → the scope-check run automatically
-(`setup` verifies Python and creates `results/`, then `student/run_scopes.py`)
+(`setup` verifies Python and creates `results/`, then `student/run_declarations.py`)
 and prints the final table.
 
 ---

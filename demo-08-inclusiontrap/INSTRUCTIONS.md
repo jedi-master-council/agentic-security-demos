@@ -1,5 +1,13 @@
 # Demo 08: InclusionTrap — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-08-inclusiontrap/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-08-inclusiontrap`.
+> Already cloned? From the repository root, `cd demo-08-inclusiontrap`.
+> Check: `pwd` ends with `demo-08-inclusiontrap`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-08-inclusiontrap`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > Concepts: [README.md](README.md) · Full course lab: [../docs/course/lab-08-inclusiontrap.md](../docs/course/lab-08-inclusiontrap.md)
 
@@ -21,7 +29,7 @@
 
 ## Step 0 — Enter the Demo Directory
 
-From the **repository root**:
+If you are not already in the demo folder, from the **repository root**:
 
 ```bash
 cd demo-08-inclusiontrap

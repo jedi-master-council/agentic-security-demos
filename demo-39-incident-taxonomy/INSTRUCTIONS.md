@@ -1,5 +1,13 @@
 # Demo 39: Incident Taxonomy — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-39-incident-taxonomy/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-39-incident-taxonomy`.
+> Already cloned? From the repository root, `cd demo-39-incident-taxonomy`.
+> Check: `pwd` ends with `demo-39-incident-taxonomy`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-39-incident-taxonomy`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > For the conceptual background see [README.md](README.md).
 
@@ -25,7 +33,7 @@
 
 ## Step 0 — Environment Check
 
-From the **repository root**:
+Run these checks from any directory:
 
 ```bash
 python3 --version          # must be 3.11 or newer

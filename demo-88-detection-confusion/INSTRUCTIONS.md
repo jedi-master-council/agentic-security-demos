@@ -1,5 +1,13 @@
 # Demo 88: The Detection Confusion Matrix — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-88-detection-confusion/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-88-detection-confusion`.
+> Already cloned? From the repository root, `cd demo-88-detection-confusion`.
+> Check: `pwd` ends with `demo-88-detection-confusion`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-88-detection-confusion`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

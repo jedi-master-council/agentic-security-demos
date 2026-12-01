@@ -1,5 +1,13 @@
 # Demo 63: Policy-Coding Reliability — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-63-coding-reliability/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-63-coding-reliability`.
+> Already cloned? From the repository root, `cd demo-63-coding-reliability`.
+> Check: `pwd` ends with `demo-63-coding-reliability`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-63-coding-reliability`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

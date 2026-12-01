@@ -1,5 +1,13 @@
 # Demo 26: Sandbox Probes — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-26-sandbox-probes/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-26-sandbox-probes`.
+> Already cloned? From the repository root, `cd demo-26-sandbox-probes`.
+> Check: `pwd` ends with `demo-26-sandbox-probes`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-26-sandbox-probes`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

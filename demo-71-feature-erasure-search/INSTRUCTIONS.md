@@ -1,5 +1,13 @@
 # Demo 71: Feature-Erasure Search — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-71-feature-erasure-search/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-71-feature-erasure-search`.
+> Already cloned? From the repository root, `cd demo-71-feature-erasure-search`.
+> Check: `pwd` ends with `demo-71-feature-erasure-search`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-71-feature-erasure-search`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

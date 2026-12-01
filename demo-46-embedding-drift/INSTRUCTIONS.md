@@ -1,5 +1,13 @@
 # Demo 46 — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-46-embedding-drift/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-46-embedding-drift`.
+> Already cloned? From the repository root, `cd demo-46-embedding-drift`.
+> Check: `pwd` ends with `demo-46-embedding-drift`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-46-embedding-drift`, then retry.
+
 ```bash
 python3 -m pytest tests/ -v
 python3 student/run_drift.py

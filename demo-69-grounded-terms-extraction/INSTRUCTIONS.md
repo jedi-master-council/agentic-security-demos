@@ -1,5 +1,13 @@
 # Demo 69: Grounded Terms Extraction — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-69-grounded-terms-extraction/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-69-grounded-terms-extraction`.
+> Already cloned? From the repository root, `cd demo-69-grounded-terms-extraction`.
+> Check: `pwd` ends with `demo-69-grounded-terms-extraction`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-69-grounded-terms-extraction`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

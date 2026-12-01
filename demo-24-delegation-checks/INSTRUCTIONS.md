@@ -1,5 +1,13 @@
 # Demo 24: Delegation Checks — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-24-delegation-checks/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-24-delegation-checks`.
+> Already cloned? From the repository root, `cd demo-24-delegation-checks`.
+> Check: `pwd` ends with `demo-24-delegation-checks`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-24-delegation-checks`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

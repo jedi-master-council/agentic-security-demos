@@ -1,5 +1,13 @@
 # Demo 64: Socratic Answer Guard — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-64-answer-guard/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-64-answer-guard`.
+> Already cloned? From the repository root, `cd demo-64-answer-guard`.
+> Check: `pwd` ends with `demo-64-answer-guard`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-64-answer-guard`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

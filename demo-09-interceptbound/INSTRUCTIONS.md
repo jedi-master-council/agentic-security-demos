@@ -1,5 +1,13 @@
 # Demo 09: InterceptBound — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-09-interceptbound/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-09-interceptbound`.
+> Already cloned? From the repository root, `cd demo-09-interceptbound`.
+> Check: `pwd` ends with `demo-09-interceptbound`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-09-interceptbound`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > Concepts: [README.md](README.md) · Full course lab: [../docs/course/lab-09-interceptbound.md](../docs/course/lab-09-interceptbound.md)
 
@@ -21,7 +29,7 @@
 
 ## Step 0 — Enter the Demo Directory
 
-From the **repository root**:
+If you are not already in the demo folder, from the **repository root**:
 
 ```bash
 cd demo-09-interceptbound

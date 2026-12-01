@@ -1,5 +1,13 @@
 # Demo 70: SoD Conflicts — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-70-sod-conflicts/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-70-sod-conflicts`.
+> Already cloned? From the repository root, `cd demo-70-sod-conflicts`.
+> Check: `pwd` ends with `demo-70-sod-conflicts`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-70-sod-conflicts`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

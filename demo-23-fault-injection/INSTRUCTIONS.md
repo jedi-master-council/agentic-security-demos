@@ -1,5 +1,13 @@
 # Demo 23: Agent Pipeline Fault Injection — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-23-fault-injection/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-23-fault-injection`.
+> Already cloned? From the repository root, `cd demo-23-fault-injection`.
+> Check: `pwd` ends with `demo-23-fault-injection`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-23-fault-injection`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

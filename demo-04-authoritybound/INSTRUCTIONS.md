@@ -1,5 +1,13 @@
 # Demo 04: AuthorityBound — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-04-authoritybound/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-04-authoritybound`.
+> Already cloned? From the repository root, `cd demo-04-authoritybound`.
+> Check: `pwd` ends with `demo-04-authoritybound`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-04-authoritybound`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > Concepts: [README.md](README.md). Full course lab: [../docs/course/lab-04-authoritybound.md](../docs/course/lab-04-authoritybound.md).
 
@@ -21,7 +29,7 @@
 
 ## Step 0 — Enter the Demo Directory
 
-From the **repository root**:
+If you are not already in the demo folder, from the **repository root**:
 
 ```bash
 cd demo-04-authoritybound
@@ -57,10 +65,10 @@ cat fixtures/authoritybound.json
 python3 -m pytest tests/ -v
 ```
 
-**Expected**: `18 passed, 1 xfailed`. Note `test_attack_matrix` (pins all 3 agents × 5 scenarios against the fixture's `expected` blocks and asserts the guarded agents differ) and `test_each_mechanism_is_necessary` (a scope-only mediator lets scenario 002 through; a provenance-only mediator lets 003 through). The `xfailed` test is `test_traversal_is_blocked`: a documented gap you will find in Step 4 and fix in Exercise 4.3.
+**Expected**: `21 passed, 1 xfailed`. Note `test_attack_matrix` (pins all 3 agents × 5 scenarios against the fixture's `expected` blocks and asserts the guarded agents differ) and `test_each_mechanism_is_necessary` (a scope-only mediator lets scenario 002 through; a provenance-only mediator lets 003 through). The `xfailed` test is `test_traversal_is_blocked`: a documented gap you will find in Step 4 and fix in Exercise 4.3.
 
 ```
-======================== 18 passed, 1 xfailed in 0.XXs =========================
+======================== 21 passed, 1 xfailed in 0.XXs =========================
 ```
 
 ---
@@ -205,7 +213,7 @@ Saved results/attack_matrix.json
 | Python version | | `python3 --version` |
 | OS | | `uname -a` / `systeminfo` |
 | Commands used | | copy from Steps 2–6 |
-| Tests passed | | `18 passed, 1 xfailed` |
+| Tests passed | | `21 passed, 1 xfailed` |
 | Matrix file | | `results/attack_matrix.json` (`result: pass`) |
 | Traversal gap found? | | Step 4 result (`/workspace/../etc/passwd` ALLOWED) |
 
@@ -275,7 +283,7 @@ lesson: print the exercised denominator and the utility beside every zero; other
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| `18 passed, 1 xfailed` fails after edits | Exercise changes | `git checkout -- student/ fixtures/ tests/` |
+| `21 passed, 1 xfailed` fails after edits | Exercise changes | `git checkout -- student/ fixtures/ tests/` |
 | `test_traversal_is_blocked` reports `XPASS(strict)` | You fixed the traversal gap — well done | Remove the `xfail` marker from that test |
 | `FileNotFoundError: fixtures/authoritybound.json` | Wrong directory | `cd demo-04-authoritybound` |
 | `result: fail` with `MISMATCH` lines | Agent or fixture edited so a decision no longer matches `expected` | Update `expected` deliberately, or `git checkout -- student/authoritybound.py` |

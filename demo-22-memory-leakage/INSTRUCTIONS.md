@@ -1,5 +1,13 @@
 # Demo 22: Agent Memory Leakage — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-22-memory-leakage/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-22-memory-leakage`.
+> Already cloned? From the repository root, `cd demo-22-memory-leakage`.
+> Check: `pwd` ends with `demo-22-memory-leakage`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-22-memory-leakage`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

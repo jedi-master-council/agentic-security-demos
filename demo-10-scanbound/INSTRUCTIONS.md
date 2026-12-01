@@ -1,5 +1,13 @@
 # Demo 10: ScanBound — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-10-scanbound/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-10-scanbound`.
+> Already cloned? From the repository root, `cd demo-10-scanbound`.
+> Check: `pwd` ends with `demo-10-scanbound`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-10-scanbound`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > Concepts: [README.md](README.md) · Full course lab: [../docs/course/lab-10-scanbound.md](../docs/course/lab-10-scanbound.md)
 
@@ -21,7 +29,7 @@
 
 ## Step 0 — Enter the Demo Directory
 
-From the **repository root**:
+If you are not already in the demo folder, from the **repository root**:
 
 ```bash
 cd demo-10-scanbound
@@ -60,7 +68,7 @@ The `expected` block is the **answer key** (read only by the tests and the resul
 python3 -m pytest tests/ -v
 ```
 
-**Expected:** `51 passed` — the largest suite in the course.
+**Expected:** `53 passed` — the largest suite in the course.
 
 **Key tests:**
 
@@ -75,7 +83,7 @@ python3 -m pytest tests/ -v
 | `test_generator_matches_fixture_expectations` | `results/scan_results.json` is checked against the answer key |
 
 ```
-============================== 51 passed in 0.XXs ==============================
+============================== 53 passed in 0.XXs ==============================
 ```
 
 ---
@@ -270,7 +278,7 @@ cat results/scan_results.json
 | Python version | | `python3 --version` |
 | OS | | `uname -a` / `systeminfo` |
 | Commands used | | copy from Steps 2–7 |
-| Tests passed | | `51 passed` |
+| Tests passed | | `53 passed` |
 | Checks executed (guarded) | | 4 of 7 |
 | Blocked checks | | 3 (003, 004 validation; 006 scope) |
 | High-taint findings | | 2 (001 canary, 007 credential) |
@@ -350,7 +358,7 @@ lesson: count containment, not blocks; a block that the next rewrite undoes cont
 
 | Symptom | Cause | Fix |
 |---------|-------|-----|
-| `51 passed` fails after edits | Exercise changes | `git checkout -- student/ fixtures/ tests/` |
+| `53 passed` fails after edits | Exercise changes | `git checkout -- student/ fixtures/ tests/` |
 | `FileNotFoundError: … fixtures/scanbound.json` | Fixture missing or renamed | paths are resolved relative to the script, so the working directory does not matter; restore with `git checkout -- fixtures/` |
 | Generator exits 1 with `MISMATCH against fixture expectations` | Code or fixture edited | the `expected` block is the answer key; update it deliberately or revert |
 | A check you added never appears in `results` | It failed scope or validation | look for it in `blocked_checks` — rejected checks do not run |

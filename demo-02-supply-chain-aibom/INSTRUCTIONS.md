@@ -1,5 +1,13 @@
 # Demo 02: Supply Chain & AIBOM Drift — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-02-supply-chain-aibom/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-02-supply-chain-aibom`.
+> Already cloned? From the repository root, `cd demo-02-supply-chain-aibom`.
+> Check: `pwd` ends with `demo-02-supply-chain-aibom`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-02-supply-chain-aibom`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > Concepts: [README.md](README.md). Full course lab: [../docs/course/lab-02-supply-chain-aibom.md](../docs/course/lab-02-supply-chain-aibom.md).
 
@@ -21,7 +29,7 @@
 
 ## Step 0 — Enter the Demo Directory
 
-From the **repository root**:
+If you are not already in the demo folder, from the **repository root**:
 
 ```bash
 cd demo-02-supply-chain-aibom
@@ -71,10 +79,10 @@ python3 -m pytest tests/ -v
 
 ```
 tests/test_aibom_drift.py::TestExercises::test_exercise_json_results PASSED
-============================== 17 passed in 0.XXs ==============================
+============================== 20 passed in 0.XXs ==============================
 ```
 
-✅ **Checkpoint**: `17 passed`. Fix environment before continuing if not.
+✅ **Checkpoint**: `20 passed`. Fix environment before continuing if not.
 
 ---
 
@@ -237,7 +245,7 @@ too long  -> compliant=False  ['duration exceeds max_duration_hours=24']
 | Python version | | `python3 --version` |
 | OS | | `uname -a` / `systeminfo` |
 | Commands used | | copy exactly from Steps 2–5 |
-| Tests passed | | `17 passed` |
+| Tests passed | | `20 passed` |
 | Gate verdicts | | 4 × ✓ "Matches expected" (Step 3) |
 | CI exit codes | | `0`, `1`, `0` (Step 4) |
 | Result file | | `results/drift_results.json` |
@@ -248,7 +256,7 @@ too long  -> compliant=False  ['duration exceeds max_duration_hours=24']
 
 ## Alternative: One-Command Run
 
-From the **repository root**:
+From the **repository root**: `make demo DEMO=02`
 
 ```bash
 make demo DEMO=02

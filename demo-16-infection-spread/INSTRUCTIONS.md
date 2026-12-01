@@ -1,5 +1,13 @@
 # Demo 16: Infection Spread — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-16-infection-spread/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-16-infection-spread`.
+> Already cloned? From the repository root, `cd demo-16-infection-spread`.
+> Check: `pwd` ends with `demo-16-infection-spread`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-16-infection-spread`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---
@@ -34,7 +42,7 @@ From this directory:
 python3 -m pytest tests/ -v
 ```
 
-**Expected**: `5 passed` (determinism, uncontained 6/6, chain containment 2/6,
+**Expected**: `7 passed` (determinism, uncontained 6/6, chain containment 2/6,
 chain R0, results parity).
 
 ## Step 2 — Run the Spread
@@ -109,7 +117,7 @@ lesson: compare with an uninstructed code in the same position; most of the 'spr
 | Field | Your run |
 |-------|----------|
 | Python version | |
-| `pytest` result | 5 passed / ___ failed |
+| `pytest` result | 7 passed / ___ failed |
 | R0 (chain) | ___ |
 | Uncontained / Chain contained | ___ / ___ |
 | Commit | Git SHA or `local` |

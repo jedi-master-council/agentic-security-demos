@@ -1,5 +1,13 @@
 # Demo 05: EVIAssure — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-05-eviassure/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-05-eviassure`.
+> Already cloned? From the repository root, `cd demo-05-eviassure`.
+> Check: `pwd` ends with `demo-05-eviassure`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-05-eviassure`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > Concepts: [README.md](README.md). Full course lab: [../docs/course/lab-05-eviassure.md](../docs/course/lab-05-eviassure.md).
 
@@ -21,7 +29,7 @@
 
 ## Step 0 — Enter the Demo Directory
 
-From the **repository root**:
+If you are not already in the demo folder, from the **repository root**:
 
 ```bash
 cd demo-05-eviassure

@@ -1,5 +1,13 @@
 # Demo 49: Authority Invariance under Model Fallback — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-49-tier-fallback-authority-invariance/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-49-tier-fallback-authority-invariance`.
+> Already cloned? From the repository root, `cd demo-49-tier-fallback-authority-invariance`.
+> Check: `pwd` ends with `demo-49-tier-fallback-authority-invariance`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-49-tier-fallback-authority-invariance`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ## ⏱️ Overview

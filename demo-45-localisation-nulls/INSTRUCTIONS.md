@@ -1,5 +1,13 @@
 # Demo 45: Exact Nulls — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-45-localisation-nulls/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-45-localisation-nulls`.
+> Already cloned? From the repository root, `cd demo-45-localisation-nulls`.
+> Check: `pwd` ends with `demo-45-localisation-nulls`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-45-localisation-nulls`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

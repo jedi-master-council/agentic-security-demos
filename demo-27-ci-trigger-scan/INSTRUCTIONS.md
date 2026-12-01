@@ -1,5 +1,13 @@
 # Demo 27: CI Trigger Scan — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-27-ci-trigger-scan/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-27-ci-trigger-scan`.
+> Already cloned? From the repository root, `cd demo-27-ci-trigger-scan`.
+> Check: `pwd` ends with `demo-27-ci-trigger-scan`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-27-ci-trigger-scan`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

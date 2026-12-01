@@ -1,5 +1,13 @@
 # Demo 78: Sequential Covering — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-78-sequential-covering/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-78-sequential-covering`.
+> Already cloned? From the repository root, `cd demo-78-sequential-covering`.
+> Check: `pwd` ends with `demo-78-sequential-covering`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-78-sequential-covering`, then retry.
+
 > **Step-by-step guide for students.** For the concepts see [README.md](README.md).
 
 ---

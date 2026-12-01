@@ -1,5 +1,13 @@
 # Demo 38: Assurance Claims — Execution Instructions
 
+> **Where to run this.** All commands below run inside `demo-38-assurance-claims/`.
+> First time: `git clone https://github.com/jedi-master-council/agentic-security-demos.git`
+> then `cd agentic-security-demos/demo-38-assurance-claims`.
+> Already cloned? From the repository root, `cd demo-38-assurance-claims`.
+> Check: `pwd` ends with `demo-38-assurance-claims`; `ls` shows `student/`, `tests/` and `fixtures/`.
+> If `cd` says `no such file or directory`, you were not in the repository root:
+> `cd` to the folder that contains `demo-38-assurance-claims`, then retry.
+
 > **Step-by-step guide for students and study participants.**
 > For the conceptual background see [README.md](README.md).
 
