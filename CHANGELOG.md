@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed (teaching run-through, 1 December 2026)
 - Every `INSTRUCTIONS.md` now opens with a "Where to run this" note: clone, `cd` into the demo folder, verify `pwd`/`ls`, and recover when `cd` says `no such file or directory`. This is the failure that stopped the first classroom run.
+- README and quickstart paste-ready blocks no longer contain shell comments, and both explain the zsh `command not found: #` trap (`setopt interactive_comments`).
 - Stale test counts corrected in demos 01, 02, 03, 04, 06, 10, 11, 16, 20, 21, 43 and 48. Demo 31 now names the existing `student/run_declarations.py` and `results/declarations.json` instead of the removed `run_scopes.py`/`scopes.json`.
 - Course labs and the setup guide now state the real totals: 90 demos, 880 tests (879 passed, 1 expected `xfailed`). README, CONTRIBUTING and the docs index now agree on 90 in-repository demos plus three journal-first demos (91–93) with code in separate repositories.
 - Added `tools/check_instructions.py`, `make check-instructions` and a CI step. The check runs every suite, compares its pass count with the figure stated in `INSTRUCTIONS.md`, and fails if a referenced `student/*.py` file is missing.

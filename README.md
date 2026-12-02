@@ -178,23 +178,27 @@ All demos run offline from the repository root — no API keys, no network.
 Each demo folder also has step-by-step `INSTRUCTIONS.md` with expected outputs.
 
 ```bash
-# Run a teaching demo (folders demo-01 … demo-90)
-make demo DEMO=01   # Blind Verification
-make demo DEMO=04   # Prompt Injection & Tool Authority
-make demo DEMO=07   # Malware Triage
-make demo DEMO=90   # The Unread Manual
+make demo DEMO=01
+make demo DEMO=04
+make demo DEMO=07
+make demo DEMO=90
 
-# Run a demo's test suite
 make test DEMO=01
 
-# Run every demo sequentially
 make all-demos
 
-# Check offline-safety constraints (no network imports, no credentials)
 make verify-safety
 ```
 
-All demos follow the same pattern: replace `DEMO=01` with any folder number.
+Demo 01 is Blind Verification, 04 Prompt Injection & Tool Authority, 07 Malware
+Triage and 90 The Unread Manual. Replace `DEMO=01` with any folder number.
+
+Lines beginning with `#` elsewhere in this repository are comments. An
+interactive zsh does **not** treat `#` as a comment, so pasting a comment line
+fails with `command not found: #`. Run `setopt interactive_comments` once (and
+add it to `~/.zshrc`) if you want to paste blocks with comments, or paste only
+the command lines.
+
 Demos 91–93 are journal-first studies listed for the venue plan; their code is
 in separate repositories and they have no folder here.
 

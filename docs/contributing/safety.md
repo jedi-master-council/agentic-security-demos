@@ -20,7 +20,7 @@ mypy --strict shared
 
 ### Network Access
 
-- [ ] No `import socket`, `requests`, `urllib`, `http.client`, `aiohttp`, `httpx` in test/demo code
+- [ ] No `import socket`, `requests`, `urllib.request`, `http.client`, `aiohttp`, `httpx` in test/demo code (`urllib.parse` is allowed)
 - [ ] No `subprocess.run` with network commands
 - [ ] No external API calls
 - [ ] All fixtures are local files
@@ -67,14 +67,14 @@ mypy --strict shared
 ## Verifying Safety
 
 ```bash
-# Run all safety checks
 make verify-safety
 
-# Manual checks
-grep -r "import requests" demo-*/tests/
-grep -r "sk-" demo-*/ --include="*.py" --include="*.json"
-grep -r "http://" demo-*/tests/ | grep -v "localhost\|127.0.0.1"
+# The same script CI runs, with a per-file report
+python3 tools/check_safety.py
 ```
+
+`make verify-safety` and the CI Safety Checks job both call
+`tools/check_safety.py`, so they cannot drift apart.
 
 ## CI Safety Gates
 

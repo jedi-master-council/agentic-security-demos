@@ -131,22 +131,18 @@ tests/test_blind_verification.py::TestBlindVerification::test_scenarios_exist PA
 make verify-safety
 ```
 
-**What this does**: Four grep-based scans across all demo code:
-1. **Network imports in tests** — searches test files for `import socket`, `import requests`, `import urllib`, `import http.client`, `import aiohttp`, `import httpx`
-2. **Credential patterns** — searches all `.py`/`.json` files for `sk-`, `ghp_`, `github_pat_`, `AWS_SECRET`, `BEGIN PRIVATE`, `-----BEGIN`
-3. **External URLs in tests** — finds `http://`/`https://` in tests, excluding `localhost`, `127.0.0.1`, `example.com`
-4. **Network imports in runtime code** — searches every `demo-*/student/` module and `shared/` for the same network libraries (`urllib.parse`, a pure string helper, is allowed)
+**What this does**: One script, `tools/check_safety.py`, applies four rules:
+1. **Network imports in tests** — test files must not import `socket`, `requests`, `urllib.request`, `http.client`, `aiohttp` or `httpx`
+2. **Network imports in runtime code** — the same rule for every `demo-*/student/` module and `shared/` (`shared/reproducibility.py` is exempt: it imports `socket` only to replace it with a guard that raises)
+3. **Credential-shaped strings** — matches token shapes (`sk-` plus 20 characters, `ghp_` plus 30, `AKIA` plus 16, private-key headers), so ordinary words such as `risk-assessment` are not false positives
+4. **External URLs in tests** — parses each URL and allows only `localhost`, `example.com`/`.org`/`.net` and RFC 1918 addresses
 
 **Why it matters**: This is the *same check CI runs on every pull request*. It is a static scan — it proves the code never *imports* a network library, not that a socket could never be opened by other means — so several demos also carry a runtime test that runs the whole demo with `socket.socket`/`create_connection`/`getaddrinfo` replaced by a function that raises (`shared.reproducibility.enforce_offline` installs the same guard for your own scripts). Understanding both teaches you how safety guarantees are mechanically enforced, not just promised. In Module 10, you'll build similar validators yourself.
 
 **Expected output**:
 ```
 === Verifying safety constraints ===
-Checking for network imports in test files...
-Checking for credentials...
-Checking for external URLs in tests...
-Checking for network imports in student modules and shared/...
-=== Safety verification passed ===
+Safety check passed: no network imports, no credential-shaped strings, no external URLs in tests
 ```
 
 ---

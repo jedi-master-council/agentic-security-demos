@@ -51,16 +51,14 @@ CMD ["make", "test"]
 ## Verifying Installation
 
 ```bash
-# Run all tests
 make test
-
-# Expected output: "=== All tests passed ==="
-# 880 tests across the 90 demo directories + shared/
-
-# Quick safety check
 make verify-safety
-# Should output: "=== Safety verification passed ==="
 ```
+
+`make test` ends with `=== All tests passed ===` and runs 880 tests across the
+90 demo directories plus `shared/` (879 passed, 1 expected `xfailed`).
+`make verify-safety` ends with
+`Safety check passed: no network imports, no credential-shaped strings, no external URLs in tests`.
 
 ## Updating
 

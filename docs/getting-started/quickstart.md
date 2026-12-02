@@ -20,20 +20,16 @@ make setup
 ## Running Tests
 
 ```bash
-# All demos (880 tests)
 make test
-
-# Specific demo
 make test DEMO=01
 ```
+
+`make test` runs all 880 tests (879 passed, 1 expected `xfailed`).
 
 ## Running Demos
 
 ```bash
-# Run specific demo
 make demo DEMO=01
-
-# All demos sequentially
 make all-demos
 ```
 
@@ -64,6 +60,8 @@ Each demo produces:
 | Tests fail with network error | Check `make verify-safety` |
 | Permission denied | Ensure `make` is executable |
 | Python version error | Use Python 3.11+ |
+| `command not found: #` | zsh does not treat `#` as a comment when you paste interactively; run `setopt interactive_comments` or paste only the command lines |
+| `no such file or directory` after `cd demo-…` | You are not in the repository root; `cd` to the folder that contains the demo folders (see [Installation](#installation)) |
 
 ## Next Steps
 
