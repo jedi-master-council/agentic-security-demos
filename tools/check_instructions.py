@@ -49,6 +49,20 @@ def main() -> int:
     failures: list[str] = []
     checked = 0
 
+    numbers = sorted(
+        int(match.group(1))
+        for demo in demos
+        if (match := re.match(r"demo-(\d+)-", demo.name))
+    )
+    missing_numbers = [n for n in range(1, 91) if n not in numbers]
+    if missing_numbers:
+        failures.append(
+            "demo folders missing for numbers: "
+            + ", ".join(f"{n:02d}" for n in missing_numbers)
+        )
+    if len(demos) != 90:
+        failures.append(f"expected 90 demo folders, found {len(demos)}")
+
     for demo in demos:
         instructions = demo / "INSTRUCTIONS.md"
         if not instructions.exists():
@@ -57,6 +71,9 @@ def main() -> int:
         text = instructions.read_text()
         expected = expected_passed(text)
         missing = missing_scripts(demo, text)
+
+        if "Where to run this" not in text:
+            failures.append(f"{demo.name}: INSTRUCTIONS.md lacks the run-location note")
 
         for ref in missing:
             failures.append(f"{demo.name}: INSTRUCTIONS.md runs missing file {ref}")
