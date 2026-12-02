@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (demos 91–93 in the teaching repository, 2 December 2026)
+- Added full teaching versions of demos 91 (Tutor Feedback Fidelity), 92 (Adversarial Testimony) and 93 (Pipeline Reliability): synthetic fixtures, student scripts, 8 tests each, procedure and worked-example figures, `INSTRUCTIONS.md`, results and venue notes.
+- The root `Makefile`, the CI matrix and `tools/check_instructions.py` now cover 93 demos; the check requires numbers 01–93 and enforces the run-location note in every `INSTRUCTIONS.md`.
+- Updated the README, `CONTRIBUTING.md`, the docs index, the demos overview, the release template and the course docs to 93 demos and 904 tests (903 passed, 1 expected `xfailed`).
+- Replaced the earlier "code in a separate repository" notes for 91–93: the teaching versions are simplified, offline extracts of the journal-first research procedures.
+
 ### Fixed (teaching run-through, 1 December 2026)
 - Every `INSTRUCTIONS.md` now opens with a "Where to run this" note: clone, `cd` into the demo folder, verify `pwd`/`ls`, and recover when `cd` says `no such file or directory`. This is the failure that stopped the first classroom run.
 - README and quickstart paste-ready blocks no longer contain shell comments, and both explain the zsh `command not found: #` trap (`setopt interactive_comments`).

@@ -4,7 +4,7 @@
 
 <h1 align="center">Agentic AI Security Demos</h1>
 <p align="center">
-  <strong>90 reproducible teaching demos for agentic AI security, plus three journal-first demos (91–93) whose code lives in separate repositories: prompt injection, tool authority, supply chains, memory, provenance and evaluation. Research prototypes target venues including IEEE S&amp;P, USENIX Security, CCS, NDSS, EuroS&amp;P and DSN. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
+  <strong>93 reproducible teaching demos for agentic AI security: prompt injection, tool authority, supply chains, memory, provenance and evaluation. Research prototypes target venues including IEEE S&amp;P, USENIX Security, CCS, NDSS, EuroS&amp;P and DSN. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
 </p>
 
 > **Teaching demos, not publications.** A demo may later become a paper; none is a publication claim. Venue names are intended targets only. Fixtures are synthetic and run offline.
@@ -125,9 +125,9 @@
 | 88 | **Detection Benchmark: Injected Actions** | A labelled injected-action detection benchmark with baseline detectors and per-stratum metrics | 🔵 <a href="https://raid2027.org/" target="_blank" rel="noopener noreferrer">RAID 2027</a> |
 | 89 | **Tool-Schema Interpretation Divergence** | Where frameworks interpret the same tool schema differently | 🔵 <a href="https://conf.researchr.org/track/icse-2028/icse-2028-papers" target="_blank" rel="noopener noreferrer">ICSE 2028</a> |
 | 90 | **The Unread Manual** | Whether coding agents read the repository guidance they can see | 🟡 <a href="https://link.springer.com/journal/10664" target="_blank" rel="noopener noreferrer">EMSE</a> |
-| 91 | **Tutor Feedback Fidelity** | LLM-generated tutor replies against authentic tutor replies on OULAD forum threads: moves, personalisation, safety (code in a separate repository) | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence" target="_blank" rel="noopener noreferrer">Computers &amp; Education: AI</a> |
-| 92 | **Adversarial Testimony** | Epistemic trust and deference for agent reports whose information channels can be corrupted (code in a separate repository) | 🔵 <a href="https://link.springer.com/journal/11023" target="_blank" rel="noopener noreferrer">Minds and Machines</a> |
-| 93 | **Pipeline Reliability** | Failure-mode taxonomy, hazard rates and Bayesian fault trees from public execution traces (code in a separate repository) | 🔵 <a href="https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety" target="_blank" rel="noopener noreferrer">Reliability Eng. &amp; System Safety</a> |
+| 91 | **Tutor Feedback Fidelity** | LLM-generated tutor replies against authentic replies: pedagogical moves, personalisation, leakage and hallucination | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-education-artificial-intelligence" target="_blank" rel="noopener noreferrer">Computers &amp; Education: AI</a> |
+| 92 | **Adversarial Testimony** | Epistemic trust and deference for agent reports whose information channels can be corrupted | 🔵 <a href="https://link.springer.com/journal/11023" target="_blank" rel="noopener noreferrer">Minds and Machines</a> |
+| 93 | **Pipeline Reliability** | Failure-mode taxonomy, hazard rates and design levers for multi-stage agent pipelines | 🔵 <a href="https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety" target="_blank" rel="noopener noreferrer">Reliability Eng. &amp; System Safety</a> |
 
 Each demo is self-contained and reproducible. Its README has a **How it works** section: a procedure figure, a step-by-step list mapped to files, and a worked example from the demo's own output. Figures rebuild with `python3 tools/figures/build.py` (see `tools/figures/README.md`). Each demo also has:
 
@@ -153,7 +153,7 @@ pip install -e ".[dev]"
 # Run every demo's test suite
 make test
 
-# Run one demo's suite (folders demo-01 … demo-90)
+# Run one demo's suite (folders demo-01 … demo-93)
 make test DEMO=01
 ```
 
@@ -170,7 +170,7 @@ cd agentic-security-demos
 ```
 
 Check that you are in the right place: `pwd` ends with `agentic-security-demos`
-and `ls` shows `demo-01-blind-verification` … `demo-90-unread-manual`.
+and `ls` shows `demo-01-blind-verification` … `demo-93-pipeline-reliability`.
 `cd demo-01-blind-verification` only works **after** the `cd` above; from your
 home folder it fails with `no such file or directory`.
 
@@ -182,6 +182,7 @@ make demo DEMO=01
 make demo DEMO=04
 make demo DEMO=07
 make demo DEMO=90
+make demo DEMO=93
 
 make test DEMO=01
 
@@ -199,8 +200,8 @@ fails with `command not found: #`. Run `setopt interactive_comments` once (and
 add it to `~/.zshrc`) if you want to paste blocks with comments, or paste only
 the command lines.
 
-Demos 91–93 are journal-first studies listed for the venue plan; their code is
-in separate repositories and they have no folder here.
+Demos 91–93 are journal-first studies; the teaching versions here are simplified,
+synthetic extracts of the research procedure.
 
 To work inside one demo instead, `cd demo-06-reconscope` and follow its
 `INSTRUCTIONS.md`. Every such file opens with a "Where to run this" note and a

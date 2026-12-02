@@ -54,14 +54,14 @@ def main() -> int:
         for demo in demos
         if (match := re.match(r"demo-(\d+)-", demo.name))
     )
-    missing_numbers = [n for n in range(1, 91) if n not in numbers]
+    missing_numbers = [n for n in range(1, 94) if n not in numbers]
     if missing_numbers:
         failures.append(
             "demo folders missing for numbers: "
             + ", ".join(f"{n:02d}" for n in missing_numbers)
         )
-    if len(demos) != 90:
-        failures.append(f"expected 90 demo folders, found {len(demos)}")
+    if len(demos) != 93:
+        failures.append(f"expected 93 demo folders, found {len(demos)}")
 
     for demo in demos:
         instructions = demo / "INSTRUCTIONS.md"

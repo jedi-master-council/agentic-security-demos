@@ -1,4 +1,4 @@
-"""Figure 2 adapters, demos 61-90."""
+"""Figure 2 adapters, demos 61-93."""
 import plots as P
 from worked_a import J, _gb
 
@@ -327,3 +327,61 @@ def _(d):
            kinds=["agent", "neutral", "good"], fmt="{:.2f}", ylabel="resolved share", ylim=(0, 1))
     return fig, ("README is visible in every run and opened in three; the naive comparison says readers resolve less often, "
                  "but within the same task the difference vanishes.")
+
+
+@reg("91")
+def _(d):
+    r = J(d, "fidelity.json")
+    arms = r["arms"]
+    fig, (a, b) = P.panels(2, widths=[1.25, 1], titles=["Fidelity by arm", "Personalisation by condition"])
+    cats = ["context-free", "context-aware"]
+    P.grouped(a, cats, [("move agreement", [arms[c]["move_agreement"] for c in cats], "good"),
+                        ("leakage", [arms[c]["leakage_rate"] for c in cats], "bad"),
+                        ("hallucination", [arms[c]["hallucination_rate"] for c in cats], "agent")],
+              fmt="{:.2f}", ylabel="rate", ylim=(0, 1.05))
+    cond = r["conditions"]
+    keys = ["context-free/A", "context-free/B", "context-aware/A", "context-aware/B"]
+    P.bars(b, ["cf-A", "cf-B", "ca-A", "ca-B"], [cond[k]["mean_referents"] for k in keys],
+           kinds=["neutral", "neutral", "good", "good"], fmt="{:.2f}",
+           ylabel="learner referents per reply", ylim=(0, 1.9))
+    return fig, ("The context-aware arm personalises more, but both arms still leak answers; "
+                 "family A is the only condition that keeps most scaffolds without hallucinating.")
+
+
+@reg("92")
+def _(d):
+    r = J(d, "testimony.json")["policies"]
+    names = ["naive", "reputation", "provenance", "vigilant", "audited"]
+    fig, (a, b) = P.panels(2, widths=[1.35, 1], titles=["Deference errors by policy", "Justified deference (of 12)"])
+    P.grouped(a, [n.replace("provenance", "prov.") for n in names],
+              [("false deference", [r[n]["false_deference"] for n in names], "bad"),
+               ("false caution", [r[n]["false_caution"] for n in names], "agent")],
+              fmt="{:d}", ylabel="reports", ylim=(0, 7))
+    P.bars(b, ["naive", "rep.", "prov.", "vig.", "audit"],
+           [r[n]["justified"] for n in names],
+           kinds=["neutral", "neutral", "neutral", "neutral", "good"], fmt="{:d}",
+           ylabel="reports", ylim=(0, 12))
+    return fig, ("Reputation accepts every corrupted report; provenance trades false deference for false caution, "
+                 "and auditing independence removes the last false deference.")
+
+
+@reg("93")
+def _(d):
+    r = J(d, "reliability.json")
+    stages = r["stages"]
+    fig, (a, b, c) = P.panels(3, widths=[1, 1, 1.3], titles=["Hazard by stage", "Failure modes", "Success under each lever"])
+    P.bars(a, ["plan", "retr.", "act", "verify", "submit"], [s["hazard"] for s in stages],
+           kinds=["agent"] * len(stages), fmt="{:.2f}", ylabel="hazard", ylim=(0, 0.2), rotate=30)
+    modes = r["failure_modes"]
+    mode_keys = ["planning", "environment_fault", "tool_misuse", "verification_gap", "budget_exhaustion"]
+    P.hbars(b, ["planning", "env. fault", "tool misuse", "verify gap", "budget"],
+            [modes[k] for k in mode_keys], kinds=["bad"] * len(mode_keys), fmt="{:d}",
+            xlabel="tasks", xlim=(0, 5))
+    levers = r["levers"]
+    order = ["baseline", "retries", "verifier gate", "redundancy (adjusted)", "all levers"]
+    P.bars(c, ["base", "retry", "verify", "redun.", "all"],
+           [levers[k]["success"] for k in order],
+           kinds=["neutral", "good", "good", "agent", "good"], fmt="{:.2f}",
+           ylabel="task success", ylim=(0, 0.8))
+    return fig, ("Five stages at 5–16% hazard leave a 60% success rate; retries and the verifier gate "
+                 "buy more than common-cause-adjusted redundancy.")

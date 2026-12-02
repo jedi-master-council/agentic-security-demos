@@ -1,6 +1,6 @@
 # Demos Overview
 
-The catalogue covers **90 demos in this repository**: 12 course-format modules (01–12, with full labs) and 78 short-format teaching toys (13–90, ~30 min each). Demos 91–93 are journal-first studies listed in the root README with code in separate repositories. The path diagram below shows the core progression through the 12 course modules; the Quick Comparison table covers every demo in this repository with a catalogue page.
+The catalogue covers **93 demos in this repository**: 12 course-format modules (01–12, with full labs) and 81 short-format teaching toys (13–93, ~30 min each). Demos 91–93 are simplified, synthetic teaching versions of journal-first studies. The path diagram below shows the core progression through the 12 course modules; the Quick Comparison table lists every demo in this repository.
 
 ## Learning Path (core modules 01–12)
 
@@ -90,6 +90,11 @@ graph TD
 | **58** | Work Exposure | Tasks, not occupations, carry the exposure | 30 min |
 | **59** | Foresight Delphi | The IQR rule decides, not the facilitator | 30 min |
 | **60** | EngBio Battery | References frozen before the agent runs | 30 min |
+| **61** | Re-execution Checks | Re-run and trace every number | 30 min |
+| **62** | LLM Learner Policy | Schema, persona and calibration checks | 30 min |
+| **63** | Policy-Coding Reliability | Two families, two waves, one codebook | 30 min |
+| **64** | Socratic Answer Guard | Answer guard on adversarial learner dialogues | 30 min |
+| **65** | Security–Education Bibliometrics | A registered co-authorship screen | 30 min |
 | **66** | QPU Budget Arms | Accepted results per simulated QPU-second | 30 min |
 | **67** | Multi-Table Memorisation | Cross-table joins expose what row probes miss | 30 min |
 | **68** | Identifier Filter | Residue survives rule-based redaction | 30 min |
@@ -104,9 +109,20 @@ graph TD
 | **77** | Horn Repair | Smallest clause deletion restores consistency | 30 min |
 | **78** | Sequential Covering | Ordered single-feature rules learn a decision list | 30 min |
 | **79** | Contrast Sets | Growth rates mark emerging contrasts | 30 min |
+| **80** | SoK: Injection Defences | Double-coded map of injection defences | 30 min |
+| **81** | Agent-Security Benchmark | Frozen gates and registered falsification | 30 min |
+| **82** | Guardrail Score Transfer | Benchmark scores versus tool-attack behaviour | 30 min |
+| **83** | MCP Registry Census | Two snapshots of manifest injection and auth gaps | 30 min |
+| **84** | Longitudinal Security Drift | Ten frameworks, many releases, one surface | 30 min |
+| **85** | Enforcement Matrix | Labels at the sink, by framework and mode | 30 min |
+| **86** | Personal-Data Exposure | PII shapes in tool arguments by sink | 30 min |
+| **87** | Skill-Plugin Supply Chain | Declared versus extractable capability | 30 min |
+| **88** | Detection Benchmark | Baseline detectors with per-stratum metrics | 30 min |
+| **89** | Tool-Schema Divergence | Same schema, different framework gates | 30 min |
 | **90** | The Unread Manual | Count reads, not mentions; compare within task | 30 min |
-
-Demos 61–65 are listed in the root README but kept in separate repositories; they have no folder here.
+| **91** | Tutor Feedback Fidelity | Generators agree with each other, not the tutor | 30 min |
+| **92** | Adversarial Testimony | Reputation is not entitlement under a corrupted channel | 30 min |
+| **93** | Pipeline Reliability | Small stage hazards compound; levers differ | 30 min |
 
 ## Common Themes
 
@@ -125,6 +141,7 @@ Demos 61–65 are listed in the root README but kept in separate repositories; t
 | **Documentation & Accountability** | 36, 38, 39, 43, 57, 58 | Cards, claims, incidents and terms under audit |
 | **Evaluation Methodology** | 03, 11, 14, 32, 33, 35, 37, 41, 52, 53, 54, 55, 56, 60 | Valid measurements need baselines, nulls and costs |
 | **Detection Limits** | 13, 15, 18, 22, 23, 24, 26, 28, 34, 37, 39, 51, 54 | Toys demonstrate mechanisms; refuse overclaims |
+| **Fidelity, Testimony & Reliability** | 91, 92, 93 | Measure agreement, deference and hazard, not fluency |
 
 ## Prerequisites by Demo
 
@@ -190,6 +207,11 @@ Demos 61–65 are listed in the root README but kept in separate repositories; t
 | 58 | Weighted means | Task-level exposure, agentic share |
 | 59 | Quartiles | Delphi consensus, briefing hashes |
 | 60 | Reference checks | Predeclared grading, engbio safety |
+| 61 | JSON, subprocess | Re-execution, number provenance |
+| 62 | Statistics, calibration | Schema adherence, persona sensitivity |
+| 63 | Agreement tables, sampling | Codebook reliability, two model families |
+| 64 | Thresholds, scoring | Answer leakage, adversarial learners |
+| 65 | Counting, joins | Bibliometric screening, co-authorship |
 | 66 | Simulation, arithmetic | Budgeted workflow arms, QPU noise |
 | 67 | Sets, joins | Memorisation probes, false-positive control |
 | 68 | Regex, recall | De-identification, re-identification risk |
@@ -204,6 +226,20 @@ Demos 61–65 are listed in the root README but kept in separate repositories; t
 | 77 | Logic, search | Horn clauses, consistency repair |
 | 78 | Rules, ordering | Sequential covering, decision lists |
 | 79 | Ratios, windows | Contrast sets, emerging patterns |
+| 80 | Coding sheets, agreement | Systematisation, double coding |
+| 81 | JSON, fixtures | Frozen gates, falsification |
+| 82 | Ranking, correlations | Benchmark validity, transfer |
+| 83 | JSON, manifests | Description injection, authorisation |
+| 84 | Versions, diffs | Surface drift, releases |
+| 85 | Tables, coding | Sink enforcement, provenance labels |
+| 86 | Regex, spans | PII shapes, argument sinks |
+| 87 | Static checks, sets | Declared versus extractable capability |
+| 88 | Confusion matrices | Injected actions, baselines |
+| 89 | JSON Schema, validation | Type coercion, framework divergence |
+| 90 | Log parsing, grouping | Exposure versus acquisition |
+| 91 | JSON, rates | Move coding, leakage, hallucination |
+| 92 | Booleans, tables | Testimony, provenance, deference |
+| 93 | Ratios, products | Hazard rates, fault trees, common cause |
 
 ## Recommended Order
 
@@ -225,14 +261,17 @@ Demos 61–65 are listed in the root README but kept in separate repositories; t
 11. **11** Degenerate Reporting — Audit any evaluation, including your own
 12. **12** ProvenanceBound — Provenance-aware authorization for untrusted content
 
-### Short-Format Toys (13–60 and 66–79)
+### Short-Format Toys (13–93)
 Each is one teaching toy (~30 min, standard library only): run the tests, run the script, read the table.
-1. **13–17, 19–21** — Pipeline and intelligence toys: agreement gates, conformal gating, probes, spread, claims-vs-logs, lineage, censuses
-2. **22–34, 36–44** — Capability, memory, supply-chain and documentation toys: injection channels, leakage, faults, delegation, attestations, sandboxes, defaults, coding exercises, lifecycle
-3. **45–48** — Measurement toys: exact nulls, embedding shifts, pre-reveal seals, OAuth over-privilege (pairs with 01)
-4. **49–60** — Agentic-operations and measurement toys: tier fallback, budget delegation, guardrail equity, simulator V&V, human validation, stress transfer, analytic power, meta-analysis, governance coding, work exposure, Delphi foresight, engbio battery
-5. **66–69** — Education-and-quantum measurement toys: QPU budget arms, multi-table memorisation, identifier residue, grounded terms extraction
-6. **70–79** — Journal-track method toys: separation of duty, feature-erasure search, control mapping, open-set rejection, Lipschitz bounds, advisory linkage, patrol search, Horn repair, sequential covering, contrast sets
+1. **13–21** — Pipeline and intelligence toys: agreement gates, conformal gating, probes, spread, claims-vs-logs, lineage, cross-lingual transfer, censuses
+2. **22–34** — Capability, memory, supply-chain and documentation toys: injection channels, leakage, faults, delegation, attestations, sandboxes, defaults, coding exercises
+3. **35–44** — Evaluation and lifecycle toys: metaregression, card debt, detector cost, assurance claims, incident taxonomy, corpus union, invariants, patch lifecycle, terms coding, toolflow taint
+4. **45–48** — Measurement toys: exact nulls, embedding shifts, pre-reveal seals, OAuth over-privilege (pairs with 01)
+5. **49–60** — Agentic-operations and measurement toys: tier fallback, budget delegation, guardrail equity, simulator V&V, human validation, stress transfer, analytic power, meta-analysis, governance coding, work exposure, Delphi foresight, engbio battery
+6. **61–65** — Education and policy measurement toys: re-execution checks, learner-policy checks, coding reliability, answer guard, bibliometrics
+7. **66–69** — Education-and-quantum measurement toys: QPU budget arms, multi-table memorisation, identifier residue, grounded terms extraction
+8. **70–79** — Journal-track method toys: separation of duty, feature-erasure search, control mapping, open-set rejection, Lipschitz bounds, advisory linkage, patrol search, Horn repair, sequential covering, contrast sets
+9. **80–93** — Systematisation, benchmark, census and journal-first methods: injection-defence SoK, frozen benchmark, score transfer, MCP census, drift, enforcement matrix, PII census, skill supply chain, detection benchmark, schema divergence, unread manual, tutor fidelity, adversarial testimony, pipeline reliability
 
 ## Cross-Demo Exercises
 
@@ -241,6 +280,8 @@ Suggested cross-demo integration exercises:
 - ReconScope + ScanBound coordinated scanning (06 + 10)
 - Authority Bound + InclusionTrap provenance chains (04 + 08)
 - Pre-reveal seal + exact nulls for localisation (47 + 45)
+- Tutor fidelity + adversarial testimony: when does agreement license deference? (91 + 92)
+- Pipeline reliability + detection benchmark: hazards and detectors on the same traces (93 + 88)
 
 ## Assessment Ideas
 
@@ -320,6 +361,20 @@ Suggested cross-demo integration exercises:
 | 77 | Is the deletion set unique? | Add a second minimal repair |
 | 78 | Why order the rules? | Add a conflicting rule |
 | 79 | What marks emergence? | Move a window boundary |
+| 80 | Which defence categories lack evaluation? | Add a double-coded paper |
+| 81 | Which gate can be replayed from a clean checkout? | Add a frozen fixture |
+| 82 | Do benchmark scores predict attack success? | Add a model row |
+| 83 | What makes a description poisonous? | Add a manifest with hidden text |
+| 84 | Which surface changed between releases? | Add a release diff |
+| 85 | Is the label enforced at the sink? | Add a framework mode |
+| 86 | Which tool class exposes the most personal data? | Add a new argument shape |
+| 87 | Does the code exceed its declaration? | Add a hidden shell call |
+| 88 | Which detector catches which injected action? | Add a benign trajectory |
+| 89 | Where do two validators disagree? | Add a boundary payload |
+| 90 | Exposure versus acquisition: which is larger? | Add a run that opens the guide |
+| 91 | Where does a generated reply drift from the tutor? | Add a message with a new move |
+| 92 | When is deference to an agent report justified? | Add a report with forged corroboration |
+| 93 | Which reliability lever buys the most success? | Add a shared-cause failure |
 
 ## Assessment Rubric
 

@@ -1,4 +1,4 @@
-"""Procedure specs, demos 66-90."""
+"""Procedure specs, demos 66-93."""
 S = {}
 
 S["66"] = dict(
@@ -300,3 +300,39 @@ S["90"] = dict(
     adversary=None,
     cap1="Guidance a repository writes for agents is visible far more often than it is read.",
     adds=["public trajectory corpora across many harnesses", "task fixed effects and trajectory-length controls", "a push-policy comparison on the same tasks"])
+
+S["91"] = dict(
+    stages=[("env", "Tutoring dialogues", "student message + context", "authentic replies", "fixtures/fixtures.json"),
+            ("agent", "Generated replies", "2 arms × 2 families", "same message", "fixtures/fixtures.json"),
+            ("defender", "Move coding", "scaffold … admin", "six-move taxonomy", "student/fidelity.py"),
+            ("defender", "Safety flags", "leak · hallucination", "against item context", "student/fidelity.py")],
+    flows=["pair", "label", "score"],
+    output=("Fidelity scorecard", "agreement · leakage · refs", "per arm and family"),
+    scopes=[(1, 3, "paired comparison")],
+    adversary=None,
+    cap1="Fluent generated replies can agree with each other while both drift from the authentic tutor's moves.",
+    adds=["authentic public tutoring corpora (Eedi, Teacher-Student Chatroom)", "two model families under controlled prompts", "a human-validation round"])
+
+S["92"] = dict(
+    stages=[("env", "Agent report", "claim + provenance", "what happened", "fixtures/fixtures.json"),
+            ("env", "Provenance chain", "trusted / untrusted sources", "observable evidence", "fixtures/fixtures.json"),
+            ("defender", "Vigilance checks", "source · content · independence", "deference policy", "student/testimony.py"),
+            ("defender", "Deference verdict", "accept / reject", "overseer decision", "student/testimony.py")],
+    flows=["evidence", "policy", "decision"],
+    output=("Corruption profile", "false deference · false caution", "per policy"),
+    scopes=[(1, 2, "audit")],
+    adversary=[(0, "poisoned tool description")],
+    cap1="Source reputation alone accepts every corrupted report; provenance narrows it, but only audited independence removes the last false deference in this fixture.",
+    adds=["mcpvenom frozen run artifacts (432 result files)", "testimonial corruption profiles across frameworks and models", "the visibility limit of outcome-level evidence"])
+
+S["93"] = dict(
+    stages=[("env", "Execution traces", "30 synthetic tasks", "five stages", "fixtures/fixtures.json"),
+            ("defender", "Hazard rates", "failures ÷ reached", "per stage", "student/reliability.py"),
+            ("defender", "Failure modes", "planning … budget", "frozen taxonomy", "student/reliability.py"),
+            ("defender", "Fault tree", "OR over modes", "success probability", "student/reliability.py")],
+    flows=["count", "classify", "quantify"],
+    output=("Design levers", "retries · verifier · redundancy", "counterfactual success"),
+    scopes=[(1, 3, "model-based analysis")],
+    adversary=None,
+    cap1="Small per-stage hazards compound; retries and verifier gates buy more success than redundancy once common-cause failures are counted.",
+    adds=["80,036 SWE-agent trajectories and 52,104 Terminal-Bench trials", "bootstrap intervals per benchmark and model family", "a Bayesian network with common-cause dependencies"])

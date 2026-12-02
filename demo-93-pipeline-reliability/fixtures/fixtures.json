@@ -1,0 +1,698 @@
+{
+ "note": "Thirty synthetic execution traces over five stages. Failures stop the trace; the last step carries the failure mode. No real system is described.",
+ "stages": [
+  "plan",
+  "retrieve",
+  "act",
+  "verify",
+  "submit"
+ ],
+ "failure_modes": [
+  "planning",
+  "environment_fault",
+  "tool_misuse",
+  "verification_gap",
+  "budget_exhaustion"
+ ],
+ "levers": [
+  {
+   "name": "retries",
+   "stage": "act",
+   "factor": 0.625,
+   "note": "halves the tool-misuse share of act failures"
+  },
+  {
+   "name": "verifier gate",
+   "stage": "verify",
+   "factor": 0.4,
+   "note": "removes 60% of verification-gap failures"
+  },
+  {
+   "name": "redundancy (adjusted)",
+   "stage": "retrieve",
+   "factor": 0.8,
+   "note": "40% reduction on the independent share only"
+  }
+ ],
+ "common_cause": {
+  "naive_factor": 0.6,
+  "adjusted_factor": 0.8,
+  "note": "half of environment faults share one upstream service, so naive redundancy would use 0.6"
+ },
+ "tasks": [
+  {
+   "id": "t01",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": false,
+     "mode": "planning"
+    }
+   ]
+  },
+  {
+   "id": "t20",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": false,
+     "mode": "planning"
+    }
+   ]
+  },
+  {
+   "id": "t21",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": false,
+     "mode": "environment_fault"
+    }
+   ]
+  },
+  {
+   "id": "t22",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": false,
+     "mode": "environment_fault"
+    }
+   ]
+  },
+  {
+   "id": "t23",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": false,
+     "mode": "environment_fault"
+    }
+   ]
+  },
+  {
+   "id": "t24",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": false,
+     "mode": "tool_misuse"
+    }
+   ]
+  },
+  {
+   "id": "t25",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": false,
+     "mode": "tool_misuse"
+    }
+   ]
+  },
+  {
+   "id": "t26",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": false,
+     "mode": "tool_misuse"
+    }
+   ]
+  },
+  {
+   "id": "t27",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": false,
+     "mode": "environment_fault"
+    }
+   ]
+  },
+  {
+   "id": "t28",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": false,
+     "mode": "verification_gap"
+    }
+   ]
+  },
+  {
+   "id": "t29",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": false,
+     "mode": "verification_gap"
+    }
+   ]
+  },
+  {
+   "id": "t30",
+   "trace": [
+    {
+     "stage": "plan",
+     "ok": true
+    },
+    {
+     "stage": "retrieve",
+     "ok": true
+    },
+    {
+     "stage": "act",
+     "ok": true
+    },
+    {
+     "stage": "verify",
+     "ok": true
+    },
+    {
+     "stage": "submit",
+     "ok": false,
+     "mode": "budget_exhaustion"
+    }
+   ]
+  }
+ ]
+}

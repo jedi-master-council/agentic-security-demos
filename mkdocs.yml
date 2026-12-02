@@ -123,6 +123,9 @@ nav:
     - Sequential Covering: demos/78-sequential-covering.md
     - Contrast Sets: demos/79-contrast-sets.md
     - Unread Manual: demos/90-unread-manual.md
+    - Tutor Feedback Fidelity: demos/91-tutor-feedback-fidelity.md
+    - Adversarial Testimony: demos/92-adversarial-testimony.md
+    - Pipeline Reliability: demos/93-pipeline-reliability.md
   - Venue Map: venues.md
   - Course:
     - Course Guide: course/COURSE_GUIDE.md

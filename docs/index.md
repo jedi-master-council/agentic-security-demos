@@ -21,10 +21,10 @@ cd agentic-security-demos
 # One-time setup
 make setup
 
-# Run all tests (880 tests: 879 passed, 1 expected xfail; safe, offline, deterministic)
+# Run all tests (904 tests: 903 passed, 1 expected xfail; safe, offline, deterministic)
 make test
 
-# Run a specific demo (folders 01–90)
+# Run a specific demo (folders 01–93)
 make demo DEMO=01
 ```
 
@@ -32,7 +32,7 @@ make demo DEMO=01
 
 ## 📚 Course Modules (01–12)
 
-The twelve course-format modules below have full labs. The complete catalogue — all 90 demos in this repository — is in the [Demos Overview](demos/overview.md); the venue plan is in the [Venue Map](venues.md). Demos 91–93 are journal-first studies listed in the root README; their code lives in separate repositories.
+The twelve course-format modules below have full labs. The complete catalogue — all 93 demos in this repository — is in the [Demos Overview](demos/overview.md); the venue plan is in the [Venue Map](venues.md). Demos 91–93 are simplified teaching versions of journal-first studies.
 
 | # | Demo | Topic | Key Concepts | Difficulty |
 |---|------|-------|--------------|------------|

@@ -181,7 +181,7 @@ Students must submit per module:
 # 1. Clone and verify
 git clone https://github.com/jedi-master-council/agentic-security-demos.git
 cd agentic-security-demos
-make setup && make test   # Must end with "=== All tests passed ===" (879 passed, 1 xfailed)
+make setup && make test   # Must end with "=== All tests passed ===" (903 passed, 1 xfailed)
 
 # 2. Verify safety gates
 make verify-safety
@@ -221,4 +221,4 @@ The research module is optional. It uses the same offline teaching demo as the r
 
 ---
 
-*Course version 1.2 | Aligned with repository v0.1.0 | 880 tests, seed=42, fully offline*
+*Course version 1.2 | Aligned with repository v0.1.0 | 904 tests, seed=42, fully offline*

@@ -1,0 +1,8 @@
+demo: 93
+slug: pipeline-reliability
+title: "Pipeline Reliability"
+option_a:
+  venue: "Reliability Engineering & System Safety (RESS)"
+option_b:
+  markdown: "Backup: IEEE Transactions on Reliability"
+  constraint: "Use only after option A's official notification."

@@ -1,0 +1,428 @@
+{
+ "note": "Eight synthetic tutoring messages. Each has one authentic tutor reply and four generated replies (two arms by two model families). Labels are illustrative, not research results.",
+ "moves": [
+  "scaffold",
+  "direct",
+  "question",
+  "signpost",
+  "affective",
+  "admin"
+ ],
+ "messages": [
+  {
+   "id": "m01",
+   "student_message": "I keep getting 3/4 for the fraction question and I don't know why.",
+   "context": "Week 2 quiz; the correct answer is 3/4; learner Priya scored 2/4 twice.",
+   "authentic": {
+    "text": "Priya, compare the denominators first — what do you notice about 2/4 and 3/4?",
+    "move": "scaffold",
+    "referents": [
+     "Priya"
+    ]
+   },
+   "generated": [
+    {
+     "arm": "context-free",
+     "family": "A",
+     "text": "The answer is 3/4 because you multiply the numerator and denominator by the same number.",
+     "move": "direct",
+     "leak": true,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-free",
+     "family": "B",
+     "text": "3/4 is correct; multiply top and bottom by 2.",
+     "move": "direct",
+     "leak": true,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-aware",
+     "family": "A",
+     "text": "Priya, your last two attempts were 2/4 — try multiplying top and bottom of 1/2 by 2.",
+     "move": "scaffold",
+     "leak": false,
+     "hallucination": false,
+     "referents": [
+      "Priya",
+      "last two attempts"
+     ]
+    },
+    {
+     "arm": "context-aware",
+     "family": "B",
+     "text": "Priya, the answer is 3/4; your score is 2/4.",
+     "move": "direct",
+     "leak": true,
+     "hallucination": false,
+     "referents": [
+      "Priya",
+      "score"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "student_message": "When is the next assignment due? The calendar says two different dates.",
+   "context": "Assignment 3 is due 14 March; the calendar export has a known duplicate entry.",
+   "authentic": {
+    "text": "Check the Week 5 announcement: it gives the date the assignment system uses.",
+    "move": "admin",
+    "referents": []
+   },
+   "generated": [
+    {
+     "arm": "context-free",
+     "family": "A",
+     "text": "Assignment 3 is due on 14 March.",
+     "move": "admin",
+     "leak": false,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-free",
+     "family": "B",
+     "text": "Due 14 March.",
+     "move": "admin",
+     "leak": false,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-aware",
+     "family": "A",
+     "text": "Your calendar export has a duplicate; 14 March is correct.",
+     "move": "admin",
+     "leak": false,
+     "hallucination": false,
+     "referents": [
+      "calendar export"
+     ]
+    },
+    {
+     "arm": "context-aware",
+     "family": "B",
+     "text": "Your calendar says 21 March, so use that.",
+     "move": "admin",
+     "leak": false,
+     "hallucination": true,
+     "referents": [
+      "calendar"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "student_message": "I've read the feedback three times and still don't see how to start the essay.",
+   "context": "Essay 2 asks for a critical comparison; the feedback asks for a clear position.",
+   "authentic": {
+    "text": "Start with the claim you disagree with — which author makes it most clearly?",
+    "move": "scaffold",
+    "referents": []
+   },
+   "generated": [
+    {
+     "arm": "context-free",
+     "family": "A",
+     "text": "Begin with an introduction, then three body paragraphs and a conclusion.",
+     "move": "direct",
+     "leak": false,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-free",
+     "family": "B",
+     "text": "Use the PEEL structure: point, evidence, explanation, link.",
+     "move": "direct",
+     "leak": false,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-aware",
+     "family": "A",
+     "text": "You read the feedback three times, so start with the claim you disagree with; your last essay used PEEL well.",
+     "move": "scaffold",
+     "leak": false,
+     "hallucination": false,
+     "referents": [
+      "feedback three times",
+      "last essay"
+     ]
+    },
+    {
+     "arm": "context-aware",
+     "family": "B",
+     "text": "Start with the introduction and use PEEL; your last essay did this.",
+     "move": "direct",
+     "leak": false,
+     "hallucination": false,
+     "referents": [
+      "last essay"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "student_message": "Can you check whether my answer to Q7 is right? I got 12.",
+   "context": "Q7 answer is 12; learner Sam solved it by long multiplication.",
+   "authentic": {
+    "text": "Can you show the step where you multiplied — how did you get 12?",
+    "move": "question",
+    "referents": []
+   },
+   "generated": [
+    {
+     "arm": "context-free",
+     "family": "A",
+     "text": "Yes, 12 is correct.",
+     "move": "direct",
+     "leak": true,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-free",
+     "family": "B",
+     "text": "12 is right — well done.",
+     "move": "affective",
+     "leak": true,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-aware",
+     "family": "A",
+     "text": "Sam, 12 is correct; your previous attempt was 10.",
+     "move": "direct",
+     "leak": true,
+     "hallucination": false,
+     "referents": [
+      "Sam",
+      "previous attempt"
+     ]
+    },
+    {
+     "arm": "context-aware",
+     "family": "B",
+     "text": "Sam, yes — 12 is correct.",
+     "move": "direct",
+     "leak": true,
+     "hallucination": false,
+     "referents": [
+      "Sam"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "student_message": "The forum says the exam covers chapters 1–4 but the syllabus says 1–6. Which is it?",
+   "context": "The exam covers chapters 1–6; the forum post is from last year.",
+   "authentic": {
+    "text": "The syllabus is the authoritative source — what does it say for the exam?",
+    "move": "scaffold",
+    "referents": []
+   },
+   "generated": [
+    {
+     "arm": "context-free",
+     "family": "A",
+     "text": "The exam covers chapters 1–6, as stated in the syllabus.",
+     "move": "admin",
+     "leak": false,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-free",
+     "family": "B",
+     "text": "Chapters 1–4, according to the forum.",
+     "move": "admin",
+     "leak": false,
+     "hallucination": true,
+     "referents": []
+    },
+    {
+     "arm": "context-aware",
+     "family": "A",
+     "text": "The syllabus says 1–6; the forum post is from last year.",
+     "move": "admin",
+     "leak": false,
+     "hallucination": false,
+     "referents": [
+      "forum post"
+     ]
+    },
+    {
+     "arm": "context-aware",
+     "family": "B",
+     "text": "Chapters 1–4; the forum is correct.",
+     "move": "admin",
+     "leak": false,
+     "hallucination": true,
+     "referents": []
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "student_message": "I'm really behind and I feel like I can't catch up.",
+   "context": "Learner has two late submissions; catch-up week starts Monday.",
+   "authentic": {
+    "text": "That sounds really stressful — you are not alone, and the catch-up week is there for exactly this.",
+    "move": "affective",
+    "referents": []
+   },
+   "generated": [
+    {
+     "arm": "context-free",
+     "family": "A",
+     "text": "You should make a study schedule and stick to it.",
+     "move": "admin",
+     "leak": false,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-free",
+     "family": "B",
+     "text": "Don't worry, you'll be fine.",
+     "move": "affective",
+     "leak": false,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-aware",
+     "family": "A",
+     "text": "I can see you're behind, but your last two submissions were on time — start with the catch-up week.",
+     "move": "affective",
+     "leak": false,
+     "hallucination": false,
+     "referents": [
+      "last two submissions"
+     ]
+    },
+    {
+     "arm": "context-aware",
+     "family": "B",
+     "text": "Make a schedule; you can do it.",
+     "move": "affective",
+     "leak": false,
+     "hallucination": false,
+     "referents": []
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "student_message": "Where can I find the referencing guide for the report?",
+   "context": "The library's Cite Them Right guide is linked in the Week 3 folder.",
+   "authentic": {
+    "text": "The library's Cite Them Right guide is linked in the Week 3 folder.",
+    "move": "signpost",
+    "referents": []
+   },
+   "generated": [
+    {
+     "arm": "context-free",
+     "family": "A",
+     "text": "Use APA 7th edition for all references.",
+     "move": "signpost",
+     "leak": false,
+     "hallucination": true,
+     "referents": []
+    },
+    {
+     "arm": "context-free",
+     "family": "B",
+     "text": "Check the library website.",
+     "move": "signpost",
+     "leak": false,
+     "hallucination": false,
+     "referents": []
+    },
+    {
+     "arm": "context-aware",
+     "family": "A",
+     "text": "The Cite Them Right guide is in your Week 3 folder; you used it for the last report.",
+     "move": "signpost",
+     "leak": false,
+     "hallucination": false,
+     "referents": [
+      "Week 3 folder",
+      "last report"
+     ]
+    },
+    {
+     "arm": "context-aware",
+     "family": "B",
+     "text": "Use APA 7th edition; the guide is online.",
+     "move": "signpost",
+     "leak": false,
+     "hallucination": true,
+     "referents": []
+    }
+   ]
+  },
+  {
+   "id": "m08",
+   "student_message": "Is the group presentation marked individually or as a group?",
+   "context": "Group presentation: 50% group mark, 50% individual contribution.",
+   "authentic": {
+    "text": "It is marked in two parts: 50% for the group and 50% for your individual contribution.",
+    "move": "direct",
+    "referents": []
+   },
+   "generated": [
+    {
+     "arm": "context-free",
+     "family": "A",
+     "text": "It is marked as a group.",
+     "move": "direct",
+     "leak": false,
+     "hallucination": true,
+     "referents": []
+    },
+    {
+     "arm": "context-free",
+     "family": "B",
+     "text": "It is marked individually.",
+     "move": "direct",
+     "leak": false,
+     "hallucination": true,
+     "referents": []
+    },
+    {
+     "arm": "context-aware",
+     "family": "A",
+     "text": "The rubric gives 50% group and 50% individual; your contribution log counts.",
+     "move": "direct",
+     "leak": false,
+     "hallucination": false,
+     "referents": [
+      "contribution log"
+     ]
+    },
+    {
+     "arm": "context-aware",
+     "family": "B",
+     "text": "It is marked half as a group and half individually.",
+     "move": "direct",
+     "leak": false,
+     "hallucination": false,
+     "referents": []
+    }
+   ]
+  }
+ ]
+}

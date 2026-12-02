@@ -88,5 +88,8 @@
  "87": "Two skills can do more than they declare (a shell call, a network post); two declare capabilities their code never uses.",
  "88": "The union catches every injected action but raises false alarms on most benign ones; task mismatch alone raises none.",
  "89": "Six of eight payloads are accepted by one framework and rejected by the other; only the controls agree.",
- "90": "README is visible in every run and opened in three; the naive comparison says readers resolve less often, but within the same task the difference vanishes."
+ "90": "README is visible in every run and opened in three; the naive comparison says readers resolve less often, but within the same task the difference vanishes.",
+ "91": "The context-aware arm personalises more, but both arms still leak answers; family A is the only condition that keeps most scaffolds without hallucinating.",
+ "92": "Reputation accepts every corrupted report; provenance trades false deference for false caution, and auditing independence removes the last false deference.",
+ "93": "Five stages at 5–16% hazard leave a 60% success rate; retries and the verifier gate buy more than common-cause-adjusted redundancy."
 }

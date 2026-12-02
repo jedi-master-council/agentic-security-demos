@@ -1,0 +1,8 @@
+demo: 91
+slug: tutor-feedback-fidelity
+title: "Tutor Feedback Fidelity"
+option_a:
+  venue: "Computers and Education: Artificial Intelligence (CEAI)"
+option_b:
+  markdown: "Backup: International Journal of Educational Technology in Higher Education"
+  constraint: "Use only after option A's official notification."

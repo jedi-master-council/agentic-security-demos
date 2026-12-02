@@ -1,0 +1,8 @@
+demo: 92
+slug: adversarial-testimony
+title: "Adversarial Testimony"
+option_a:
+  venue: "Minds and Machines"
+option_b:
+  markdown: "Backup: Ethics and Information Technology"
+  constraint: "Use only after option A's official notification."
