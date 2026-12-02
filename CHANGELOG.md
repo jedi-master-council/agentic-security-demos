@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Stale test counts corrected in demos 01, 02, 03, 04, 06, 10, 11, 16, 20, 21, 43 and 48. Demo 31 now names the existing `student/run_declarations.py` and `results/declarations.json` instead of the removed `run_scopes.py`/`scopes.json`.
 - Course labs and the setup guide now state the real totals: 90 demos, 880 tests (879 passed, 1 expected `xfailed`). README, CONTRIBUTING and the docs index now agree on 90 in-repository demos plus three journal-first demos (91–93) with code in separate repositories.
 - Added `tools/check_instructions.py`, `make check-instructions` and a CI step. The check runs every suite, compares its pass count with the figure stated in `INSTRUCTIONS.md`, and fails if a referenced `student/*.py` file is missing.
+- CI's Code Quality and Safety Checks jobs are green again, and both were failing on `main` before this change. `ruff` now enforces bug-finding rules (syntax, undefined/unused names, bugbear) instead of an unadopted style that produced ~6,400 findings; `mypy --strict` covers `shared/`, the only annotated surface. The credential check matches token shapes, so ordinary words such as `risk-assessment` no longer trip it, and `make verify-safety` and CI now share `tools/check_safety.py`.
 
 ### Changed (PoPETs 2027 Issue 3 status, 1 December 2026)
 - Demos 22, 67, 68 and 86 are marked green (submitted) in the demo table, the Venues & Publications table and `docs/venues.md`.

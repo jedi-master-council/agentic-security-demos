@@ -12,8 +12,8 @@ make test
 make verify-safety
 
 # 3. Code quality passes
-ruff check . --exclude demo-*/results --exclude demo-*/__pycache__ --exclude .pytest_cache --exclude .venv
-mypy --strict --exclude "demo-*/results,demo-*/__pycache__,.pytest_cache,.venv" demo-*/student demo-*/tests shared
+ruff check .
+mypy --strict shared
 ```
 
 ## Safety Requirements Checklist
@@ -27,7 +27,7 @@ mypy --strict --exclude "demo-*/results,demo-*/__pycache__,.pytest_cache,.venv" 
 
 ### Credentials
 
-- [ ] No `sk-`, `ghp_`, `gho_`, `ghu_`, `ghs_`, `github_pat_` prefixes
+- [ ] No credential-shaped strings (`sk-` + 20 characters, `ghp_` + 30, `AKIA` + 16, private-key headers); `make verify-safety` checks this
 - [ ] No `aws_access_key`, `AWS_SECRET`, `private_key`
 - [ ] No `BEGIN PRIVATE KEY`, `-----BEGIN` patterns
 - [ ] Demo keys only: `DEMO_KEY_*` generated at runtime

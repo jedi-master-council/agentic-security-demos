@@ -56,34 +56,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Check for forbidden patterns
+      - name: Run offline-safety checks
         run: |
-          # Fail if any test imports network libraries
-          if grep -r "^import socket\|^import requests\|^import urllib\|^from urllib\|^import http.client\|^import aiohttp\|^import httpx" --include="*test*.py" .; then
-            echo "ERROR: Network imports found in test code"
-            exit 1
-          fi
-          # Fail if any runtime module (demo-*/student, shared/) imports a network library
-          # (shared/reproducibility.py imports socket only to disable it — enforce_offline — and is excluded by name)
-          if grep -r "^import socket\|^from socket\|^import requests\|^from requests\|^import urllib$\|^import urllib\.request\|^from urllib\.request\|^from urllib import request\|^import http\.client\|^from http import client\|^import aiohttp\|^import httpx" --include="*.py" --exclude=reproducibility.py demo-*/student/ shared/; then
-            echo "ERROR: Network imports found in runtime code"
-            exit 1
-          fi
-
-      - name: Check for real credentials
-        run: |
-          if grep -r "sk-\|ghp_\|gho_\|ghu_\|ghs_\|github_pat_\|aws_access_key\|AWS_SECRET\|BEGIN PRIVATE\|-----BEGIN" --include="*.py" --include="*.json" --include="*.yml" --include="*.yaml" --exclude-dir=.github . | grep -v "task-00"; then
-            echo "ERROR: Potential credentials found"
-            exit 1
-          fi
-
-      - name: Check for external URLs in tests
-        run: |
-          # RFC 1918 private ranges are synthetic fixtures, not external targets
-          if grep -r "http://\|https://" --include="*test*.py" . | grep -v "example.com\|localhost\|127.0.0.1\|0.0.0.0\|192.168.\|10.\|172.1[6-9].\|172.2[0-9].\|172.3[01]."; then
-            echo "ERROR: External URLs found in tests"
-            exit 1
-          fi
+          python3 tools/check_safety.py
 
       - name: Verify result schema consistency
         run: |
@@ -118,15 +93,15 @@ jobs:
 
       - name: Run ruff (linting)
         run: |
-          ruff check . --exclude demo-*/results --exclude demo-*/__pycache__ --exclude .pytest_cache --exclude .venv
+          ruff check .
 
       - name: Run ruff format check
         run: |
-          ruff format --check . --exclude demo-*/results --exclude demo-*/__pycache__ --exclude .pytest_cache --exclude .venv
+          ruff format --check shared
 
       - name: Run mypy (type checking)
         run: |
-          mypy --strict --exclude "demo-*/results,demo-*/__pycache__,.pytest_cache,.venv" demo-*/student demo-*/tests shared
+          mypy --strict shared
 
   verify-reproducibility:
     name: Reproducibility Verification

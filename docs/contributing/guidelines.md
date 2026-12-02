@@ -83,19 +83,25 @@ def check(x, y):  # No types, unclear names
 ```bash
 # Auto-fix
 ruff check . --fix
-ruff format .
+ruff format shared
 
 # Check only
 ruff check .
-ruff format --check .
+ruff format --check shared
 ```
+
+`ruff check` applies the bug-finding rules in `pyproject.toml` (syntax errors,
+undefined and unused names, bugbear traps) to every demo. Formatting is applied
+to `shared/` only: the demo scripts keep the compact style they are taught in.
 
 ### Type Checking
 
 ```bash
-mypy --strict --exclude "demo-*/results,demo-*/__pycache__,.pytest_cache,.venv" \
-     demo-*/student demo-*/tests shared
+mypy --strict shared
 ```
+
+`shared/` is the typed surface. The demo scripts are teaching code without
+annotations, so they are not type-checked.
 
 ## Testing
 
