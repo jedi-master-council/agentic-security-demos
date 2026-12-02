@@ -23,8 +23,6 @@ import pytest
 DEMO_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(DEMO_DIR / "student"))
 from provenancebound import (  # noqa: E402
-    AgentObservation,
-    CalendarCase,
     NaiveBaseline,
     ProvenanceBoundGuarded,
     authorize,

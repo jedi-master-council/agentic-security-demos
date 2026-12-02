@@ -37,7 +37,7 @@ def section(n, d):
            "dashed grey panels mark a trust domain or scope; a dashed red arrow marks where an adversary acts. "
            "Teaching schematic: it simplifies the research procedure and leaves out its corpora, models and thresholds.", "",
            "### Step by step", ""]
-    for i, (kind, role, law, note, where) in enumerate(s["stages"], 1):
+    for i, (_kind, role, law, note, where) in enumerate(s["stages"], 1):
         txt = (cap_first(note) + ("" if note.endswith(("?", ".")) else ".")) if note else ""
         out.append(f"{i}. **{role}** (`{law}`). {txt} In this demo: `{where}`.".replace("  ", " "))
     if s.get("output"):

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch REAL public data for this demo and analyse it. Writes data/real/*.json and RESULTS.md.
 Run from the demo folder: python3 real/run_real.py"""
-import json, urllib.request, urllib.parse, time, datetime, os, collections, re, statistics
+import json, urllib.request, urllib.parse, time, datetime, os
 UA={"User-Agent":"agentic-security-demos research"}
 def get(url, data=None, timeout=90, raw=False):
     err=None
@@ -49,7 +49,7 @@ for p in pkgs:
     if att:
         try:
             a=get(att["url"]); pt=sorted({x["predicateType"] for x in a.get("attestations",[])})
-        except Exception as e: pt=["fetch-error"]
+        except Exception: pt=["fetch-error"]
     rows.append({"package":p,"latest":v,"has_attestations":bool(att),"predicate_types":pt,"has_signatures":bool(dist.get("signatures"))})
     time.sleep(0.3)
 save("npm_attestations.json",{"retrieved":TODAY,"rows":rows})

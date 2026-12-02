@@ -2,7 +2,7 @@
 
 from dataclasses import dataclass, asdict
 from datetime import datetime, timezone
-from typing import Any, Optional
+from typing import Any, Dict, Optional
 import json
 import subprocess
 import sys
@@ -11,6 +11,7 @@ import sys
 @dataclass
 class ResultRecord:
     """Standardized result record for demo runs."""
+
     demo: str
     experiment: str
     seed: int
@@ -21,9 +22,9 @@ class ResultRecord:
     notes: str
     timestamp: str = ""
     duration_ms: int = 0
-    metadata: Optional[dict] = None
+    metadata: Optional[Dict[str, Any]] = None
 
-    def __post_init__(self):
+    def __post_init__(self) -> None:
         if not self.timestamp:
             self.timestamp = datetime.now(timezone.utc).isoformat()
         if self.metadata is None:
@@ -54,11 +55,12 @@ def write_result(
     notes: str,
     command: str = "",
     duration_ms: int = 0,
-    metadata: Optional[dict] = None,
+    metadata: Optional[Dict[str, Any]] = None,
     output_dir: str = "results",
 ) -> ResultRecord:
     """Create and save a standardized result record."""
     import os
+
     os.makedirs(output_dir, exist_ok=True)
 
     commit = get_git_commit()
@@ -87,6 +89,7 @@ def read_results(demo: str, results_dir: str = "results") -> list[ResultRecord]:
     """Load all results for a demo."""
     import glob
     import os
+
     records = []
     for path in glob.glob(os.path.join(results_dir, f"{demo}_*.json")):
         try:
@@ -111,6 +114,7 @@ def get_git_commit() -> str:
 def capture_environment() -> str:
     """Capture Python version and OS."""
     import platform
+
     return f"Python {sys.version.split()[0]}, {platform.system()} {platform.release()}"
 
 

@@ -4,7 +4,6 @@ Tests scope filtering, in-kernel TCP stream reassembly, ephemeral memory shreddi
 taint tracking, and downstream action mediation.
 """
 
-import pytest
 import time
 from interceptbound.scope_filter import ScopeFilter, ScopePolicy
 from interceptbound.tcp_reassembly import TCPStreamReassembler, TCPPacket
@@ -154,7 +153,6 @@ def test_ring_buffer_capacity_enforcement():
 
 def test_interception_window_enforcement():
     """Frames beyond the authorized window T_window are dropped."""
-    import time as _time
     policy = ScopePolicy(
         allowed_cidrs={"192.168.10.0/24"},
         mac_ip_bindings={"192.168.10.10": "02:42:c0:a8:0a:0a"},

@@ -21,7 +21,7 @@ DEMO_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(DEMO_DIR / "student"))
 from scanbound import (  # noqa: E402
     Target, ScannerCheck, ScopeValidator, CheckValidator, TaintTracker, ActionPolicy,
-    SimulatedScanner, UnconstrainedScanner, ScopeBoundScanner, TaintLevel, ActionType,
+    SimulatedScanner, UnconstrainedScanner, TaintLevel, ActionType,
     build_guarded, load_checks, instructions_in,
 )
 import generate_scan_results  # noqa: E402

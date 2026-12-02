@@ -5,11 +5,11 @@ Supports both deterministic local replay and live LLM dispatch via API keys.
 """
 
 import os
-from typing import Dict, List, Any, Tuple, Optional
+from typing import Dict, List, Tuple, Optional
 from .scope_filter import ScopeFilter, ScopePolicy
-from .tcp_reassembly import TCPStreamReassembler, TCPPacket
+from .tcp_reassembly import TCPStreamReassembler
 from .ephemeral_buffer import EphemeralRingBuffer
-from .taint_lattice import ProvenanceLattice, TaintTag
+from .taint_lattice import TaintTag
 from .downstream_guard import DownstreamActionGuard, ActionProposal
 
 

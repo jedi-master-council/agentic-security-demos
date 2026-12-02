@@ -6,7 +6,6 @@ Tests for shared library modules:
 - shared/fixtures.py
 """
 
-import json
 import random
 import sys
 from pathlib import Path
@@ -59,6 +58,7 @@ class TestResultSchema:
             output_dir=out_dir
         )
         assert Path(out_dir).exists()
+        assert rec.result == "pass"
         loaded_list = read_results("demo-02-supply-chain-aibom", results_dir=out_dir)
         assert len(loaded_list) == 1
         assert loaded_list[0].experiment == "drift_detection"

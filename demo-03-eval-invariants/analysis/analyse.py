@@ -1,4 +1,4 @@
-import json, collections, re, random, math, sys
+import json, collections, re, random, math
 import pandas as pd
 import os
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','data','raw')+os.sep

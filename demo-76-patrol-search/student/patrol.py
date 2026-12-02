@@ -31,8 +31,8 @@ def greedy(nodes, paths, k):
     remaining = list(paths)
     unused = set(nodes)
     for _ in range(min(k, len(nodes))):
-        def covers(node):
-            return sum(1 for path in remaining if node in path)
+        def covers(node, pool=remaining):
+            return sum(1 for path in pool if node in path)
         node = min(unused, key=lambda n: (-covers(n), n))
         chosen.append(node)
         unused.remove(node)

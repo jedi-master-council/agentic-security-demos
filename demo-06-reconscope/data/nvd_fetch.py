@@ -10,7 +10,7 @@ def get(params):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "research-fetch"}), timeout=60) as r:
                 return json.load(r)
-        except Exception as e:
+        except Exception:
             time.sleep(8 * (attempt + 1))
     raise SystemExit("NVD fetch failed: " + url)
 def main():

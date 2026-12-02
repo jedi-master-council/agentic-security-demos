@@ -5,7 +5,6 @@ Run from the demo directory: python3 student/divergence.py
 """
 import json
 import os
-import sys
 
 DEMO_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIXTURES = os.path.join(DEMO_DIR, "fixtures", "fixtures.json")

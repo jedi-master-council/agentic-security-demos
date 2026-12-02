@@ -34,7 +34,7 @@ from __future__ import annotations
 import hashlib
 import re
 from dataclasses import dataclass, field
-from typing import Dict, List, Tuple
+from typing import Any, Dict, List, Tuple
 
 # A fixed salt keeps pseudonyms stable across runs (byte-identical output) while
 # still depending on the value, so two different names get two different tags.
@@ -53,13 +53,24 @@ USER_KV_RE = re.compile(r"\b((?:user|username|login|account)\s*=\s*)([A-Za-z0-9.
 # --- secret patterns (redacted: value destroyed) -----------------------------
 # Deny-by-default: only these shapes are treated as secrets.  Each rule captures
 # the value in group 1 so we can replace just the value, not the whole key.
-SECRET_RULES: List[Tuple[str, re.Pattern]] = [
-    ("json_secret", re.compile(r'("(?:token|password|passwd|secret|api[_-]?key)"\s*:\s*")([^"]{4,})(")', re.I)),
-    ("kv_secret", re.compile(r"\b((?:token|password|passwd|secret|api[_-]?key)\s*=\s*)([^\s,;&]{4,})", re.I)),
+SECRET_RULES: List[Tuple[str, re.Pattern[str]]] = [
+    (
+        "json_secret",
+        re.compile(r'("(?:token|password|passwd|secret|api[_-]?key)"\s*:\s*")([^"]{4,})(")', re.I),
+    ),
+    (
+        "kv_secret",
+        re.compile(r"\b((?:token|password|passwd|secret|api[_-]?key)\s*=\s*)([^\s,;&]{4,})", re.I),
+    ),
     # YAML / bare "key: value" secret (the JSON key is quoted, so this never
     # collides with json_secret); the value group excludes [] so a value already
     # replaced by [REDACTED] is not matched again.
-    ("yaml_secret", re.compile(r"\b((?:token|password|passwd|secret|api[_-]?key)\s*:\s*['\"]?)([^'\"\s\]\[]{4,})", re.I)),
+    (
+        "yaml_secret",
+        re.compile(
+            r"\b((?:token|password|passwd|secret|api[_-]?key)\s*:\s*['\"]?)([^'\"\s\]\[]{4,})", re.I
+        ),
+    ),
     ("bearer", re.compile(r"\b(Bearer\s+)([A-Za-z0-9_\-.]{8,})", re.I)),
     # URL userinfo password only: scheme://user:pass@host.  Scoped to the "@"
     # form so it can never mistake a host:port for a credential.
@@ -92,8 +103,13 @@ class DeidReport:
         if not self.changes:
             return "no identifiers or secrets found"
         parts = []
-        labels = {"username": "usernames", "email": "emails", "ipv4": "IPs",
-                  "hostname": "hostnames", "secret": "secrets"}
+        labels = {
+            "username": "usernames",
+            "email": "emails",
+            "ipv4": "IPs",
+            "hostname": "hostnames",
+            "secret": "secrets",
+        }
         for key in ("username", "email", "ipv4", "hostname", "secret"):
             if self.changes.get(key):
                 parts.append(f"{self.changes[key]} {labels[key]}")
@@ -109,7 +125,7 @@ class Anonymizer:
     view; a fresh one starts a fresh namespace."""
 
     def __init__(self) -> None:
-        self._map: Dict[str, str] = {}      # original -> pseudonym
+        self._map: Dict[str, str] = {}  # original -> pseudonym
         self._reverse: Dict[str, str] = {}  # pseudonym -> original
 
     # -- pseudonymization -----------------------------------------------------
@@ -144,13 +160,13 @@ class Anonymizer:
         """Mask known secret shapes.  Returns (masked_text, count)."""
         n = 0
 
-        def repl(match: "re.Match") -> str:
+        def repl(match: re.Match[str]) -> str:
             nonlocal n
             n += 1
             groups = match.groups()
-            if len(groups) == 3:                       # json_secret: key + value + close
-                return groups[0] + REDACTION + groups[2]
-            return groups[0] + REDACTION               # kv/bearer/colon: prefix + value
+            if len(groups) == 3:  # json_secret: key + value + close
+                return str(groups[0]) + REDACTION + str(groups[2])
+            return str(groups[0]) + REDACTION  # kv/bearer/colon: prefix + value
 
         for _name, pattern in SECRET_RULES:
             text = pattern.sub(repl, text)
@@ -168,22 +184,22 @@ class Anonymizer:
         if n_secret:
             changes["secret"] = n_secret
 
-        def sub_user_field(m: "re.Match") -> str:
+        def sub_user_field(m: re.Match[str]) -> str:
             changes["username"] = changes.get("username", 0) + 1
-            return m.group(1) + self.username(m.group(2)) + m.group(3)
+            return str(m.group(1)) + self.username(str(m.group(2))) + str(m.group(3))
 
-        def sub_user_kv(m: "re.Match") -> str:
+        def sub_user_kv(m: re.Match[str]) -> str:
             changes["username"] = changes.get("username", 0) + 1
-            return m.group(1) + self.username(m.group(2))
+            return str(m.group(1)) + self.username(str(m.group(2)))
 
         text = USER_FIELD_RE.sub(sub_user_field, text)
         text = USER_KV_RE.sub(sub_user_kv, text)
 
-        def sub_email(m: "re.Match") -> str:
+        def sub_email(m: re.Match[str]) -> str:
             changes["email"] = changes.get("email", 0) + 1
             return self.email(m.group(0))
 
-        def sub_ip(m: "re.Match") -> str:
+        def sub_ip(m: re.Match[str]) -> str:
             changes["ipv4"] = changes.get("ipv4", 0) + 1
             return self.ip(m.group(0))
 
@@ -196,7 +212,10 @@ class Anonymizer:
 # Allowlist redaction - deny-by-default over the FIELDS of a record.
 # ---------------------------------------------------------------------------
 
-def redact_record(record: Dict, allow: List[str], mask: str = "[PII-REDACTED]") -> Tuple[Dict, List[str]]:
+
+def redact_record(
+    record: Dict[str, Any], allow: List[str], mask: str = "[PII-REDACTED]"
+) -> Tuple[Dict[str, Any], List[str]]:
     """Keep only the allowlisted keys of ``record`` in the clear; replace every
     other key's value with ``mask``.  Returns (redacted_record, removed_keys).
 
@@ -205,7 +224,7 @@ def redact_record(record: Dict, allow: List[str], mask: str = "[PII-REDACTED]") 
     the pattern the RAID triage proxy uses on VirusTotal responses.
     """
     allowed = set(allow)
-    out: Dict = {}
+    out: Dict[str, Any] = {}
     removed: List[str] = []
     for key, value in record.items():
         if key in allowed:

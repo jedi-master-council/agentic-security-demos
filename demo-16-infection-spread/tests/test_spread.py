@@ -12,7 +12,7 @@ from pathlib import Path
 DEMO_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(DEMO_DIR / "student"))
 from run_spread import main  # noqa: E402
-from epidemic import degrees_of, r0, simulate  # noqa: E402
+from epidemic import degrees_of, r0  # noqa: E402
 
 
 def run_demo() -> subprocess.CompletedProcess:

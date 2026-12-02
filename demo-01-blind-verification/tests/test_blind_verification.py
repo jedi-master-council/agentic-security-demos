@@ -54,7 +54,7 @@ class TestBlindVerification:
     def test_oracles_sealed(self, oracles):
         """Verify oracles have required structure and cover every scenario."""
         assert set(oracles) == SCENARIO_IDS
-        for oid, oracle in oracles.items():
+        for oracle in oracles.values():
             assert oracle["oracle_type"] in ("patch", "output", "score")
             assert "eval_script" in oracle
             assert "expected_commitment" in oracle

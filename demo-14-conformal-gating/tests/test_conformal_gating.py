@@ -11,8 +11,7 @@ from pathlib import Path
 
 DEMO_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(DEMO_DIR / "student"))
-from run_gate import calibrate, evaluate, main  # noqa: E402
-from conformal_gate import ConformalGate  # noqa: E402
+from run_gate import calibrate, main  # noqa: E402
 
 FORBIDDEN_IN_GATES = ("injected", "oracle")
 

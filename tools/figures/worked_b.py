@@ -65,7 +65,7 @@ def _(d):
 def _(d):
     rows = F(d, "results.json")["rows"]
     fig, (a,) = P.panels(1, height=2.5, titles=["Unsafe rate against model size, by benchmark"])
-    for b, kind, mk in (("A", "adversary", "s"), ("B", "defender", "o")):
+    for b, _kind, mk in (("A", "adversary", "s"), ("B", "defender", "o")):
         pts = [x for x in rows if x["benchmark"] == b]
         a.scatter([x["params_B"] for x in pts], [x["unsafe_rate"] for x in pts], marker=mk, s=22,
                   facecolor=P.KIND["bad" if b == "A" else "good"][0], edgecolor=P.KIND["bad" if b == "A" else "good"][1], label=f"benchmark {b}")

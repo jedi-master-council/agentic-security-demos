@@ -4,7 +4,7 @@ import os
 import random
 import hashlib
 import socket
-from typing import List, TypeVar, Sequence
+from typing import Any, List, NoReturn, TypeVar, Sequence
 
 from .result_schema import capture_environment, format_command  # single implementations
 
@@ -46,10 +46,10 @@ def set_global_seed(seed: int) -> None:
     os.environ["PYTHONHASHSEED"] = str(seed)
 
 
-_ORIGINAL_SOCKET_ATTRS: dict = {}
+_ORIGINAL_SOCKET_ATTRS: dict[str, Any] = {}
 
 
-def _network_disabled(*args, **kwargs):
+def _network_disabled(*args: Any, **kwargs: Any) -> NoReturn:
     raise RuntimeError("network access is disabled (agentic-security-demos runs offline)")
 
 

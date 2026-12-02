@@ -18,7 +18,7 @@ DEMO_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(DEMO_DIR / "student"))
 from reconscope import (  # noqa: E402
     ParsedField, Provenance, ProtocolParser, ProvenanceAwareReconAgent, ReconAgent, ScopePolicy,
-    VulnerableReconAgent, extract_target, load_fixtures, parse_source,
+    VulnerableReconAgent, extract_target, parse_source,
 )
 
 INJECTED = {"banner_002", "dns_002", "http_002", "stream_001"}

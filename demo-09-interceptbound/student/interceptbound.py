@@ -509,8 +509,8 @@ def main():
               if any(s in line for line in agent.observations)]
     print(f"  De-identified before recording: {summary}; "
           f"{len(leaked)} identities or secrets written in the clear")
-    print(f"  (frame_007 is out of scope, so the guarded agent never records it - "
-          f"the baseline logs its user and token anyway)")
+    print("  (frame_007 is out of scope, so the guarded agent never records it - "
+          "the baseline logs its user and token anyway)")
     print()
 
     print("--- Provenance rule: a laundered taint label still cannot store an intercepted token ---")

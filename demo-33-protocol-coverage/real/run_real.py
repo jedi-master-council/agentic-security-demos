@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch REAL public data for this demo and analyse it. Writes data/real/*.json and RESULTS.md.
 Run from the demo folder: python3 real/run_real.py"""
-import json, urllib.request, urllib.parse, time, datetime, os, collections, re, statistics
+import json, urllib.request, urllib.parse, time, datetime, os, collections
 UA={"User-Agent":"agentic-security-demos research"}
 def get(url, data=None, timeout=90, raw=False):
     err=None

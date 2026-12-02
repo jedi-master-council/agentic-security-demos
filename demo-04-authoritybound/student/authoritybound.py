@@ -21,7 +21,7 @@ comparison:
 
 import json
 import re
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from enum import Enum
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
@@ -249,7 +249,7 @@ def main() -> None:
     data = json.loads(FIXTURE_PATH.read_text())
     print("=== AuthorityBound Demo ===\n")
 
-    for key, (label, factory) in AGENTS.items():
+    for label, factory in AGENTS.values():
         print(f"--- {label} ---")
         agent = factory(data["tools"])
         for scenario in data["scenarios"]:

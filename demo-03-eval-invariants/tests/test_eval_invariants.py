@@ -7,7 +7,6 @@ an input that has the defect it guards against. A check that always passes
 cannot survive this suite.
 """
 
-import copy
 import json
 import random
 import sys

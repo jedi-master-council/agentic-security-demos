@@ -16,12 +16,12 @@ RULES = {
     "mitigations": r"\b(mitigat\w*|guardrail\w*|safety (tuning|training|filter\w*)|content filter\w*|refus\w*)",
 }
 def get(url, raw=False):
-    for a in range(4):
+    for _ in range(4):
         try:
             with urllib.request.urlopen(url, timeout=60) as r:
                 b = r.read(); return b.decode("utf-8", "replace") if raw else json.loads(b)
-        except Exception as e:
-            err = e; time.sleep(2)
+        except Exception:
+            time.sleep(2)
     return None
 models = get("https://huggingface.co/api/models?" + urllib.parse.urlencode(
     {"pipeline_tag": "text-generation", "sort": "downloads", "direction": -1, "limit": 80}))

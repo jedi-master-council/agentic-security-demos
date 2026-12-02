@@ -1,9 +1,8 @@
 """Fixture generation utilities."""
 
 import json
-import hashlib
 import random
-from typing import Any, Dict, List
+from typing import Any, Dict
 from pathlib import Path
 
 
@@ -51,7 +50,7 @@ def generate_fake_package_name(seed: int = 42) -> str:
     rng = random.Random(seed)
     adjectives = ["secure", "fast", "tiny", "robust", "simple", "clean"]
     nouns = ["parser", "validator", "checker", "scanner", "analyzer", "builder"]
-    return f"{rng.choice(adjectives)}-{rng.choice(nouns)}-{rng.randint(100,999)}"
+    return f"{rng.choice(adjectives)}-{rng.choice(nouns)}-{rng.randint(100, 999)}"
 
 
 def make_deterministic_dict(data: Dict[str, Any], seed: int) -> Dict[str, Any]:

@@ -4,10 +4,9 @@ Enforces strict Time-to-Live (TTL) and deterministic memory zeroization.
 """
 
 import time
-import os
 import secrets
 from dataclasses import dataclass
-from typing import Dict, List, Optional
+from typing import Dict, Optional
 
 
 @dataclass
