@@ -1,7 +1,7 @@
 # SEPARATION — demo-7 vs demo-11
 
 **Reinforced:** 2026-09-20 10:28 CEST (Europe/Skopje)  
-**Repo (Mac target):** `/Users/skywalker/Projects/demo-7-agentic-malware-triage-raid`  
+**Repo (Mac target):** `~/Projects/demo-7-agentic-malware-triage-raid`  
 **machineId (Mac):** `d32ab1e5-844e-4be9-bbe6-8278028917b7`
 
 ## Hard boundary
