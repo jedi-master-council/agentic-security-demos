@@ -4,7 +4,7 @@
 **Branch:** `paperloop/autofix` @ `422e727`  
 **Constraint:** confirmatory R1 stays **parked** (OpenRouter free tier exhausted).
 
-## Already landed in manuscript (verified on Luke-Skywalker)
+## Already landed in manuscript (verified on the local working copy)
 
 | Item | Location | Status |
 |------|----------|--------|

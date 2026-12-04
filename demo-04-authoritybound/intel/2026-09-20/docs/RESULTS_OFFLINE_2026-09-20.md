@@ -3,7 +3,7 @@
 **Date:** 2026-09-20 10:29 CEST (Europe/Skopje)  
 **Repo:** an associated research project  
 **Executor working tree:** an associated research project
-**Mac sync:** 2026-09-20 ~10:38 CEST — docs, script, manifests, and external_data trees landed on Luke-Skywalker; branch `intel/offline-agentdojo-nemotron`.  
+**Mac sync:** 2026-09-20 ~10:38 CEST — docs, script, manifests, and external_data trees landed on the local working copy; branch `intel/offline-agentdojo-nemotron`.  
 **Branch target:** `intel/offline-agentdojo-nemotron`  
 **DATA_PACK:** `docs/data_opportunities/DATA_PACK.md`  
 **No OpenRouter.** No secrets printed.
@@ -15,7 +15,7 @@
 | `sungjuncho/agentdojo-trajectories` | `artifacts/external_data/agentdojo-trajectories/` | 2066 JSON trajectories (~14.99 MB) | **Documented subset:** `banking` suite only for `gemma-4-E4B-it` and `qwen3.5-9B` (see `artifacts/external_data/SUBSET_NOTES.md`). Full hub also has slack/travel/workspace. |
 | `nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1` | `artifacts/external_data/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1/` | 1272 JSONL rows (full `train.jsonl`) | Complete pull; no sampling. |
 
-**Auth:** Hub downloads on the executor box were unauthenticated (public datasets). Mac `Projects/.env` / `hf auth` was **not** reachable from this Shell surface (no `machineId` parameter on box Shell/Read).
+**Auth:** Hub downloads on the executor box were unauthenticated (public datasets). Local credentials (`~/.env`, `hf auth`) were **not** reachable from this shell surface (no `machineId` parameter on box Shell/Read).
 
 ## How to regenerate
 

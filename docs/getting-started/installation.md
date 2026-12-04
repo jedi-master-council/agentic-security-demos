@@ -58,7 +58,7 @@ make verify-safety
 `make test` ends with `=== All tests passed ===` and runs 904 tests across the
 93 demo directories plus `shared/` (903 passed, 1 expected `xfailed`).
 `make verify-safety` ends with
-`Safety check passed: no network imports, no credential-shaped strings, no external URLs in tests`.
+`Safety check passed: no network imports, no credential-shaped strings, no external URLs in tests, no private paths`.
 
 ## Updating
 

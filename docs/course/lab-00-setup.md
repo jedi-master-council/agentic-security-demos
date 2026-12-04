@@ -142,7 +142,7 @@ make verify-safety
 **Expected output**:
 ```
 === Verifying safety constraints ===
-Safety check passed: no network imports, no credential-shaped strings, no external URLs in tests
+Safety check passed: no network imports, no credential-shaped strings, no external URLs in tests, no private paths
 ```
 
 ---

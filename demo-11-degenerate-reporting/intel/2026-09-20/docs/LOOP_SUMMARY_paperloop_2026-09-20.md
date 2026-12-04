@@ -174,7 +174,7 @@ Overfull BLOCKER cleared. S21 sticky label still present; P3 50%/25% and detecto
 
 ## Round 16b (2026-09-20) — Quality without R1 + data packs
 
-**Author audit (New Bot on Luke-Skywalker).** Confirmatory R1 remains **parked** (`R1_BLOCKER`: OpenRouter free tier exhausted; ~425 sealed live / 4208 VOID; not confirmatory). Manuscript quality-without-R1 path verified on `paperloop/autofix` @ `422e727`: exploratory P3 section + sticky non-confirmatory labels + miniature A/F table + boundary-detector appendix disclaimer; abstract omits P3 digits. Receipts: `docs/round16/QUALITY_WITHOUT_R1_RECEIPT.md`, `docs/round16/DUAL_METRIC_FROZEN_TRACE_NOTE.md`. `.paperloop/config.yaml` `result_globs` extended to S21 / boundary / receipt paths. **Blind-B1 still open** until funded OpenRouter resume of `run_confirmatory_r1.py`. No demo-7 EMBER numbers in this manuscript (SEPARATION).
+**Author audit (New Bot on the local workstation).** Confirmatory R1 remains **parked** (`R1_BLOCKER`: OpenRouter free tier exhausted; ~425 sealed live / 4208 VOID; not confirmatory). Manuscript quality-without-R1 path verified on `paperloop/autofix` @ `422e727`: exploratory P3 section + sticky non-confirmatory labels + miniature A/F table + boundary-detector appendix disclaimer; abstract omits P3 digits. Receipts: `docs/round16/QUALITY_WITHOUT_R1_RECEIPT.md`, `docs/round16/DUAL_METRIC_FROZEN_TRACE_NOTE.md`. `.paperloop/config.yaml` `result_globs` extended to S21 / boundary / receipt paths. **Blind-B1 still open** until funded OpenRouter resume of `run_confirmatory_r1.py`. No demo-7 EMBER numbers in this manuscript (SEPARATION).
 
 ---
 

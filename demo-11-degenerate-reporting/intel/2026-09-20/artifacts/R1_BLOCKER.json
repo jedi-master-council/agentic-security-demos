@@ -17,7 +17,7 @@
   },
   "resume": [
     "Add paid OpenRouter credit (keep openai/gpt-4o-mini-2024-07-18, temp 0)",
-    "On Luke-Skywalker: unset OPENROUTER_API_KEY; EXPLICIT_ENV_FILE optional; run scripts/s21_adaptive/run_confirmatory_r1.py --allow-live",
+    "On the local workstation: unset OPENROUTER_API_KEY; EXPLICIT_ENV_FILE optional; run scripts/s21_adaptive/run_confirmatory_r1.py --allow-live",
     "Resume skips SEALED_MEASURED_LIVE + refuse-all; retries VOID",
     "Re-enable routine demo-11-r1-confirmatory-watch after launch"
   ],

@@ -67,7 +67,7 @@ hf download Jordan123234/malware-families-catalog malware_families.parquet \
 
 ## Sync / Mac status
 
-Synced 2026-09-20 ~10:37 CEST to Luke-Skywalker:
+Synced 2026-09-20 ~10:37 CEST to the local working copy:
 `~/Projects/demo-7-agentic-malware-triage-raid`
 (metrics.json, RESULTS, SEPARATION, `scripts/run_ember_baseline.py`; slim Hub shards re-pulled via `hf download`).
 Branch target: `intel/ember-baseline`. Claim level remains **exploratory**.

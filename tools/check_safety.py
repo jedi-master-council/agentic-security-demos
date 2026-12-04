@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Offline-safety checks shared by `make verify-safety` and CI.
 
-Four rules, each of which has caught (or would have caught) a real problem:
+Five rules, each of which has caught (or would have caught) a real problem:
 
 1. Test code must not import a network library.
 2. Runtime code (`demo-*/student`, `shared/`) must not import one either.
@@ -12,6 +12,11 @@ Four rules, each of which has caught (or would have caught) a real problem:
    made the old prefix check fail on every run without finding anything.
 4. Test code must not reference an external URL.  ``example.com`` and RFC 1918
    addresses are allowed: the fixtures are synthetic.
+5. No tracked text file may name a home directory or the private research tree.
+   The repository is public and is cloned on its own, so a path such as
+   ``/Users/<name>/Projects`` would point at a folder a reader does not have.
+   Synthetic homes (``asmith``, ``appuser``, ``user``, ``alice``, ``bob``,
+   ``example``) are allowed: the fixtures use them on purpose.
 
 Run from the repository root:
 
@@ -44,7 +49,16 @@ CREDENTIAL = re.compile(
 )
 URL = re.compile(r"https?://[^\s\"'<>)]+")
 ALLOWED_HOSTS = {"localhost", "example.com", "example.org", "example.net"}
-SKIP_PARTS = {".git", ".venv", "__pycache__", "results", "node_modules"}
+SKIP_PARTS = {".git", ".venv", "__pycache__", "results", "node_modules", "site"}
+
+# Rule 5: a home directory or the private research tree.  Group 1 is the account
+# name, which is matched against the synthetic allowlist.
+HOME_PATH = re.compile(r"(?<![\w.:/-])/(?:Users|home)/([A-Za-z][\w.-]*)")
+PRIVATE_TREE = re.compile(r"_external_data_shared|agentic-security-papers|SHARED_DATA_ACCESS")
+SYNTHETIC_HOMES = {"asmith", "jdoe", "appuser", "user", "alice", "bob", "example",
+                   "student", "analyst"}
+TEXT_GLOBS = ("**/*.md", "**/*.py", "**/*.json", "**/*.yml", "**/*.yaml", "**/*.toml",
+              "**/*.sh", "**/*.txt", "**/*.cff", "**/Makefile", "**/Dockerfile")
 
 
 def files(*patterns: str) -> list[Path]:
@@ -110,6 +124,21 @@ def main() -> int:
                 if not is_local_host(urlparse(url).hostname or ""):
                     failures.append(f"{path.relative_to(ROOT)}:{number}: external URL {url}")
 
+    for path in files(*TEXT_GLOBS):
+        if ".github" in path.parts or path == Path(__file__).resolve():
+            continue
+        for number, line in enumerate(path.read_text(errors="replace").splitlines(), 1):
+            if PRIVATE_TREE.search(line):
+                failures.append(
+                    f"{path.relative_to(ROOT)}:{number}: names the private research tree"
+                )
+            for account in HOME_PATH.findall(line):
+                if account.lower() not in SYNTHETIC_HOMES:
+                    failures.append(
+                        f"{path.relative_to(ROOT)}:{number}: home path for account "
+                        f"'{account}' (use a synthetic home such as 'user')"
+                    )
+
     if failures:
         print("Safety check FAILED")
         for failure in failures:
@@ -118,7 +147,7 @@ def main() -> int:
 
     print(
         "Safety check passed: no network imports, no credential-shaped strings, "
-        "no external URLs in tests"
+        "no external URLs in tests, no private paths"
     )
     return 0
 
