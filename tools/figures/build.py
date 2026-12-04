@@ -47,8 +47,12 @@ def main(argv):
         out = os.path.join(d, "figures")
         os.makedirs(out, exist_ok=True)
         try:
-            schematic.render(SPECS[n], os.path.join(out, "fig1_procedure.svg"))
+            style.CURRENT_DEMO = n
+            spec = dict(SPECS[n])
+            spec["demo"] = n
+            schematic.render(spec, os.path.join(out, "fig1_procedure.svg"))
             if n in WORKED:
+                style.CURRENT_DEMO = n
                 fig, cap = WORKED[n](d)
                 style.save(fig, os.path.join(out, "fig2_worked_example.svg"))
                 caps[n] = cap

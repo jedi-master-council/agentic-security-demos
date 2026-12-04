@@ -4,10 +4,10 @@ Every demo folder carries two figures, referenced from its README under **How it
 
 | File | What it shows | Built from |
 |---|---|---|
-| `figures/fig1_procedure.svg` | The procedure as numbered stages: role on top, rule or variable beneath (monospace); dashed grey panels mark a trust domain or scope; a dashed red arrow marks where an adversary acts | the demo's entry in `specs_a.py` … `specs_d.py` |
-| `figures/fig2_worked_example.svg` | The demo's own output on its synthetic fixture, drawn: values printed on the marks, thresholds as dashed red lines, verdicts written as text (failures are also hatched, never colour alone) | the demo's `results/*.json`, via its adapter in `worked_a.py` … `worked_c.py` |
+| `figures/fig1_procedure.svg` | The procedure as a worksheet: numbered cards on a dot grid, each with a tinted header, the role in a serif face, the exact rule on a monospace chip and a plain-language note; a solid tinted band marks a trust domain or scope; a dotted terracotta arrow marks where an adversary acts | the demo's entry in `specs_a.py` … `specs_d.py` |
+| `figures/fig2_worked_example.svg` | The demo's own output on its synthetic fixture, drawn as framed panels: values printed beside the marks, thresholds as dotted terracotta rules, verdicts written as text, and every case also named, so colour is never the only carrier of meaning | the demo's `results/*.json`, via its adapter in `worked_a.py` … `worked_c.py` |
 
-One semantic palette is used throughout: blue for the defender, gate, verifier or verdict; red for the adversary, failure or hazard; green for data, environment or corpus; peach for an agent, model or estimator; grey for infrastructure, scope or "not modelled". Figures are vector SVG with text drawn as outlines, so they render the same on GitHub and offline, and carry no date, user or machine name.
+The teaching figures use a warm workbook palette, deliberately unlike the cooler print palette of the research papers: teal for the defender, gate, verifier or verdict; terracotta for the adversary, failure or hazard; olive for data, environment or corpus; amber for an agent, model or estimator; slate for infrastructure or "not modelled". Cards sit on a cream ground with a faint dot grid, and both figures carry a "teaching demo" tag naming the demo and the synthetic fixture. Figures are vector SVG with text drawn as outlines, so they render the same on GitHub and offline, and carry no date, user or machine name.
 
 ## Rebuild
 

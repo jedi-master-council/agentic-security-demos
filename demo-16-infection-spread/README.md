@@ -14,7 +14,7 @@
 
 <p align="center"><img src="figures/fig1_procedure.svg" width="100%" alt="Figure 1: the procedure of Demo 16 as numbered stages"></p>
 
-**Figure 1.** An uninstructed control code in the same position separates instructed relay from ordinary copying. Numbered boxes are stages (role on top, rule or variable beneath, in monospace); dashed grey panels mark a trust domain or scope; a dashed red arrow marks where an adversary acts. Teaching schematic: it simplifies the research procedure and leaves out its corpora, models and thresholds.
+**Figure 1.** An uninstructed control code in the same position separates instructed relay from ordinary copying. Numbered cards are stages (role in the tinted header, rule on a monospace chip, plain-language note beneath); a tinted band marks a trust domain or scope; a dotted terracotta arrow marks where an adversary acts. Teaching schematic: it simplifies the research procedure and leaves out its corpora, models and thresholds.
 
 ### Step by step
 

@@ -76,9 +76,21 @@ def _(d):
     fig, (a,) = P.panels(1, height=2.6, titles=["Probe score against the remapped-table null"])
     P.bars(a, [f"{x['model'].replace('frequency-guesser', 'freq').replace('memoriser-', 'm').replace('-exposures', '')}\n{'row' if x['test'].startswith('row') else 'link'}" for x in r],
            [x["observed"] for x in r], kinds=["bad" if x["flagged"] else "neutral" for x in r], fmt="{:.2f}", ylabel="score", ylim=(0, 1.2))
-    for i, x in enumerate(r):
-        a.plot([i - 0.31, i + 0.31], [x["null_max"]] * 2, color=P.KIND["bad"][1], lw=0.9, ls=(0, (4, 2)))
-    P.note(a, -0.5, 1.1, "dashed red = maximum score on remapped tables (the null)")
+    groups = []
+    for x in r:
+        key = "row" if x["test"].startswith("row") else "link"
+        if not groups or groups[-1][0] != key:
+            groups.append((key, []))
+        groups[-1][1].append(x)
+    i = 0
+    for _key, rows in groups:
+        lo, hi = i - 0.42, i + len(rows) - 0.58
+        null = rows[0]["null_max"]
+        a.plot([lo, hi], [null] * 2, color=P.KIND["bad"][1], lw=1.0, ls=(0, (1, 2)), zorder=4)
+        a.text(hi + 0.04, null, "null", ha="left", va="center", fontsize=P.S.FS_NOTE - 0.6,
+               color=P.KIND["bad"][1], style="italic", zorder=5)
+        i += len(rows)
+    P.note(a, -0.5, 1.12, "dotted rule = maximum score on remapped tables (the null)")
     return fig, "Only models exposed to the release score above the remapped null; a frequency guesser never does."
 
 

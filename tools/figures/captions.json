@@ -40,7 +40,7 @@
  "39": "Prompt injection is the most frequent pattern in the toy; the research version double-codes every incident.",
  "40": "Deduplication removes three cross-source copies and the licence screen withholds two more.",
  "41": "Seven invariants hold and three fail: provenance does not travel, memory is not gated, and the run cannot be reconstructed.",
- "42": "Lags have a long tail; hatched bars are vulnerabilities whose fix a version pin blocked.",
+ "42": "Lags have a long tail; rose bars are vulnerabilities whose fix a version pin blocked.",
  "43": "Three of eight state-altering tools expose a confirmation parameter that the keyword rule finds; post_tweet's require_approval is missed by the rule itself.",
  "44": "Five of eight flows reach a sensitive sink with no provenance label, so no guard could decide by origin.",
  "45": "Similar recalls can be significant or not depending on pool, defect count and budget; the exact null decides.",

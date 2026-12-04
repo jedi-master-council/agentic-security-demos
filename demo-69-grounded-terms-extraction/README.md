@@ -44,7 +44,7 @@ Registers of the terms on which institutions obtain AI services are increasingly
 
 <p align="center"><img src="figures/fig1_procedure.svg" width="100%" alt="Figure 1: the procedure of Demo 69 as numbered stages"></p>
 
-**Figure 1.** Every extracted clause must be found verbatim in the source before its value is trusted. Numbered boxes are stages (role on top, rule or variable beneath, in monospace); dashed grey panels mark a trust domain or scope; a dashed red arrow marks where an adversary acts. Teaching schematic: it simplifies the research procedure and leaves out its corpora, models and thresholds.
+**Figure 1.** Every extracted clause must be found verbatim in the source before its value is trusted. Numbered cards are stages (role in the tinted header, rule on a monospace chip, plain-language note beneath); a tinted band marks a trust domain or scope; a dotted terracotta arrow marks where an adversary acts. Teaching schematic: it simplifies the research procedure and leaves out its corpora, models and thresholds.
 
 ### Step by step
 

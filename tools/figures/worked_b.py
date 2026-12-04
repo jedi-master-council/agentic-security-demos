@@ -83,7 +83,7 @@ def _(d):
     fig, (a,) = P.panels(1, height=2.4, titles=["Cards ranked by downloads; safety section present or missing"])
     P.bars(a, [c["id"] for c in cards], [c["downloads"] / 1000 for c in cards], kinds=[_gb(c["safety"]) for c in cards],
            fmt="{:.0f}", ylabel="downloads (thousands)")
-    P.note(a, 6.5, cards[0]["downloads"] / 1000 * 0.9, "hatched = safety section missing")
+    P.note(a, 6.5, cards[0]["downloads"] / 1000 * 0.9, "rose = safety section missing")
     return fig, "Missing safety sections cluster in the long tail; whether that makes the download-weighted rate higher depends on the estimator."
 
 
@@ -142,7 +142,7 @@ def _(d):
            kinds=["bad" if x["blocked_by_pin"] else "env" for x in v], fmt="{:d}", ylabel="days")
     med = J(d, "lifecycle.json")["median_adopt_lag_days"]
     P.threshold(a, med, f"median {med}")
-    return fig, "Lags have a long tail; hatched bars are vulnerabilities whose fix a version pin blocked."
+    return fig, "Lags have a long tail; rose bars are vulnerabilities whose fix a version pin blocked."
 
 
 @reg("43")

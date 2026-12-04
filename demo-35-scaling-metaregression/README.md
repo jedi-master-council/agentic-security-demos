@@ -14,7 +14,7 @@
 
 <p align="center"><img src="figures/fig1_procedure.svg" width="100%" alt="Figure 1: the procedure of Demo 35 as numbered stages"></p>
 
-**Figure 1.** A size trend across benchmarks can be the benchmark mix; holding the suite fixed tests it. Numbered boxes are stages (role on top, rule or variable beneath, in monospace); dashed grey panels mark a trust domain or scope; a dashed red arrow marks where an adversary acts. Teaching schematic: it simplifies the research procedure and leaves out its corpora, models and thresholds.
+**Figure 1.** A size trend across benchmarks can be the benchmark mix; holding the suite fixed tests it. Numbered cards are stages (role in the tinted header, rule on a monospace chip, plain-language note beneath); a tinted band marks a trust domain or scope; a dotted terracotta arrow marks where an adversary acts. Teaching schematic: it simplifies the research procedure and leaves out its corpora, models and thresholds.
 
 ### Step by step
 

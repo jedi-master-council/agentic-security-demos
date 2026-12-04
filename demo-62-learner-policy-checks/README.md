@@ -19,7 +19,7 @@
 
 <p align="center"><img src="figures/fig1_procedure.svg" width="100%" alt="Figure 1: the procedure of Demo 62 as numbered stages"></p>
 
-**Figure 1.** An LLM learner policy is compared with simple baselines on adherence, calibration and sensitivity to persona wording. Numbered boxes are stages (role on top, rule or variable beneath, in monospace); dashed grey panels mark a trust domain or scope; a dashed red arrow marks where an adversary acts. Teaching schematic: it simplifies the research procedure and leaves out its corpora, models and thresholds.
+**Figure 1.** An LLM learner policy is compared with simple baselines on adherence, calibration and sensitivity to persona wording. Numbered cards are stages (role in the tinted header, rule on a monospace chip, plain-language note beneath); a tinted band marks a trust domain or scope; a dotted terracotta arrow marks where an adversary acts. Teaching schematic: it simplifies the research procedure and leaves out its corpora, models and thresholds.
 
 ### Step by step
 

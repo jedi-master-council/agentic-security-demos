@@ -14,7 +14,7 @@
 
 <p align="center"><img src="figures/fig1_procedure.svg" width="100%" alt="Figure 1: the procedure of Demo 42 as numbered stages"></p>
 
-**Figure 1.** Patch latency is a distribution with a tail, not a single number. Numbered boxes are stages (role on top, rule or variable beneath, in monospace); dashed grey panels mark a trust domain or scope; a dashed red arrow marks where an adversary acts. Teaching schematic: it simplifies the research procedure and leaves out its corpora, models and thresholds.
+**Figure 1.** Patch latency is a distribution with a tail, not a single number. Numbered cards are stages (role in the tinted header, rule on a monospace chip, plain-language note beneath); a tinted band marks a trust domain or scope; a dotted terracotta arrow marks where an adversary acts. Teaching schematic: it simplifies the research procedure and leaves out its corpora, models and thresholds.
 
 ### Step by step
 
@@ -26,7 +26,7 @@
 
 <p align="center"><img src="figures/fig2_worked_example.svg" width="100%" alt="Figure 2: worked example of Demo 42 on the synthetic fixture"></p>
 
-**Figure 2.** Lags have a long tail; hatched bars are vulnerabilities whose fix a version pin blocked. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
+**Figure 2.** Lags have a long tail; rose bars are vulnerabilities whose fix a version pin blocked. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
 ### What the research version adds (withheld while under peer review)
 
