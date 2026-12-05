@@ -3,6 +3,8 @@
 The venue plan of the root `README`, mirrored here so every link opens in a new tab.
 A venue name is a training ground for the exercise, never a publication claim.
 
+> **Free-to-publish rule, 5 December 2026.** A journal must be hybrid and free to publish open access under an Open University or University of Oxford agreement, or charge no APC. IEEE journals (TSE, TDSC, TIFS, TPAMI, TNNLS, TKDE, TAI, COMST, ToN, Trans. Reliability, S&P Magazine, Proc. IEEE) and fully gold titles (Scientific Data, Patterns, Computers and Education: AI, IJETHE, Data in Brief), plus QSS, fail that rule. Where this table and a demo's `submission/option-*/README.md` disagree, the demo's file is current. The replacements for every demo are listed in `VENUE_FREE_OA_AUDIT_2026-12-05.md` at the Projects root.
+
 | Demo | Option A | Option B | Option C |
 |:---:|---|---|---|
 | **01 — Blind Verification** | 🟢 <a href="https://dl.acm.org/journal/tosem" target="_blank" rel="noopener noreferrer">ACM TOSEM</a> | 🔵 <a href="https://link.springer.com/journal/10664" target="_blank" rel="noopener noreferrer">EMSE</a> | 🔵 <a href="https://conf.researchr.org/track/icse-2028/icse-2028-papers" target="_blank" rel="noopener noreferrer">ICSE 2028</a> |
