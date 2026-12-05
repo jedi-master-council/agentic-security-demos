@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (demo 23 venue, 4 December 2026)
+- Demo 23 (Fault Injection) moves to ACM ISSTA 2027, Research Papers, as Option A: mandatory abstract 8 January 2027, full paper 11 January 2027 (AoE), notification 20 April 2027, conference 7–10 September 2027 in Singapore. The DSN 2027 version was not submitted and its pack is archived in the demo repository.
+- Option B is IEEE ISSRE 2027 (Macau, 19–22 October 2027; call not yet published); Option C is IEEE Transactions on Reliability (rolling), with IEEE TDSC as the alternate journal.
+- The deadline is five weeks out, so the row carries the same mark as the other January deadlines. Updated in the demo table, the Venues & Publications table and `docs/venues.md`.
+
 ### Added (demos 91–93 in the teaching repository, 2 December 2026)
 - Added full teaching versions of demos 91 (Tutor Feedback Fidelity), 92 (Adversarial Testimony) and 93 (Pipeline Reliability): synthetic fixtures, student scripts, 8 tests each, procedure and worked-example figures, `INSTRUCTIONS.md`, results and venue notes.
 - The root `Makefile`, the CI matrix and `tools/check_instructions.py` now cover 93 demos; the check requires numbers 01–93 and enforces the run-location note in every `INSTRUCTIONS.md`.
