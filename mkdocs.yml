@@ -108,6 +108,11 @@ nav:
     - Work Exposure: demos/58-work-exposure.md
     - Foresight Delphi: demos/59-foresight-delphi.md
     - EngBio Battery: demos/60-engbio-battery.md
+    - Re-execution Checks: demos/61-reexecution-checks.md
+    - Learner Policy Checks: demos/62-learner-policy-checks.md
+    - Policy-Coding Reliability: demos/63-coding-reliability.md
+    - Answer Guard: demos/64-answer-guard.md
+    - Security–Education Bibliometrics: demos/65-community-bibliometrics.md
     - QPU Budget Arms: demos/66-qpu-budget-arms.md
     - Multi-Table Memorisation: demos/67-multitable-memorisation-probe.md
     - Identifier Filter: demos/68-identifier-filter.md
@@ -122,6 +127,16 @@ nav:
     - Horn Repair: demos/77-horn-repair.md
     - Sequential Covering: demos/78-sequential-covering.md
     - Contrast Sets: demos/79-contrast-sets.md
+    - SoK Extraction: demos/80-sok-extraction.md
+    - Frozen Gate: demos/81-frozen-gate.md
+    - Score Transfer: demos/82-score-transfer.md
+    - Manifest Census: demos/83-manifest-census.md
+    - Drift Matrix: demos/84-drift-matrix.md
+    - Enforcement Matrix: demos/85-enforcement-matrix.md
+    - PII Census: demos/86-pii-census.md
+    - Capability Diff: demos/87-capability-diff.md
+    - Detection Confusion: demos/88-detection-confusion.md
+    - Schema Divergence: demos/89-schema-divergence.md
     - Unread Manual: demos/90-unread-manual.md
     - Tutor Feedback Fidelity: demos/91-tutor-feedback-fidelity.md
     - Adversarial Testimony: demos/92-adversarial-testimony.md

@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (individual pages for every demo, 6 December 2026)
+- Added the 15 missing pages for demos 61–65 and 80–89 and their navigation entries. The documentation site now has an individual page for each of the 93 demos in the catalogue.
+
 ### Fixed (demos 91–93 venue notes, 6 December 2026)
 - The `venue.yaml` for demos 91, 92 and 93 now records Option C as well as Options A and B, matching the Venues & Publications table, `docs/venues.md` and each demo's documentation page.
 
