@@ -6,3 +6,6 @@ option_a:
 option_b:
   markdown: "Backup: Ethics and Information Technology"
   constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: Philosophy and Technology"
+  constraint: "Use only after option B's official notification."

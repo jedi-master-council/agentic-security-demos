@@ -6,3 +6,6 @@ option_a:
 option_b:
   markdown: "Backup: IEEE Transactions on Reliability"
   constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: Safety Science"
+  constraint: "Use only after option B's official notification."

@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed (demos 91–93 venue notes, 6 December 2026)
+- The `venue.yaml` for demos 91, 92 and 93 now records Option C as well as Options A and B, matching the Venues & Publications table, `docs/venues.md` and each demo's documentation page.
+
 ### Changed (demo 23 venue, 4 December 2026)
 - Demo 23 (Fault Injection) moves to ACM ISSTA 2027, Research Papers, as Option A: mandatory abstract 8 January 2027, full paper 11 January 2027 (AoE), notification 20 April 2027, conference 7–10 September 2027 in Singapore. The DSN 2027 version was not submitted and its pack is archived in the demo repository.
 - Option B is IEEE ISSRE 2027 (Macau, 19–22 October 2027; call not yet published); Option C is IEEE Transactions on Reliability (rolling), with IEEE TDSC as the alternate journal.

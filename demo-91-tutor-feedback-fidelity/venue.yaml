@@ -6,3 +6,6 @@ option_a:
 option_b:
   markdown: "Backup: International Journal of Educational Technology in Higher Education"
   constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: Education and Information Technologies"
+  constraint: "Use only after option B's official notification."
