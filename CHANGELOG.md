@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (AsiaCCS 2027 submissions, 7 December 2026)
+- Demos 06, 08, 25, 32, 42, 46 and 50 are submitted to ACM AsiaCCS 2027, round 2; their AsiaCCS marks turn green in the demo table, the Venues & Publications table and `docs/venues.md`.
+
 ### Added (individual pages for every demo, 6 December 2026)
 - Added the 15 missing pages for demos 61–65 and 80–89 and their navigation entries. The documentation site now has an individual page for each of the 93 demos in the catalogue.
 
