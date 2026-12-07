@@ -39,9 +39,9 @@ from typing import Any, Dict, List, Optional, Tuple
 
 try:  # the course-wide de-identification helper (single source in shared/)
     from shared.anonymize import Anonymizer
-except ModuleNotFoundError:  # running the file directly from the demo folder
+except ModuleNotFoundError:  # standalone copy of this demo folder (vendored shared/)
     import sys as _sys
-    _sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    _sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     from shared.anonymize import Anonymizer
 
 

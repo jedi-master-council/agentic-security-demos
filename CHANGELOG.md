@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed (standalone teaching folders, 7 December 2026)
+- Demos 07, 08 and 09 now carry a vendored copy of the course-wide `shared/anonymize.py` helper, so each folder's `make test` and `make demo` run after the folder is copied out of the repository on its own. An isolation sweep of all 93 folders (copy one folder to an empty directory, run both targets) passes 93/93.
+- The README now states that every demo folder is self-contained.
+
+### Changed (demo count wording, 7 December 2026)
+- The README, docs index, demos overview, GitHub description and GitLab description now state 93 public teaching demos drawn from a 95-demo research programme. Demos 94 and 95 are private research pilots and are not mirrored here.
+
 ### Changed (AsiaCCS 2027 submissions, 7 December 2026)
 - Demos 06, 08, 25, 32, 42, 46 and 50 are submitted to ACM AsiaCCS 2027, round 2; their AsiaCCS marks turn green in the demo table, the Venues & Publications table and `docs/venues.md`.
 

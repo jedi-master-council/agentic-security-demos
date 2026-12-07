@@ -1,6 +1,6 @@
 # Demos Overview
 
-The catalogue covers **93 demos in this repository**: 12 course-format modules (01–12, with full labs) and 81 short-format teaching toys (13–93, ~30 min each). Demos 91–93 are simplified, synthetic teaching versions of journal-first studies. The path diagram below shows the core progression through the 12 course modules; the Quick Comparison table lists every demo in this repository.
+The catalogue covers **93 public teaching demos in this repository**, drawn from a 95-demo research programme: 12 course-format modules (01–12, with full labs) and 81 short-format teaching toys (13–93, ~30 min each). Demos 91–93 are simplified, synthetic teaching versions of journal-first studies. The path diagram below shows the core progression through the 12 course modules; the Quick Comparison table lists every demo in this repository.
 
 ## Learning Path (core modules 01–12)
 

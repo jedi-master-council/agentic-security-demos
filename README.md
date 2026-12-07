@@ -4,7 +4,7 @@
 
 <h1 align="center">Agentic AI Security Demos</h1>
 <p align="center">
-  <strong>93 reproducible teaching demos for agentic AI security: prompt injection, tool authority, supply chains, memory, provenance and evaluation. Research prototypes target venues including IEEE S&amp;P, USENIX Security, CCS, NDSS, EuroS&amp;P and DSN. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
+  <strong>93 reproducible teaching demos for agentic AI security, drawn from a 95-demo research programme: prompt injection, tool authority, supply chains, memory, provenance and evaluation. Research prototypes target venues including IEEE S&amp;P, USENIX Security, CCS, NDSS, EuroS&amp;P and DSN. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
 </p>
 
 > **Teaching demos, not publications.** A demo may later become a paper; none is a publication claim. Venue names are intended targets only. Fixtures are synthetic and run offline.
@@ -175,7 +175,10 @@ and `ls` shows `demo-01-blind-verification` … `demo-93-pipeline-reliability`.
 home folder it fails with `no such file or directory`.
 
 All demos run offline from the repository root — no API keys, no network.
-Each demo folder also has step-by-step `INSTRUCTIONS.md` with expected outputs.
+Every demo folder is also self-contained: copy `demo-XX-.../` anywhere on its own
+and its `make test` and `make demo` targets still work, with no access to the
+rest of the repository. Each demo folder also has step-by-step
+`INSTRUCTIONS.md` with expected outputs.
 
 ```bash
 make demo DEMO=01
