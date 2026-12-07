@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (portfolio synchronisation audit, 8 December 2026)
+- Audited the 95 numbered demo repositories against both hosts. Twenty-five repositories carried uncommitted work (analysis scripts, ARC kits, results, submission packs); each work set was committed and pushed to GitHub and GitLab. Every repository's checked-out branch and default branch now matches both remotes, with no force-push and no history rewrite.
+- This teaching repository remains at 93 public demo folders; demos 94 and 95 stay private research pilots. The catalogue, venue tables and `docs/venues.md` are unchanged, and 46 of the 93 demos are marked submitted.
+
 ### Fixed (standalone teaching folders, 7 December 2026)
 - Demos 07, 08 and 09 now carry a vendored copy of the course-wide `shared/anonymize.py` helper, so each folder's `make test` and `make demo` run after the folder is copied out of the repository on its own. An isolation sweep of all 93 folders (copy one folder to an empty directory, run both targets) passes 93/93.
 - The README now states that every demo folder is self-contained.
