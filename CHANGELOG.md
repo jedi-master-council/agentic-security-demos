@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed (late commits from the 8 December audit)
 - Eleven repositories carried work committed after the first audit pass (demos 02, 04, 06, 07, 17, 21, 31, 35, 40, 63 and 90): submission packs, regenerated figures, the sealed R7 leg and its state rebuild, and the E3 multiverse analysis. Each work set was committed and fast-forward pushed to both hosts.
-- Pushed 27 repositories' checked-out and default branches (62 pushes, GitHub and GitLab), including five GitLab branches that did not yet exist. Re-verified all 95 repositories: 362 branch/remote comparisons, zero mismatches, no force-push and no history rewrite.
+- Pushed 35 repositories' checked-out and default branches (70 pushes, GitHub and GitLab), including five GitLab branches that did not yet exist. Re-verified all 95 repositories: 362 branch/remote comparisons, zero mismatches, no force-push and no history rewrite.
 
 ### Changed (portfolio synchronisation audit, 8 December 2026)
 - Audited the 95 numbered demo repositories against both hosts. Twenty-five repositories carried uncommitted work (analysis scripts, ARC kits, results, submission packs); each work set was committed and pushed to GitHub and GitLab. Every repository's checked-out branch and default branch now matches both remotes, with no force-push and no history rewrite.
