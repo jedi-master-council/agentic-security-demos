@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed (cloud-sync conflict copies in git metadata, 8 December 2026)
+- Quarantined 2,295 stray cloud-sync conflict copies (`name (1).ext`) that had accumulated inside `.git` directories and working trees since October, 592 of them inside git metadata. Invalid ref names such as `refs/heads/main (1)` were failing `git fetch` with "did not send all necessary objects"; all 95 demo repositories, this repository and the root repository now fetch cleanly from GitHub and GitLab. Nothing was deleted: every moved file is preserved under a dated quarantine, no conflict copy was tracked by any repository, and the 74 divergent copies inside the `_enhance` worktrees were left in place because they differ from their base files.
+
+### Changed (late commits from the 8 December audit)
+- Eleven repositories carried work committed after the first audit pass (demos 02, 04, 06, 07, 17, 21, 31, 35, 40, 63 and 90): submission packs, regenerated figures, the sealed R7 leg and its state rebuild, and the E3 multiverse analysis. Each work set was committed and fast-forward pushed to both hosts.
+- Pushed 27 repositories' checked-out and default branches (62 pushes, GitHub and GitLab), including five GitLab branches that did not yet exist. Re-verified all 95 repositories: 362 branch/remote comparisons, zero mismatches, no force-push and no history rewrite.
+
 ### Changed (portfolio synchronisation audit, 8 December 2026)
 - Audited the 95 numbered demo repositories against both hosts. Twenty-five repositories carried uncommitted work (analysis scripts, ARC kits, results, submission packs); each work set was committed and pushed to GitHub and GitLab. Every repository's checked-out branch and default branch now matches both remotes, with no force-push and no history rewrite.
 - This teaching repository remains at 93 public demo folders; demos 94 and 95 stay private research pilots. The catalogue, venue tables and `docs/venues.md` are unchanged, and 46 of the 93 demos are marked submitted.
