@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (portfolio synchronisation audit, 9 December 2026)
+- Audited all 95 demo repositories against GitHub and GitLab. No repository was behind either host; every checked-out branch and every default branch was level with or ahead of both remotes.
+- Committed and pushed new exploratory Claude-judge and ARC work in nine repositories (demos 03, 23, 29, 37, 50, 51, 53, 60 and 71): hosted-judge wrappers, capped batch clients, deviation amendments, ARC job scripts and analysis summaries.
+- A further 29 repositories carried unpushed commits from earlier work. In total 38 repositories were fast-forward pushed on their checked-out and default branches (76 pushes, GitHub and GitLab); no force-push and no history rewrite. Four repositories that received new commits during the audit (demos 14, 18, 50 and 73) were pushed again.
+- This teaching repository remains at 93 public demo folders with an internally consistent catalogue; demos 94 and 95 stay private research pilots. No catalogue, venue or demo-folder change was warranted.
+
 ### Fixed (cloud-sync conflict copies in git metadata, 8 December 2026)
 - Quarantined 2,295 stray cloud-sync conflict copies (`name (1).ext`) that had accumulated inside `.git` directories and working trees since October, 592 of them inside git metadata. Invalid ref names such as `refs/heads/main (1)` were failing `git fetch` with "did not send all necessary objects"; all 95 demo repositories, this repository and the root repository now fetch cleanly from GitHub and GitLab. Nothing was deleted: every moved file is preserved under a dated quarantine, no conflict copy was tracked by any repository, and the 74 divergent copies inside the `_enhance` worktrees were left in place because they differ from their base files.
 
