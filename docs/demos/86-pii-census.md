@@ -12,7 +12,7 @@
 
 Recorded agent trajectories are archived in benchmarks and training corpora, and their tool arguments can carry personal data. A deterministic census applies five closed shape families (email, phone, IP address, API key or token, and a username inside an operating-system path) and counts matches per tool class.
 
-Option A is **PoPETs 2027 Issue 3**. The sequential fallbacks are recorded in the venue plan.
+Option A is **ACM TOPS**. The sequential fallbacks are recorded in the venue plan.
 
 ## Safety Notice
 

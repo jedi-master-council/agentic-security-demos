@@ -2,7 +2,21 @@ demo: 86
 slug: pii-census
 title: "Personal-Data Exposure Census"
 option_a:
-  venue: "PoPETs"
+  venue: "ACM Transactions on Privacy and Security (TOPS)"
+  url: "https://dl.acm.org/journal/tops"
+  dates: "rolling submission"
+  rules: "Web of Science SCIE; ACM Open. Chosen 11 Dec 2026 after the PoPETs 2027 Issue 3 quick reject (10 Dec). Every journal must be WoS listed and free to publish"
+  markdown: |-
+    🟡 [ACM TOPS](https://dl.acm.org/journal/tops)<br>🟡 after PoPETs Issue 3 quick reject (10 Dec)
 option_b:
-  markdown: "Backup: PoPETs"
-  constraint: "Use only after option A's official notification."
+  venue: "USENIX Security 2028, Cycle 1"
+  url: "https://www.usenix.org/conference/usenixsecurity28"
+  dates: "call not yet published"
+  markdown: |-
+    🔵 [USENIX Sec 2028 C1 (call unpublished)](https://www.usenix.org/conference/usenixsecurity28)
+  constraint: "use only after option A's official notification."
+option_c:
+  venue: "open (author to choose)"
+  dates: "not decided"
+  rules: "every journal must be Web of Science listed and free to publish"
+  constraint: "use only after option B's official notification."

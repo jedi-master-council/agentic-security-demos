@@ -43,14 +43,14 @@ LLM simulations of learners are increasingly calibrated against public learning-
 
 | Option | Venue | Dates and rules |
 |---|---|---|
-| A | <a href="https://2027.aclweb.org/calls/main/" target="_blank" rel="noopener noreferrer">ACL 2027 through ACL Rolling Review (ARR)</a> | ARR submission 4 Jan 2027 (11:59 pm AoE); ACL commitment and notification dates to be announced. long paper through ARR on OpenReview; since October 2026 ARR guarantees review only to submissions with a qualified service contributor (others enter a lottery), and caps first-author submissions at five; page limits UNVERIFIED (re-read the ARR call). ICML 2027 was not used: the collection already lists six ICML 2027 papers and ICML's call limits an author who does not meet its reciprocal-reviewer criteria to two submissions |
-| B | <a href="https://jmlr.org/tmlr/" target="_blank" rel="noopener noreferrer">Transactions on Machine Learning Research (TMLR)</a> | rolling submission. use only after the ACL 2027 decision (date to be announced) |
-| C | <a href="https://iclr.cc/" target="_blank" rel="noopener noreferrer">ICLR 2028</a> | call not yet published (UNVERIFIED). use only after TMLR's decision; record the official call before relying on any date |
+| A | <a href="https://www.jair.org/" target="_blank" rel="noopener noreferrer">Journal of Artificial Intelligence Research (JAIR)</a> | rolling submission; no APC; Web of Science SCIE, JIF ~4. Chosen 11 Dec 2026 after the PoPETs 2027 Issue 3 quick reject (10 Dec) |
+| B | <a href="https://link.springer.com/journal/10994" target="_blank" rel="noopener noreferrer">Machine Learning (Springer)</a> | rolling submission; Springer hybrid, Jisc deal. use only after JAIR's decision |
+| C | <a href="https://www.sciencedirect.com/journal/information-processing-and-management" target="_blank" rel="noopener noreferrer">Information Processing &amp; Management (Elsevier)</a> | rolling submission; Elsevier hybrid, Jisc deal. use only after Machine Learning's decision |
 
 B and C are sequential fallbacks: each is used only after the previous option's official notification, so the same work is never under review in two places. Paste-ready fields are in `submission/option-A/`, `option-B/` and `option-C/` (`REGISTRATION.md`).
 
 **Risks for the venue plan**
-- ARR's sustainable-reviewing policy (from October 2026) guarantees review only when a submission names a qualified service contributor; without one, the paper enters a review lottery.
+- JAIR has no submission deadline, so the risk is drift rather than a missed date; the WoS rule is satisfied (SCIE). TMLR was dropped because no Web of Science listing was found.
 
 ## Safety Notice
 

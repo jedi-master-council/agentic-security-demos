@@ -2,23 +2,22 @@ demo: 68
 slug: identifier-filter
 title: "What Gets Past the Filter? Identifier Residue and Re-identification Risk in Learner Text Sent to Hosted Language Models"
 option_a:
-  venue: "Proceedings on Privacy Enhancing Technologies (PoPETs) 2027, Issue 4"
-  url: "https://www.petsymposium.org/cfp27.php"
-  dates: "submission 28 Feb 2027 (firm, AoE); rebuttal 10 to 16 Apr 2027; notification 1 May 2027; revision deadline 1 Jun 2027"
-  rules: "at most four submissions per author per issue; rejected papers must skip a full issue; page limit not read (UNVERIFIED). Issue 3 (30 Nov 2026) is nearer but leaves eleven days and no data, so it is not used"
+  venue: "British Journal of Educational Technology (Wiley)"
+  url: "https://bera-journals.onlinelibrary.wiley.com/journal/14678535"
+  dates: "rolling submission"
+  rules: "Wiley hybrid, Jisc deal; Web of Science SSCI. Chosen 11 Dec 2026 after the PoPETs 2027 Issue 3 quick reject (10 Dec); the International Journal of Information Security was dropped because it became fully open access (APC GBP 2,690) on 1 Jan 2026. Every journal must be WoS listed and free to publish"
   markdown: |-
-    🟡 [PoPETs 2027 Issue 4](https://www.petsymposium.org/cfp27.php)<br>🟡 [papers 28 Feb](https://www.petsymposium.org/cfp27.php)
+    🟡 [British Journal of Educational Technology](https://bera-journals.onlinelibrary.wiley.com/journal/14678535)<br>🟡 after PoPETs Issue 3 quick reject (10 Dec)
 option_b:
-  venue: "ACM Transactions on Privacy and Security (TOPS)"
-  url: "https://dl.acm.org/journal/tops"
+  venue: "International Journal of Artificial Intelligence in Education (Springer)"
+  url: "https://link.springer.com/journal/40593"
   dates: "rolling submission"
+  rules: "Web of Science SSCI/SCIE (check the current listing before relying on it)"
   markdown: |-
-    🔵 [ACM TOPS](https://dl.acm.org/journal/tops)
-  constraint: "use only after PoPETs' notification on 1 May 2027. Use only after option A's official notification."
+    🔵 [International Journal of AI in Education](https://link.springer.com/journal/40593)
+  constraint: "use only after option A's official notification."
 option_c:
-  venue: "IEEE Transactions on Information Forensics and Security (TIFS)"
-  url: "https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security"
-  dates: "rolling submission"
-  markdown: |-
-    🔵 [IEEE TIFS](https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security)
-  constraint: "use only after ACM TOPS' decision; page limit and fees UNVERIFIED. Use only after option B's official notification. Not IJCAI 2027."
+  venue: "open (author to choose)"
+  dates: "not decided"
+  rules: "every journal must be Web of Science listed and free to publish"
+  constraint: "use only after option B's official notification. Not IJCAI 2027."

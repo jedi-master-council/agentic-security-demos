@@ -5,7 +5,7 @@ option_a:
   venue: "KDD"
   url: "https://kdd2027.kdd.org/research-track-call-for-papers/"
   markdown: |-
-    🟡 [KDD 2027 C2](https://kdd2027.kdd.org/research-track-call-for-papers/)<br>🟡 [Feb 2027 (exact date UNVERIFIED)](https://kdd2027.kdd.org/research-track-call-for-papers/)
+    🟡 [KDD 2027 C2](https://kdd2027.kdd.org/research-track-call-for-papers/)<br>🟡 [abs 18 Jan · papers 25 Jan 2027](https://kdd2027.kdd.org/research-track-call-for-papers/)
 option_b:
   markdown: |-
     🔵 [TMLR](https://jmlr.org/tmlr/)

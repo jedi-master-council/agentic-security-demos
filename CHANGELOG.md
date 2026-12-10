@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (PoPETs Issue 3 quick rejects and the next venues, 11 December 2026)
+- PoPETs 2027 Issue 3 marked all four submissions **Quick Reject** on 10 December 2026 (demos 22, 67, 68 and 86); no reviews were given, so the outcome is the editorial quality ground, not scope.
+- The four demos move to their next venues, updated in the demo table, the Venues & Publications table, `docs/venues.md`, each demo README and each `venue.yaml`: demo 22 Journal of Cybersecurity (OUP); demo 67 JAIR (B Machine Learning, C Information Processing & Management); demo 68 British Journal of Educational Technology (B International Journal of AI in Education, C open); demo 86 ACM TOPS (B USENIX Security 2028 Cycle 1, C open).
+- New author rule, 11 December 2026: every journal must be listed on Web of Science and free to publish under the OU or Oxford deals. TMLR is no longer a target where no WoS listing was found, and the International Journal of Information Security was dropped for demo 68 after it became fully open access (APC GBP 2,690) on 1 January 2026.
+- Demo 79 KDD 2027 Cycle 2 dates corrected: abstract 18 January 2027, paper 25 January 2027 (not "February, date unpublished").
+
+### Changed (portfolio synchronisation audit, 11 December 2026)
+- Audited all 97 local demo working copies against GitHub and GitLab. No repository was behind either host and no branch had diverged; every checked-out branch and every local branch now matches both remotes (830 branch/remote comparisons, zero mismatches, no force-push and no history rewrite).
+- Committed and pushed work that was sitting uncommitted in 15 demos (12, 15, 16, 22, 40, 43, 47, 53, 62, 64, 67, 68, 69, 86, 89 and 96): submission packs, ARC fetch scripts, analysis outputs, generated macros and data manifests. Build by-products, caches, ARC job logs, LaTeX intermediates and raw downloaded data stay untracked locally.
+- Pushed the root repository's 13-commit backlog to GitLab and added the 10–11 December notes and prompt packs, so the working copy, GitHub and GitLab agree.
+- This teaching repository remains at 93 public demo folders with an internally consistent catalogue; demos 94 and 95 stay private research pilots.
+
 ### Changed (portfolio synchronisation audit, 9 December 2026)
 - Audited all 95 demo repositories against GitHub and GitLab. No repository was behind either host; every checked-out branch and every default branch was level with or ahead of both remotes.
 - Committed and pushed new exploratory Claude-judge and ARC work in nine repositories (demos 03, 23, 29, 37, 50, 51, 53, 60 and 71): hosted-judge wrappers, capped batch clients, deviation amendments, ARC job scripts and analysis summaries.

@@ -43,9 +43,9 @@ Study assistants built on hosted models send what learners type to a third party
 
 | Option | Venue | Dates and rules |
 |---|---|---|
-| A | <a href="https://www.petsymposium.org/cfp27.php" target="_blank" rel="noopener noreferrer">Proceedings on Privacy Enhancing Technologies (PoPETs) 2027, Issue 4</a> | submission 28 Feb 2027 (firm, AoE); rebuttal 10 to 16 Apr 2027; notification 1 May 2027; revision deadline 1 Jun 2027. at most four submissions per author per issue; rejected papers must skip a full issue; page limit not read (UNVERIFIED). Issue 3 (30 Nov 2026) is nearer but leaves eleven days and no data, so it is not used |
-| B | <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM Transactions on Privacy and Security (TOPS)</a> | rolling submission. use only after PoPETs' notification on 1 May 2027 |
-| C | <a href="https://signalprocessingsociety.org/publications-resources/ieee-transactions-information-forensics-and-security" target="_blank" rel="noopener noreferrer">IEEE Transactions on Information Forensics and Security (TIFS)</a> | rolling submission. use only after ACM TOPS' decision; page limit and fees UNVERIFIED |
+| A | <a href="https://bera-journals.onlinelibrary.wiley.com/journal/14678535" target="_blank" rel="noopener noreferrer">British Journal of Educational Technology (Wiley)</a> | rolling submission; Wiley hybrid, Jisc deal; Web of Science SSCI. Chosen 11 Dec 2026 after the PoPETs 2027 Issue 3 quick reject (10 Dec); the International Journal of Information Security was dropped because it became fully open access (APC GBP 2,690) on 1 Jan 2026 |
+| B | <a href="https://link.springer.com/journal/40593" target="_blank" rel="noopener noreferrer">International Journal of Artificial Intelligence in Education (Springer)</a> | rolling submission; Web of Science SSCI/SCIE (check). use only after BJET's decision |
+| C | open (author to choose) | every journal must be Web of Science listed and free to publish. use only after option B's decision |
 
 B and C are sequential fallbacks: each is used only after the previous option's official notification, so the same work is never under review in two places. Paste-ready fields are in `submission/option-A/`, `option-B/` and `option-C/` (`REGISTRATION.md`).
 
