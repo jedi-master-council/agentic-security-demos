@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (portfolio synchronisation, second pass, 11 December 2026)
+- Demo 98 (`demo-98-precommit-check-negotiation-pilot`) was claimed for the COUNTERSIGN bid with a README and a grant link only; it is now a repository on GitHub and GitLab like every other demo. It stays outside this catalogue, which remains at 93 public teaching folders; demos 94 to 98 are private research pilots.
+- Committed and pushed the work that had appeared since the first pass: the BJET uniqueness correction in demo 68, the KDD vision-check log and Figure 1/Table 3 revisions in demo 79, and the root repository's grant-map and Z Code prompt-pack updates.
+- Re-audited every local branch against both hosts (830 branch/remote comparisons, zero mismatches); no force-push and no history rewrite. The remaining uncommitted files are build by-products, LaTeX intermediates, ARC job logs and raw downloaded data.
+
 ### Changed (PoPETs Issue 3 quick rejects and the next venues, 11 December 2026)
 - PoPETs 2027 Issue 3 marked all four submissions **Quick Reject** on 10 December 2026 (demos 22, 67, 68 and 86); no reviews were given, so the outcome is the editorial quality ground, not scope.
 - The four demos move to their next venues, updated in the demo table, the Venues & Publications table, `docs/venues.md`, each demo README and each `venue.yaml`: demo 22 Journal of Cybersecurity (OUP); demo 67 JAIR (B Machine Learning, C Information Processing & Management); demo 68 British Journal of Educational Technology (B International Journal of AI in Education, C open); demo 86 ACM TOPS (B USENIX Security 2028 Cycle 1, C open).
