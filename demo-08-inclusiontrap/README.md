@@ -119,7 +119,7 @@ api_key: '[REDACTED]'
   De-identified before logging: 3 users, 3 emails, 1 secret across the reads it was allowed to keep
 ```
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|------------------------------|-----------------------------|

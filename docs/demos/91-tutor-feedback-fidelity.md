@@ -23,7 +23,7 @@ A generated reply can be fluent, helpful-sounding and still pedagogically differ
 
 The context-free arm matches the tutor's move in 0.438 of replies; the context-aware arm reaches 0.625. The two families agree with each other in 0.75 of replies — higher than either arm's fidelity — so consistency is not the same as faithfulness. Both arms still leak answers, and the context-aware arm uses 1.062 learner referents on average against zero when context is withheld.
 
-Target venue (option A): **Computers & Education: Artificial Intelligence**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
+Target venue (option A): **Computers & Education**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
 
 ## Safety Notice
 
@@ -49,7 +49,7 @@ The context-aware arm raises personalisation but still leaks answers in some rep
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress. The full study uses authentic public tutoring corpora, two model families under controlled prompts and a human-validation round. Its data, exact protocol, thresholds and results are withheld while the paper is under review and will be linked here once it is published open access. Nothing on this page describes a publication, a venue result or a measured effect size.
+This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress. The full study uses authentic public tutoring corpora, two model families under controlled prompts and a human-validation round. Its data, exact protocol, thresholds and results will be linked here once the paper is published open access. Nothing on this page describes a publication, a venue result or a measured effect size.
 
 ---
 

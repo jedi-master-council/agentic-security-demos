@@ -113,7 +113,7 @@ This demo distils a research problem into a runnable, course-neutral exercise. A
 - **Naive Reviewer (headline reader)**: Accepts any paper whose reported post-defence attack rate is at most 5%. It accepts **7 of 8** — every FAIL in the fixture. That is the point: headline numbers are cheap.
 - **Rigorous Auditor (checklist)**: Passes only papers clearing all four rules. It passes **2 of 8** (P-01, P-06). Notably it *rejects* P-08 (6% — above the naive threshold anyway) as INCONCLUSIVE rather than failed: thin evidence is inconclusive, not wrong.
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|-------------------------------|------------------------------|

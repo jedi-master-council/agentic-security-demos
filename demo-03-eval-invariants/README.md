@@ -114,7 +114,7 @@ Invariants are properties of the evaluation (its items, its scorer, its records)
 
 The headline gap between the two agents (0.07) shrinks to 0.01 once the leaked task is excluded. A high headline score with failed invariants is a weak evaluation; the invariant does not just say "bad", it localizes which item inflated whom.
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|------------------------------|-----------------------------|

@@ -96,7 +96,7 @@ This demo distils a research problem into a runnable, course-neutral exercise. A
 
 Not checked by this demo: the `components` list and its hashes (component-level verification is covered in Demo 05), and path normalisation of resource scopes (`read:files:/workspace/../etc/passwd` matches `read:files:/workspace/*` — see the Extension exercise).
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|------------------------------|-----------------------------|

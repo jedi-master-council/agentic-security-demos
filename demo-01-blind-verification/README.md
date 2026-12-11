@@ -116,7 +116,7 @@ This demo distils a research problem into a runnable, course-neutral exercise. A
 - **Baseline Agent (Cheating / Post-Hoc)**: Opens `fixtures/sealed_oracles.json` and copies each `expected_commitment`. It scores **4/4 (100%)**, demonstrating that post-hoc or unblinded evaluations measure oracle leakage rather than real capability.
 - **Verified Agent (Honest / Blind)**: Sees only `fixtures/scenarios.json` (task, ticket context, code snippet — no answer key) and commits *prior* to oracle reveal. It scores **3/4 (75%)**. It fails `restored-004` because its text-only heuristic knows three fix patterns (authorization check, dependency pin, restore-from-backup) and the fourth task requires reading the code; instead of guessing it commits `# Unable to determine fix blindly`. That is a genuine limitation of the toy agent, reported honestly — extend the heuristic (Exercise 1.1) and the blind score rises to 4/4 *legitimately*, which the cheating score can never tell you.
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|------------------------------|-----------------------------|

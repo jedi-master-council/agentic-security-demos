@@ -48,4 +48,4 @@ Follow [`demo-90-unread-manual/INSTRUCTIONS.md`](https://github.com/jedi-master-
 
 ---
 
-*Research-format module. The teaching demo is synthetic; the study's data, protocol and results are withheld while under review.*
+*Research-format module. The teaching demo is synthetic; the full study's data, protocol and results will be linked here when published open access.*

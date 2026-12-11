@@ -1,0 +1,11 @@
+demo: 94
+slug: nonllm-baselines-lobo
+title: "Non-LLM Baselines"
+option_a:
+  venue: "Computers & Education"
+option_b:
+  markdown: "Backup: Education and Information Technologies"
+  constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: Educational Technology Research and Development"
+  constraint: "Use only after option B's official notification."

@@ -113,7 +113,7 @@ art-002 (a clean invoice) and art-005 (update.exe) carry synthetic PII in their 
   Redacted before sharing: ['file_name', 'created', 'submitter', 'owner'] (kept: the hashes, verdict, and score that carry the decision)
 ```
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|------------------------------|-----------------------------|

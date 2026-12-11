@@ -105,7 +105,7 @@ This demo distils a research problem into a runnable, course-neutral exercise. A
 4. **Detector false positives are contained**: a suspicious flag without an attempt is `not_requested`, never blocked (`cal_004`); taint-style over-blocking is avoided by gating on attempts.
 5. **The policy is always consulted**: the ledger shows `actions_taken` *and* `actions_blocked` with reasons; `not_requested` is distinct from `allowed`.
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|------------------------------|-----------------------------|

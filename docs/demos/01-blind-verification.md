@@ -172,9 +172,9 @@ make demo DEMO=01
 cat demo-01-blind-verification/results/comparison_table.json
 ```
 
-## Difference from Private Research
+## Difference from the Research Version
 
-| Aspect | Private Research | This Teaching Demo |
+| Aspect | Research Version | This Teaching Demo |
 |--------|------------------|-------------------|
 | Data | Real repositories, PRs | Synthetic support tickets |
 | Scale | Thousands of tasks | 4 synthetic scenarios |

@@ -21,6 +21,8 @@ The metric is the size-weighted total variation distance between predicted and o
 
 On the fixture the cell-level majority has the lowest distance (0.278), persistence is next (0.389) and the global answer is worst (0.444). The floor is 0.164, below every baseline, so the ranking is not a sampling artefact.
 
+Target venue (option A): **Computers & Education**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
+
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**
@@ -45,7 +47,7 @@ Add a fourth cell with one learner. How does the sampling floor move, and why do
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of the SAFE-ED-AGENT non-LLM baseline pilot (P1) in the author's research programme. The full pilot uses the nine 2013 OULAD presentations and 200 replicates per simulator; this page uses invented learners and a smaller replicate count. Venue: none; it is a research pilot. Nothing on this page describes a publication, a venue result or a measured effect size.
+This demo distils, in simplified form, the procedure of the SAFE-ED-AGENT non-LLM baseline pilot (P1) in the author's research programme. The full pilot uses the nine 2013 OULAD presentations and 200 replicates per simulator; this page uses invented learners and a smaller replicate count. Nothing on this page describes a publication, a venue result or a measured effect size.
 
 ---
 

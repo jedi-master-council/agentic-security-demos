@@ -32,7 +32,7 @@ make demo DEMO=01
 
 ## 📚 Course Modules (01–12)
 
-The twelve course-format modules below have full labs. The complete catalogue — all 98 public demos in this repository, 93 teaching demos plus five pilot extracts — is in the [Demos Overview](demos/overview.md); the venue plan is in the [Venue Map](venues.md). Demos 91–93 are simplified teaching versions of journal-first studies; 94–98 are teaching extracts of research pilots, with no venue.
+The twelve course-format modules below have full labs. The complete catalogue — all 98 public demos in this repository, 93 teaching demos plus five pilot extracts — is in the [Demos Overview](demos/overview.md); the venue plan is in the [Venue Map](venues.md). Demos 91–93 are simplified teaching versions of journal-first studies; 94–98 are teaching extracts of research pilots, each with a journal venue ladder.
 
 | # | Demo | Topic | Key Concepts | Difficulty |
 |---|------|-------|--------------|------------|

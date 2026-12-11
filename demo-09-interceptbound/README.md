@@ -129,7 +129,7 @@ Even the one thing the guarded agent is *allowed* to retain — a compact note p
   (frame_007 is out of scope, so the guarded agent never records it - the baseline logs its user and token anyway)
 ```
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|------------------------------|-----------------------------|

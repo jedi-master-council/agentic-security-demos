@@ -20,6 +20,8 @@ A toy adapter memorises the 16 member rows of a 20-row table. Completion asks fo
 
 The adapter scores 16 of 16 on members, 0 of 4 on non-members and 0 of 20 after the remap. Every remapped prediction comes from the fallback, so the false-positive rate is 0.000. The advantage came from the labels, not from a reusable model of the table.
 
+Target venue (option A): **Machine Learning**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
+
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**
@@ -44,7 +46,7 @@ Change the remap so that modules keep their names but student ids and presentati
 
 ## Research Connection
 
-This demo distils, in simplified form, the contamination probe pilot (P2) of SAFE-ED-AGENT in the author's research programme. The full pilot fits a LoRA adapter to five OULAD tables and scores four completion tests on 100 batches per arm; this page replaces the model with a dictionary and the tables with 20 invented rows. Venue: none; it is a research pilot. Nothing on this page describes a publication, a venue result or a measured effect size.
+This demo distils, in simplified form, the contamination probe pilot (P2) of SAFE-ED-AGENT in the author's research programme. The full pilot fits a LoRA adapter to five OULAD tables and scores four completion tests on 100 batches per arm; this page replaces the model with a dictionary and the tables with 20 invented rows. Nothing on this page describes a publication, a venue result or a measured effect size.
 
 ---
 

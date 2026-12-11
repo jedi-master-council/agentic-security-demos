@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (venue ladders for demos 94–98 and catalogue wording cleanup, 11 December 2026)
+- Gave the five pilot extracts a journal venue ladder, each option Web of Science-listed and free to publish under an OU or Oxford agreement or with no APC:
+  - 94 Non-LLM Baselines: A *Computers & Education*, B *Education and Information Technologies*, C *Educational Technology Research and Development*.
+  - 95 Contamination Probe: A *Machine Learning*, B *Journal of Machine Learning Research*, C *Data Mining and Knowledge Discovery*.
+  - 96 Socratic Fidelity: A *International Journal of Artificial Intelligence in Education*, B *Computers & Education*, C *British Journal of Educational Technology*.
+  - 97 Delegated Action: A *Higher Education*, B *Regulation & Governance*, C *AI & Society*.
+  - 98 Pre-Commitment Check: A *ACM Transactions on Privacy and Security*, B *Journal of Cybersecurity*, C *Journal of Information Security and Applications*.
+- Added `venue.yaml` for demos 94–98 and updated the README demo and venue tables, `docs/venues.md`, `docs/index.md`, `docs/demos/overview.md` and the five demo pages. All options are rolling journals, marked 🔵 with no deadline; no submission is claimed. None of the ladder's venues exceeds the caps: Option A at most 2 uses, Option B/C at most 3.
+- Replaced *International Journal of Information Security* as the demo 98 fallback: it became a fully open-access title with a GBP 2,690 APC on 1 January 2026, so it fails the free-to-publish rule. *Journal of Information Security and Applications* (Elsevier hybrid, SCIE, Jisc deal) takes its place.
+- Removed the remaining restriction wording from the public pages: "withheld while the paper is under review" in the pages for demos 90–93 and the research-format course page, and "Difference from Private Research" in the 12 course demo READMEs, the demo 01 page and the style guide. The headings now read "Difference from the Research Version".
+- Synced demo 91's page and `venue.yaml` with its catalogue row: Option A is *Computers & Education* and Option B is *British Journal of Educational Technology*. The earlier *Computers and Education: Artificial Intelligence* and *IJETHE* entries are fully gold and fail the free-to-publish rule.
+
 ### Added (98-demo public catalogue and demos 94–98, 11 December 2026)
 - Added public teaching extracts of five research pilots as demos 94–98: non-LLM baselines under leave-one-presentation-out evaluation, a contamination probe with a keyed remap, a Socratic fidelity answer-key guard, delegated-action coding in published rules, and a pre-commitment check against negotiation-manipulation attacks. Each carries synthetic fixtures, a student script, 8 tests, `INSTRUCTIONS.md`, results and a documentation page.
 - The catalogue now states 98 demos: 93 teaching demos and five pilot extracts. Updated the README demo and venue tables, `docs/index.md`, `docs/demos/overview.md`, `docs/venues.md`, `mkdocs.yml`, `CONTRIBUTING.md`, the root `Makefile`, the CI demo loop and `tools/check_instructions.py`; the full suite is now 944 tests (943 passed, 1 expected `xfailed`).

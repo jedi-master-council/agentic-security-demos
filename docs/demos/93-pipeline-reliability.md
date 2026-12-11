@@ -46,7 +46,7 @@ Change one trace so that a task fails at `retrieve` and another fails at `act` f
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress. The full study uses public execution traces, bootstrap intervals per benchmark and model family, and a Bayesian network with common-cause dependencies. Its data, exact protocol, thresholds and results are withheld while the paper is under review and will be linked here once it is published open access. Nothing on this page describes a publication, a venue result or a measured effect size.
+This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress. The full study uses public execution traces, bootstrap intervals per benchmark and model family, and a Bayesian network with common-cause dependencies. Its data, exact protocol, thresholds and results will be linked here once the paper is published open access. Nothing on this page describes a publication, a venue result or a measured effect size.
 
 ---
 

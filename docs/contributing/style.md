@@ -144,7 +144,7 @@ assert result.reasons
 5. **Scenarios/Fixtures** — Table format
 5. **Exercises** — Beginner/Standard/Extension
 6. **Key Files** — Table with purposes
-7. **Difference from Private Research** — Table
+7. **Difference from the Research Version** — Table
 
 ### Code Comments
 

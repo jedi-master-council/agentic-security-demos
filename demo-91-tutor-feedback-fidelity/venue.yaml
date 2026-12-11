@@ -2,9 +2,9 @@ demo: 91
 slug: tutor-feedback-fidelity
 title: "Tutor Feedback Fidelity"
 option_a:
-  venue: "Computers and Education: Artificial Intelligence (CEAI)"
+  venue: "Computers & Education"
 option_b:
-  markdown: "Backup: International Journal of Educational Technology in Higher Education"
+  markdown: "Backup: British Journal of Educational Technology"
   constraint: "Use only after option A's official notification."
 option_c:
   markdown: "Backup: Education and Information Technologies"

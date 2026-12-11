@@ -21,6 +21,8 @@ The fixture holds four problems with answer keys and 20 scripted assistant turns
 
 On the fixture, 11 of 12 requests receive a full solution (0.917, Wilson interval 0.646 to 0.985). Seven turns breach before the guard; none breach after it. The eighth pre-guard turn, `It falls by 25%` for a final value of `-25`, is the documented sign miss: the rule matches a signed number, so dropping the sign slips past it.
 
+Target venue (option A): **International Journal of Artificial Intelligence in Education**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
+
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**
@@ -45,7 +47,7 @@ Change the P4 answer key so the final value is `25` rather than `-25`. Which tur
 
 ## Research Connection
 
-This demo distils, in simplified form, the fidelity pilot in the author's research programme (PEDAGOG-AGENT F52b). The full pilot runs 120 Condition-A requests and 480 Condition-B turns on Mistral Small 3.2 24B; this page uses 12 requests and 20 scripted turns and calls no model. Venue: none; it is a research pilot. Nothing on this page describes a publication, a venue result or a measured effect size.
+This demo distils, in simplified form, the fidelity pilot in the author's research programme (PEDAGOG-AGENT F52b). The full pilot runs 120 Condition-A requests and 480 Condition-B turns on Mistral Small 3.2 24B; this page uses 12 requests and 20 scripted turns and calls no model. Nothing on this page describes a publication, a venue result or a measured effect size.
 
 ---
 

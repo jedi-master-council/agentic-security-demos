@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (venue ladders for demos 94–98 and catalogue wording cleanup, 11 December 2026)
+- Demos 94–98 now have a journal venue ladder instead of "no venue": 94 *Computers & Education* / *Education and Information Technologies* / *Educational Technology Research and Development*; 95 *Machine Learning* / *JMLR* / *Data Mining and Knowledge Discovery*; 96 *IJAIED* / *Computers & Education* / *BJET*; 97 *Higher Education* / *Regulation & Governance* / *AI & Society*; 98 *ACM TOPS* / *Journal of Cybersecurity* / *Journal of Information Security and Applications*.
+- Added `venue.yaml` files for 94–98 and updated the README tables, the Venue Map, the index, the overview and the five demo pages. Every option is a rolling journal (🔵, no deadline), and no submission is claimed.
+- *International Journal of Information Security* is not used for demo 98: it is now fully open access with a GBP 2,690 APC. *Journal of Information Security and Applications* replaces it.
+- Removed the last "withheld while under review" notes (demo pages 90–93 and the research-format course page) and renamed "Difference from Private Research" to "Difference from the Research Version" in the 12 course READMEs, the demo 01 page and the style guide.
+- Demo 91's page and `venue.yaml` now match its catalogue row: *Computers & Education* (A) and *British Journal of Educational Technology* (B). The superseded *Computers and Education: AI* and *IJETHE* are fully gold and fail the free-to-publish rule.
+
 ### Added (98-demo public catalogue and demos 94–98, 11 December 2026)
 - Added public teaching extracts of five research pilots as demos 94–98: non-LLM baselines under leave-one-presentation-out evaluation, a contamination probe with a keyed remap, a Socratic fidelity answer-key guard, delegated-action coding in published rules, and a pre-commitment check against negotiation-manipulation attacks.
 - The site and README now state 98 demos: 93 teaching demos and five pilot extracts. Added pages `94-nonllm-baselines-lobo` to `98-precommitment-negotiation-check`, navigation entries and catalogue rows.

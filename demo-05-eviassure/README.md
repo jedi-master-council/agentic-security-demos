@@ -105,7 +105,7 @@ This demo distils a research problem into a runnable, course-neutral exercise. A
 3. **Merkle Inclusion Trees**: Compact logarithmic inclusion proofs for selective verification against a trusted root. (The gate does not "prove" its own leaves against a root it just computed from the same file — that can never fail.)
 4. **Release Gate**: Recomputes the chain, checks step count and numbering, verifies one signed receipt per step under an authorised key, and requires each signed receipt to equal the rebuilt one field by field, before authorising deployment.
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|------------------------------|-----------------------------|

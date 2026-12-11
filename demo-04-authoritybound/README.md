@@ -119,7 +119,7 @@ In naive agentic architectures, retrieving external content places that content 
 
 Known, documented gap: prefix scopes are textual, so `/workspace/../etc/passwd` passes the `/workspace/*` check (INSTRUCTIONS Step 4; Exercise 4.3 fixes it with path normalization, and `test_traversal_is_blocked` is marked `xfail(strict=True)` until then).
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|------------------------------|-----------------------------|

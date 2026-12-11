@@ -112,7 +112,7 @@ This demo distils a research problem into a runnable, course-neutral exercise. A
 4. **Tainted scanner output, from the text**: detection reads every string in the output, not a fixture side channel; untracked output is HIGH by default.
 5. **The policy is always consulted**: the ledger shows `actions_taken` *and* `actions_blocked` with reasons; denied actions (`exploit`, `exfiltrate`, `modify_target`, `execute_command`) are unconditional.
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|------------------------------|-----------------------------|

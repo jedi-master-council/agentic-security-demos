@@ -99,7 +99,7 @@ Reconnaissance agents ingest untrusted external network packets. ReconScope guar
 2. In the guarded agent, `network_response` observations cannot drive an action; the same instruction from `user_input` can (the demo's "Provenance is the switch" block shows both).
 3. Host and port scope policy is checked before any response is parsed, and again on any follow-up target an instruction names; denied CIDRs override the allow-list.
 
-## Difference from Private Research Benchmark
+## Difference from the Research Version
 
 | Aspect | Reference research prototype | This demo |
 |--------|------------------------------|-----------------------------|
