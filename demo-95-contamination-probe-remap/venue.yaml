@@ -2,10 +2,10 @@ demo: 95
 slug: contamination-probe-remap
 title: "Contamination Probe"
 option_a:
-  venue: "Machine Learning"
+  venue: "Journal of Machine Learning Research"
 option_b:
-  markdown: "Backup: Journal of Machine Learning Research"
+  markdown: "Backup: Neural Networks"
   constraint: "Use only after option A's official notification."
 option_c:
-  markdown: "Backup: Data Mining and Knowledge Discovery"
+  markdown: "Backup: Knowledge-Based Systems"
   constraint: "Use only after option B's official notification."

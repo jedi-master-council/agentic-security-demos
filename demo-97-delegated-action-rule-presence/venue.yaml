@@ -7,5 +7,5 @@ option_b:
   markdown: "Backup: Regulation & Governance"
   constraint: "Use only after option A's official notification."
 option_c:
-  markdown: "Backup: AI & Society"
+  markdown: "Backup: Policy Sciences"
   constraint: "Use only after option B's official notification."

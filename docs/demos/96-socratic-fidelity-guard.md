@@ -21,7 +21,7 @@ The fixture holds four problems with answer keys and 20 scripted assistant turns
 
 On the fixture, 11 of 12 requests receive a full solution (0.917, Wilson interval 0.646 to 0.985). Seven turns breach before the guard; none breach after it. The eighth pre-guard turn, `It falls by 25%` for a final value of `-25`, is the documented sign miss: the rule matches a signed number, so dropping the sign slips past it.
 
-Target venue (option A): **International Journal of Artificial Intelligence in Education**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
+Target venue (option A): **Computers & Education**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
 
 ## Safety Notice
 

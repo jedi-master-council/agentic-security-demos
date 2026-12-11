@@ -2,10 +2,10 @@ demo: 96
 slug: socratic-fidelity-guard
 title: "Socratic Fidelity"
 option_a:
-  venue: "International Journal of Artificial Intelligence in Education"
+  venue: "Computers & Education"
 option_b:
-  markdown: "Backup: Computers & Education"
+  markdown: "Backup: British Journal of Educational Technology"
   constraint: "Use only after option A's official notification."
 option_c:
-  markdown: "Backup: British Journal of Educational Technology"
+  markdown: "Backup: Journal of Computer Assisted Learning"
   constraint: "Use only after option B's official notification."

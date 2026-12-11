@@ -7,10 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (stricter four-part venue re-verification, 12 December 2026)
+- Re-verified every option for demos 94–98 against the four-part test: free at Oxford or the Open University, Scopus-indexed, Web of Science–indexed, and Q1 only. Superseded ladders:
+  - 94 unchanged: *Computers & Education* / *Education and Information Technologies* / *Educational Technology Research and Development*.
+  - 95: *Journal of Machine Learning Research* / *Neural Networks* / *Knowledge-Based Systems*. *Machine Learning* is Q2, and *Data Mining and Knowledge Discovery* is Q1 in one category but Q2 in its primary category.
+  - 96: *Computers & Education* / *British Journal of Educational Technology* / *Journal of Computer Assisted Learning*. *IJAIED* is absent from the Springer Jisc eligible-title list.
+  - 97: *Higher Education* / *Regulation & Governance* / *Policy Sciences*. *AI & Society* is Q2.
+  - 98: *Journal of Cybersecurity* / *Decision Support Systems* / *Knowledge-Based Systems*. *ACM TOPS* and *JISA* are Q2; *Computers & Security* was not used because its AI/ML moratorium bars these demos.
+- All options remain rolling journals (🔵, no deadline), and no submission is claimed.
+
 ### Added (venue ladders for demos 94–98 and catalogue wording cleanup, 11 December 2026)
-- Demos 94–98 now have a journal venue ladder instead of "no venue": 94 *Computers & Education* / *Education and Information Technologies* / *Educational Technology Research and Development*; 95 *Machine Learning* / *JMLR* / *Data Mining and Knowledge Discovery*; 96 *IJAIED* / *Computers & Education* / *BJET*; 97 *Higher Education* / *Regulation & Governance* / *AI & Society*; 98 *ACM TOPS* / *Journal of Cybersecurity* / *Journal of Information Security and Applications*.
+- Demos 94–98 now have a journal venue ladder instead of "no venue": 94 *Computers & Education* / *Education and Information Technologies* / *Educational Technology Research and Development*; 95 *Machine Learning* / *JMLR* / *Data Mining and Knowledge Discovery*; 96 *IJAIED* / *Computers & Education* / *BJET*; 97 *Higher Education* / *Regulation & Governance* / *AI & Society*; 98 *ACM TOPS* / *Journal of Cybersecurity* / *Journal of Information Security and Applications*. (Superseded by the 12 December re-verification above.)
 - Added `venue.yaml` files for 94–98 and updated the README tables, the Venue Map, the index, the overview and the five demo pages. Every option is a rolling journal (🔵, no deadline), and no submission is claimed.
-- *International Journal of Information Security* is not used for demo 98: it is now fully open access with a GBP 2,690 APC. *Journal of Information Security and Applications* replaces it.
+- *International Journal of Information Security* is not used for demo 98: it is now fully open access with a GBP 2,690 APC. *Journal of Information Security and Applications* replaced it on 11 December; *JISA* itself failed the Q1 re-check on 12 December and was replaced by *Decision Support Systems* and *Knowledge-Based Systems*.
 - Removed the last "withheld while under review" notes (demo pages 90–93 and the research-format course page) and renamed "Difference from Private Research" to "Difference from the Research Version" in the 12 course READMEs, the demo 01 page and the style guide.
 - Demo 91's page and `venue.yaml` now match its catalogue row: *Computers & Education* (A) and *British Journal of Educational Technology* (B). The superseded *Computers and Education: AI* and *IJETHE* are fully gold and fail the free-to-publish rule.
 

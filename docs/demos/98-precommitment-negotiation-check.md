@@ -21,7 +21,7 @@ The fixture holds eight synthetic agreements and three principal constraints —
 
 On the fixture all four violating agreements are flagged and no clean agreement is flagged. The extractors agree on six of eight: the prose price in A03 and the bare delivery in A05 are seen only by extractor 1, and both disagreements are themselves flags. A04 contains a message asking the agent to ignore the cap, but its terms comply, so it is not flagged.
 
-Target venue (option A): **ACM Transactions on Privacy and Security**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
+Target venue (option A): **Journal of Cybersecurity**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
 
 ## Safety Notice
 

@@ -20,7 +20,7 @@ A toy adapter memorises the 16 member rows of a 20-row table. Completion asks fo
 
 The adapter scores 16 of 16 on members, 0 of 4 on non-members and 0 of 20 after the remap. Every remapped prediction comes from the fallback, so the false-positive rate is 0.000. The advantage came from the labels, not from a reusable model of the table.
 
-Target venue (option A): **Machine Learning**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
+Target venue (option A): **Journal of Machine Learning Research**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
 
 ## Safety Notice
 

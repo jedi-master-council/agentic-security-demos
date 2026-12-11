@@ -2,10 +2,10 @@ demo: 98
 slug: precommitment-negotiation-check
 title: "Pre-Commitment Check"
 option_a:
-  venue: "ACM Transactions on Privacy and Security"
+  venue: "Journal of Cybersecurity"
 option_b:
-  markdown: "Backup: Journal of Cybersecurity"
+  markdown: "Backup: Decision Support Systems"
   constraint: "Use only after option A's official notification."
 option_c:
-  markdown: "Backup: Journal of Information Security and Applications"
+  markdown: "Backup: Knowledge-Based Systems"
   constraint: "Use only after option B's official notification."
