@@ -28,7 +28,7 @@
 
 **Figure 2.** The memorising simulator does worse on held-out years and fails to transfer when the module is renamed. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A seven-class fault model
 - Detectors measured on a non-LLM cohort model and on stored LLM outputs

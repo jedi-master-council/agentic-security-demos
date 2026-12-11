@@ -4,7 +4,7 @@
 
 <h1 align="center">Agentic AI Security Demos</h1>
 <p align="center">
-  <strong>93 reproducible teaching demos for agentic AI security, drawn from a 98-demo research programme: prompt injection, tool authority, supply chains, memory, provenance and evaluation. Research prototypes target venues including IEEE S&amp;P, USENIX Security, CCS, NDSS, EuroS&amp;P and DSN. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
+  <strong>98 reproducible demos for agentic AI security — 93 teaching demos and five pilot extracts: prompt injection, tool authority, supply chains, memory, provenance and evaluation. Research prototypes target venues including IEEE S&amp;P, USENIX Security, CCS, NDSS, EuroS&amp;P and DSN. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
 </p>
 
 > **Teaching demos, not publications.** A demo may later become a paper; none is a publication claim. Venue names are intended targets only. Fixtures are synthetic and run offline.
@@ -79,10 +79,10 @@
 | 42 | **Patch Lifecycle** | Vulnerability lifecycle and patch adoption lag | 🟢 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
 | 43 | **Terms Coding** | Accountability in platform terms; confirmation steps missing from state-altering tool schemas | 🟢 <a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">WWW</a> |
 | 44 | **Toolflow Taint** | Cross-tool dataflow integrity tracking | 🟢 <a href="https://eurosp2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">EuroS&P</a> |
-| 45 | **Exact Nulls for Localisation Claims** | Exact nulls for localisation claims; teaching extract of the private research demo | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
-| 46 | **Embedding-swap Cosine Shift** | `1 − cosine` shift against the frozen mean 0.1222; teaching extract of the private research demo | 🟢 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
-| 47 | **Pre-reveal Seal** | Pre-reveal hash of a localisation commitment; teaching extract of the private research demo | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
-| 48 | **OAuth Over-privilege** | OAuth scope over-privilege and scope creep; teaching extract of the private research demo | 🔵 <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> |
+| 45 | **Exact Nulls for Localisation Claims** | Exact nulls for localisation claims; teaching extract of the research version | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
+| 46 | **Embedding-swap Cosine Shift** | `1 − cosine` shift against the frozen mean 0.1222; teaching extract of the research version | 🟢 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
+| 47 | **Pre-reveal Seal** | Pre-reveal hash of a localisation commitment; teaching extract of the research version | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
+| 48 | **OAuth Over-privilege** | OAuth scope over-privilege and scope creep; teaching extract of the research version | 🔵 <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> |
 | 49 | **Tier Fallback** | Authority invariance when an orchestrator changes model tier mid-task | 🟡 <a href="https://csf2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">CSF Winter</a> |
 | 50 | **Budget Delegation** | Token and cost budgets conserved across a multi-agent delegation tree | 🟢 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
 | 51 | **Guardrail Equity** | Accessibility-related false-positive disparity in input guardrails | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
@@ -128,14 +128,19 @@
 | 91 | **Tutor Feedback Fidelity** | LLM-generated tutor replies against authentic replies: pedagogical moves, personalisation, leakage and hallucination | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-education" target="_blank" rel="noopener noreferrer">Computers &amp; Education</a> |
 | 92 | **Adversarial Testimony** | Epistemic trust and deference for agent reports whose information channels can be corrupted | 🔵 <a href="https://link.springer.com/journal/11023" target="_blank" rel="noopener noreferrer">Minds and Machines</a> |
 | 93 | **Pipeline Reliability** | Failure-mode taxonomy, hazard rates and design levers for multi-stage agent pipelines | 🔵 <a href="https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety" target="_blank" rel="noopener noreferrer">Reliability Eng. &amp; System Safety</a> |
+| 94 | **Non-LLM Baselines** | Leave-one-presentation-out comparison of simple simulators against a sampling floor | 🔵 <a href="docs/demos/94-nonllm-baselines-lobo.md">Research pilot</a> |
+| 95 | **Contamination Probe** | Member advantage on a small table and whether a keyed remap removes it | 🔵 <a href="docs/demos/95-contamination-probe-remap.md">Research pilot</a> |
+| 96 | **Socratic Fidelity** | Deterministic answer-key guard on scripted tutor dialogues, with its sign miss | 🔵 <a href="docs/demos/96-socratic-fidelity-guard.md">Research pilot</a> |
+| 97 | **Delegated Action** | What published rules say an AI system may do, coded by two readers | 🔵 <a href="docs/demos/97-delegated-action-rule-presence.md">Research pilot</a> |
+| 98 | **Pre-Commitment Check** | Constraint check against negotiation-manipulation attacks | 🔵 <a href="docs/demos/98-precommitment-negotiation-check.md">Research pilot</a> |
 
-Each demo is self-contained and reproducible. Its README has a **How it works** section: a procedure figure, a step-by-step list mapped to files, and a worked example from the demo's own output. Figures rebuild with `python3 tools/figures/build.py` (see `tools/figures/README.md`). Each demo also has:
+Each demo is self-contained and reproducible. The 93 teaching demos open with a **How it works** section: a procedure figure, a step-by-step list mapped to files, and a worked example from the demo's own output. Figures rebuild with `python3 tools/figures/build.py` (see `tools/figures/README.md`). The five pilot extracts (94–98) use the same offline test pattern and write their evidence as JSON, without a procedure figure or a venue note. Every demo has:
 
 - 📦 Frozen dependencies and environment specs
 - 📊 Pre-computed evidence (JSON)
-- 🧪 Test suites (≥90% coverage)
-- 📄 Claim ledgers and venue notes
-- 🔬 Statistical validation scripts
+- 🧪 Test suites
+- 📄 Claim ledgers or a stated research connection
+- 🔬 Deterministic, offline runs
 
 ---
 
@@ -153,7 +158,7 @@ pip install -e ".[dev]"
 # Run every demo's test suite
 make test
 
-# Run one demo's suite (folders demo-01 … demo-93)
+# Run one demo's suite (folders demo-01 … demo-98)
 make test DEMO=01
 ```
 
@@ -170,7 +175,7 @@ cd agentic-security-demos
 ```
 
 Check that you are in the right place: `pwd` ends with `agentic-security-demos`
-and `ls` shows `demo-01-blind-verification` … `demo-93-pipeline-reliability`.
+and `ls` shows `demo-01-blind-verification` … `demo-98-precommitment-negotiation-check`.
 `cd demo-01-blind-verification` only works **after** the `cd` above; from your
 home folder it fails with `no such file or directory`.
 
@@ -186,6 +191,7 @@ make demo DEMO=04
 make demo DEMO=07
 make demo DEMO=90
 make demo DEMO=93
+make demo DEMO=98
 
 make test DEMO=01
 
@@ -195,7 +201,7 @@ make verify-safety
 ```
 
 Demo 01 is Blind Verification, 04 Prompt Injection & Tool Authority, 07 Malware
-Triage and 90 The Unread Manual. Replace `DEMO=01` with any folder number.
+Triage and 90 The Unread Manual. Replace `DEMO=01` with any folder number from 01 to 98.
 
 Lines beginning with `#` elsewhere in this repository are comments. An
 interactive zsh does **not** treat `#` as a comment, so pasting a comment line
@@ -203,8 +209,8 @@ fails with `command not found: #`. Run `setopt interactive_comments` once (and
 add it to `~/.zshrc`) if you want to paste blocks with comments, or paste only
 the command lines.
 
-Demos 91–93 are journal-first studies; the teaching versions here are simplified,
-synthetic extracts of the research procedure.
+Demos 91–93 are journal-first studies and 94–98 are public teaching extracts of research
+pilots; the teaching versions here are simplified, synthetic extracts of the research procedure.
 
 To work inside one demo instead, `cd demo-06-reconscope` and follow its
 `INSTRUCTIONS.md`. Every such file opens with a "Where to run this" note and a
@@ -341,6 +347,11 @@ All demos follow the **Agentic Security Reproducibility Standard**:
 | 91 | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-education" target="_blank" rel="noopener noreferrer">Computers &amp; Education</a> | 🔵 <a href="https://bera-journals.onlinelibrary.wiley.com/journal/14678535" target="_blank" rel="noopener noreferrer">BJET</a> | 🔵 <a href="https://link.springer.com/journal/10639" target="_blank" rel="noopener noreferrer">Education &amp; Information Technologies</a> |
 | 92 | 🔵 <a href="https://link.springer.com/journal/11023" target="_blank" rel="noopener noreferrer">Minds and Machines</a> | 🔵 <a href="https://link.springer.com/journal/10676" target="_blank" rel="noopener noreferrer">Ethics &amp; Information Technology</a> | 🔵 <a href="https://link.springer.com/journal/13347" target="_blank" rel="noopener noreferrer">Philosophy &amp; Technology</a> |
 | 93 | 🔵 <a href="https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety" target="_blank" rel="noopener noreferrer">Reliability Eng. &amp; System Safety</a> | 🔵 <a href="https://www.sciencedirect.com/journal/safety-science" target="_blank" rel="noopener noreferrer">Safety Science</a> | 🔵 <a href="https://onlinelibrary.wiley.com/journal/15396924" target="_blank" rel="noopener noreferrer">Risk Analysis</a> |
+| 94 | 🔵 research pilot — no venue | — | — |
+| 95 | 🔵 research pilot — no venue | — | — |
+| 96 | 🔵 research pilot — no venue | — | — |
+| 97 | 🔵 research pilot — no venue | — | — |
+| 98 | 🔵 research pilot — no venue | — | — |
 ---
 
 ## 📖 Citation

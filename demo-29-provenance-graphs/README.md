@@ -28,7 +28,7 @@
 
 **Figure 2.** 5 of 6 actions trace to their cause; the hash chain verifies and a tampered copy is detected. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Four public trajectory formats
 - Post-injection actions from successful injection runs

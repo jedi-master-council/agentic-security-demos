@@ -33,7 +33,7 @@
 
 **Figure 2.** Growth alone does not say which upgrade needs review; the circled transitions add a shell or evaluation call site. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Many tags across frameworks and package releases
 - Wild cluster bootstrap for elasticity

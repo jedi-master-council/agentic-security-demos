@@ -28,7 +28,7 @@
 
 **Figure 2.** Five of eight flows reach a sensitive sink with no provenance label, so no guard could decide by origin. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Ten pinned frameworks and four profiled by control contracts
 - An offline replay shim that prices enforcement
@@ -77,7 +77,7 @@ measurement study. That measurement is
 **pending**; every quantity there is `[RESULT PENDING]`. Nothing here
 describes a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-44-agent-toolflow-integrity-ccs` (private research repo).
+Provenance: distilled from `demo-44-agent-toolflow-integrity-ccs` (research repo).
 It shares no enforcement topic with Demo 04 (AuthorityBound): this demo
 MEASURES missing labels; AuthorityBound enforces a policy. Measurement here,
 enforcement there.

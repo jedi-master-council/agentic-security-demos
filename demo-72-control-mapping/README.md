@@ -28,7 +28,7 @@
 
 **Figure 2.** Set overlap shows which techniques each control profile leaves uncovered. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Full public catalogues
 - An evaluation against expert mappings

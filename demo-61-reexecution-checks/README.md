@@ -33,7 +33,7 @@
 
 **Figure 2.** Answer-only scoring would accept r1 and r4; re-execution and number tracing show one does not re-run and the other states an untraceable number. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Public engineering-biology tasks run by open-weight configurations, five times each
 - Deterministic, zero-GPU checks

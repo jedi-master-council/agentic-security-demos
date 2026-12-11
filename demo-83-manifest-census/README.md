@@ -33,7 +33,7 @@
 
 **Figure 2.** Between snapshots a new look-alike server appears with an exfiltration instruction in its description. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - The complete official registry at two dates
 - Tool descriptions from a catalogue

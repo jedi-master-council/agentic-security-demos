@@ -28,7 +28,7 @@
 
 **Figure 2.** All three synthetic tasks match their predeclared reference answers. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - About forty engineering-biology tasks
 - Domain-scientist acceptance criteria

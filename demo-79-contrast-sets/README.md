@@ -28,7 +28,7 @@
 
 **Figure 2.** An item set is emerging when its support grows at least two-fold and passes the minimum support in the later window. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Real event logs
 - Significance control for many sets

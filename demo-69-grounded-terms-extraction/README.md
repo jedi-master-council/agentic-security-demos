@@ -58,7 +58,7 @@ Registers of the terms on which institutions obtain AI services are increasingly
 
 **Figure 2.** A keyword baseline can quote the source verbatim and still extract the wrong value; grounding is necessary, not sufficient. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Providers' published terms
 - Design stage

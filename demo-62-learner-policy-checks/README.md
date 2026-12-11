@@ -33,7 +33,7 @@
 
 **Figure 2.** Two of ten outputs break the schema; the policy beats the base rate, and 2 learners' predictions move under an equivalent persona rewording. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Presentations of a public learner dataset
 - Free models on a cloud machine

@@ -28,7 +28,7 @@
 
 **Figure 2.** Similar recalls can be significant or not depending on pool, defect count and budget; the exact null decides. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Blind threat models from several models
 - Real vulnerabilities in independent projects
@@ -80,7 +80,7 @@ localisation study. That measurement is
 **pending**; every quantity there is `[RESULT PENDING]`. Nothing here
 describes a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-45-localisation-nulls` (private research repo,
+Provenance: distilled from `demo-45-localisation-nulls` (research repo,
 split from Demo-1 PR #4). It shares no topic with Demo 01 (BlindVerification):
 Demo 01 seals *how* assessors commit; this demo tests *whether* a hit count
 means anything.

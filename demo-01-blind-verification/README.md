@@ -39,7 +39,7 @@
 
 The research procedure for this topic has moved on since the demo was first written. A new step teaches the current procedure in simplified form: `student/format_effect.py` (free-text versus typed-schema commitments, sealed before reveal; exact sign-flip floor). `make demo` now runs it after the original exercise, and `tests/test_current_procedure.py` pins its behaviour.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Many planted-defect instances and several exact-versioned model configurations
 - A registered prediction and a decomposition of the format effect, registered before new cells were run

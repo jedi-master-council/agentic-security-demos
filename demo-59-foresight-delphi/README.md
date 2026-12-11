@@ -28,7 +28,7 @@
 
 **Figure 2.** P1 meets the IQR ≤ 1.5 rule; P2 is split. Both ratings are bound to the same briefing hash. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A Delphi panel and experiential scenarios
 - Ethics approval and recruitment pending

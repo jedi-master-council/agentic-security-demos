@@ -28,7 +28,7 @@
 
 **Figure 2.** Greedy search matches the exhaustive minimum on these instances; the exhaustive answer is the certificate. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Larger feature spaces
 - Complexity results

@@ -28,7 +28,7 @@
 
 **Figure 2.** One user holds both approve-payment and post-payment once roles are expanded. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Public access-control datasets
 - Scaling to large role graphs

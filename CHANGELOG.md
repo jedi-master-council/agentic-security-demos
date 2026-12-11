@@ -7,8 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (98-demo public catalogue and demos 94–98, 11 December 2026)
+- Added public teaching extracts of five research pilots as demos 94–98: non-LLM baselines under leave-one-presentation-out evaluation, a contamination probe with a keyed remap, a Socratic fidelity answer-key guard, delegated-action coding in published rules, and a pre-commitment check against negotiation-manipulation attacks. Each carries synthetic fixtures, a student script, 8 tests, `INSTRUCTIONS.md`, results and a documentation page.
+- The catalogue now states 98 demos: 93 teaching demos and five pilot extracts. Updated the README demo and venue tables, `docs/index.md`, `docs/demos/overview.md`, `docs/venues.md`, `mkdocs.yml`, `CONTRIBUTING.md`, the root `Makefile`, the CI demo loop and `tools/check_instructions.py`; the full suite is now 944 tests (943 passed, 1 expected `xfailed`).
+- Removed the "withheld while under peer review" heading from all 93 teaching READMEs and from `tools/figures/docs.py`; the section is now "What the research version adds". Removed the "private research repo/demo" provenance wording from demo READMEs and the README table.
+
 ### Changed (portfolio synchronisation, second pass, 11 December 2026)
-- Demo 98 (`demo-98-precommit-check-negotiation-pilot`) was claimed for the COUNTERSIGN bid with a README and a grant link only; it is now a repository on GitHub and GitLab like every other demo. It stays outside this catalogue, which remains at 93 public teaching folders; demos 94 to 98 are private research pilots.
+- Demo 98 (`demo-98-precommit-check-negotiation-pilot`) was claimed for the COUNTERSIGN bid with a README and a grant link only; it is now a repository on GitHub and GitLab like every other demo. At that point it stayed outside this catalogue, which remained at 93 public teaching folders; the same-day entry above replaced that arrangement with public teaching extracts of demos 94–98.
 - Committed and pushed the work that had appeared since the first pass: the BJET uniqueness correction in demo 68, the KDD vision-check log and Figure 1/Table 3 revisions in demo 79, and the root repository's grant-map and Z Code prompt-pack updates.
 - Re-audited every local branch against both hosts (830 branch/remote comparisons, zero mismatches); no force-push and no history rewrite. The remaining uncommitted files are build by-products, LaTeX intermediates, ARC job logs and raw downloaded data.
 

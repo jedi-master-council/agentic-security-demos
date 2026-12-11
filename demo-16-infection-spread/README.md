@@ -32,7 +32,7 @@
 
 The research procedure for this topic has moved on since the demo was first written. A new step teaches the current procedure in simplified form: `student/relay_control.py` (instructed markers against uninstructed control codes along a three-agent chain). `make demo` now runs it after the original exercise, and `tests/test_current_procedure.py` pins its behaviour.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Many payloads, a random marker per trial, several relay phrasings, models and boundary mechanisms
 - Ticket facts checked to survive the defence
@@ -85,7 +85,7 @@ injections in multi-agent systems. That study has **collected no
 confirmatory data**; every quantity there is `[RESULT PENDING]`. Nothing here describes
 a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-16-infectious-injections-multiagent-aaai` (private research repo).
+Provenance: distilled from `demo-16-infectious-injections-multiagent-aaai` (research repo).
 Boundary: this demo is multi-agent propagation and containment across topologies;
 it is not single-agent gating (Demo 14). Different threat model, data, and claims.
 

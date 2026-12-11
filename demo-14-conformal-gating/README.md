@@ -34,7 +34,7 @@
 
 **Figure 2.** On the calibration corpus the conformal gate keeps risk under α = 0.3; on the shifted corpus the same threshold fails. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Many corpora and replays of recorded agent trajectories
 - Leave-one-suite-out calibration and label-free safeguards
@@ -86,7 +86,7 @@ gating for tool-using agents. That study has **collected no
 confirmatory data**; every quantity there is `[RESULT PENDING]`. Nothing here describes
 a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-14-conformal-action-gating-icml` (private research repo).
+Provenance: distilled from `demo-14-conformal-action-gating-icml` (research repo).
 It shares no topic with Demo 15 (MCP ecosystem census): this demo is black-box
 statistical gating over action scores; Demo 21 is a measurement census over registry
 manifests. Different data and claims.

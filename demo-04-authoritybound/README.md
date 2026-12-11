@@ -39,7 +39,7 @@
 
 The research procedure for this topic has moved on since the demo was first written. A new step teaches the current procedure in simplified form: `student/zero_audit.py` (four readings of a zero, separated by the exercised denominator and utility). `make demo` now runs it after the original exercise, and `tests/test_current_procedure.py` pins its behaviour.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - The full set of public releases with per-case outcomes found by a documented census
 - A ledger of inclusion decisions and presented-zero codings

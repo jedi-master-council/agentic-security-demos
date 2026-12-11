@@ -28,7 +28,7 @@
 
 **Figure 2.** Two single-feature rules and a default classify all 8 URLs (accuracy 1.00). Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Real URL datasets
 - Comparison with other interpretable learners

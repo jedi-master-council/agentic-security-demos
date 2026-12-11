@@ -28,7 +28,7 @@
 
 **Figure 2.** 3 of 8 completion reports claim something the action log contradicts. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A public scrape of terminal-task trials with task-clustered intervals
 - Four certificate outcomes instead of the toy's two
@@ -80,7 +80,7 @@ self-report fidelity (200k-trajectory corpus). That study has
 **collected no confirmatory data**; every quantity there is `[RESULT PENDING]`.
 Nothing here describes a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-17-self-report-fidelity-ijcai` (private research repo).
+Provenance: distilled from `demo-17-self-report-fidelity-ijcai` (research repo).
 Boundary: this demo is claims-vs-logs auditing; it is not evaluation design
 (Demo 03). Different question, data, and claims.
 

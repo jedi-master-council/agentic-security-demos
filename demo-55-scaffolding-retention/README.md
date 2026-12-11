@@ -28,7 +28,7 @@
 
 **Figure 2.** The same sample is underpowered for both contrasts, and far more so for the residual one. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A two-wave experiment with adult distance learners
 - Cognitive load and error detection as secondary outcomes

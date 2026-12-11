@@ -28,7 +28,7 @@
 
 **Figure 2.** Precise studies pull the pooled mean; Cochran's Q gives no sign that the studies disagree. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A systematic search and registered protocol
 - Experiments that separate assisted, unassisted and delayed outcomes

@@ -33,7 +33,7 @@
 
 **Figure 2.** Six of eight payloads are accepted by one framework and rejected by the other; only the controls agree. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Live probes across several frameworks
 - A static interpretation analysis

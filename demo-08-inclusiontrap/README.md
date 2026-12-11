@@ -35,7 +35,7 @@
 
 **Figure 2.** The guarded agent never executes or sends what an included file asks for; its remaining calls are in-scope reads. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Sealed live trials over several pinned model generations
 - A replication on a genuine include() substrate, cell by cell

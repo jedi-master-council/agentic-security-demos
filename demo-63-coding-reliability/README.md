@@ -33,7 +33,7 @@
 
 **Figure 2.** Agreement is high on three dimensions and near chance on assessment rules; one policy's codes changed although its text did not. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - An eleven-dimension codebook on a random sample of institutions
 - A web-archive wave and a live wave

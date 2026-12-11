@@ -39,7 +39,7 @@
 
 The research procedure for this topic has moved on since the demo was first written. A new step teaches the current procedure in simplified form: `student/enforcement_cost.py` (what a fail-closed gate would block across a census of CI configurations). `make demo` now runs it after the original exercise, and `tests/test_current_procedure.py` pins its behaviour.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A census of real continuous-integration configurations with a comparison sample
 - Independent scanners run in blocking mode beside the gate

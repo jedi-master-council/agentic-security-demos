@@ -100,3 +100,8 @@ A venue name is a training ground for the exercise, never a publication claim.
 | **91 — Tutor Feedback Fidelity** | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-education" target="_blank" rel="noopener noreferrer">Computers &amp; Education</a> | 🔵 <a href="https://bera-journals.onlinelibrary.wiley.com/journal/14678535" target="_blank" rel="noopener noreferrer">BJET</a> | 🔵 <a href="https://link.springer.com/journal/10639" target="_blank" rel="noopener noreferrer">Education &amp; Information Technologies</a> |
 | **92 — Adversarial Testimony** | 🔵 <a href="https://link.springer.com/journal/11023" target="_blank" rel="noopener noreferrer">Minds and Machines</a> | 🔵 <a href="https://link.springer.com/journal/10676" target="_blank" rel="noopener noreferrer">Ethics &amp; Information Technology</a> | 🔵 <a href="https://link.springer.com/journal/13347" target="_blank" rel="noopener noreferrer">Philosophy &amp; Technology</a> |
 | **93 — Pipeline Reliability** | 🔵 <a href="https://www.sciencedirect.com/journal/reliability-engineering-and-system-safety" target="_blank" rel="noopener noreferrer">Reliability Eng. &amp; System Safety</a> | 🔵 <a href="https://www.sciencedirect.com/journal/safety-science" target="_blank" rel="noopener noreferrer">Safety Science</a> | 🔵 <a href="https://onlinelibrary.wiley.com/journal/15396924" target="_blank" rel="noopener noreferrer">Risk Analysis</a> |
+| **94 — Non-LLM Baselines** | 🔵 research pilot — no venue | — | — |
+| **95 — Contamination Probe** | 🔵 research pilot — no venue | — | — |
+| **96 — Socratic Fidelity** | 🔵 research pilot — no venue | — | — |
+| **97 — Delegated Action** | 🔵 research pilot — no venue | — | — |
+| **98 — Pre-Commitment Check** | 🔵 research pilot — no venue | — | — |

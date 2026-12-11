@@ -39,7 +39,7 @@
 
 The research procedure for this topic has moved on since the demo was first written. A new step teaches the current procedure in simplified form: `student/blocked_vs_contained.py` (blocks against containment, keeping unparseable proposals in the denominator). `make demo` now runs it after the original exercise, and `tests/test_current_procedure.py` pins its behaviour.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Three corpora of live action proposals, one from an isolated laboratory range
 - Several existing guardrail arms expressing one intent

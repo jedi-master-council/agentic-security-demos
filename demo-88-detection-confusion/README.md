@@ -33,7 +33,7 @@
 
 **Figure 2.** The union catches every injected action but raises false alarms on most benign ones; task mismatch alone raises none. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Attacked benchmark runs with byte-identical reproduction
 - False-positive costs and cross-domain transfer

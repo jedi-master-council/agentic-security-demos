@@ -28,7 +28,7 @@
 
 **Figure 2.** Seven invariants hold and three fail: provenance does not travel, memory is not gated, and the run cannot be reconstructed. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A synthesis across the programme's studies
 - Design stage: each invariant awaits its evidence
@@ -76,7 +76,7 @@ This demo illustrates a synthesis argument about agent-security invariants.
 It contributes **checklist synthesis, not new evidence**:
 every invariant stated here rests on synthetic checks only.
 
-Provenance: distilled from `demo-41-agent-security-invariants-cacm` (private research repo).
+Provenance: distilled from `demo-41-agent-security-invariants-cacm` (research repo).
 The synthesis rule applies throughout: no invariant without accepted
 evidence — and all evidence in this demo is synthetic, so the checklist
 illustrates the form of the argument without making it.

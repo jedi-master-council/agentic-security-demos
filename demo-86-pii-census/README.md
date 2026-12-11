@@ -33,7 +33,7 @@
 
 **Figure 2.** The closed lexicon is auditable: its one error is a four-part version string read as an IP address. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Several pinned trajectory corpora
 - Per-sink breakdowns and a registered lexicon

@@ -28,7 +28,7 @@
 
 **Figure 2.** The auditor flags 3 of 8 stored entries and changes none of them. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Adapters for real framework stores
 - An open-weight classifier run locally
@@ -78,7 +78,7 @@ talk on agent memory poisoning. That work has **collected no
 confirmatory data**; every quantity there is `[RESULT PENDING]`. Nothing here describes
 a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-28-agent-memory-poisoning-defcon` (private research repo).
+Provenance: distilled from `demo-28-agent-memory-poisoning-defcon` (research repo).
 Boundary: this demo is memory INTEGRITY (attack entries plus an audit
 tool); the sibling Demo 22 is memory PRIVACY (leakage: retention,
 resurfacing, erasure). Different failure modes, fixtures, and checks.

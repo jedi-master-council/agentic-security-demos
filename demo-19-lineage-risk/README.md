@@ -28,7 +28,7 @@
 
 **Figure 2.** 6 of 8 models carry risk, most of it inherited from a parent rather than introduced. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A depth-one census of declared edges below foundational base models
 - Parent states recorded at retrieval
@@ -83,7 +83,7 @@ lineage inherited risk (Hub lineage corpus). That study has
 **collected no confirmatory data**; every quantity there is `[RESULT PENDING]`.
 Nothing here describes a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-19-model-lineage-inherited-risk-icse` (private research repo).
+Provenance: distilled from `demo-19-model-lineage-inherited-risk-icse` (research repo).
 Boundary: this demo is weight-supply-chain inheritance; it is not model-card
 disclosure analysis (Demo 36). Different question, data, and claims.
 

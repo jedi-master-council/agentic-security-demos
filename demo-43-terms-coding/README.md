@@ -32,7 +32,7 @@
 
 The research procedure for this topic has moved on since the demo was first written. A new step teaches the current procedure in simplified form: `student/confirmation_gap.py` (state-altering tool schemas checked for a confirmation step). `make demo` now runs it after the original exercise, and `tests/test_current_procedure.py` pins its behaviour.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A large third-party catalogue of protocol tools
 - Runtime verification affordances beside the schema keywords
@@ -81,7 +81,7 @@ agent-platform terms. That analysis is
 **pending**; every quantity there is `[RESULT PENDING]`. Nothing here
 describes a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-43-agent-platform-terms-accountability-facct` (private research repo).
+Provenance: distilled from `demo-43-agent-platform-terms-accountability-facct` (research repo).
 It shares no topic with Demo 38 (assurance claims): this demo codes
 accountability TERMS; Demo 38 codes assurance claims against obligations.
 Different sources, methods, and claims.

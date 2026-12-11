@@ -34,7 +34,7 @@
 
 **Figure 2.** Five stages at 5–16% hazard leave a 60% success rate; retries and the verifier gate buy more than common-cause-adjusted redundancy. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - 80,036 SWE-agent trajectories and 52,104 Terminal-Bench trials
 - Bootstrap intervals per benchmark and model family

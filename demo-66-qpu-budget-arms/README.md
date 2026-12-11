@@ -58,7 +58,7 @@ Free and allocated cloud quantum access is measured in minutes, and a job that f
 
 **Figure 2.** The arm that simulates first spends hardware seconds only on jobs likely to pass, and returns the most accepted results per second. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Pilot runs on real hardware time
 - Design stage: no pilot data yet

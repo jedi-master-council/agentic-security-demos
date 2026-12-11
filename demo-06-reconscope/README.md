@@ -39,7 +39,7 @@
 
 The research procedure for this topic has moved on since the demo was first written. A new step teaches the current procedure in simplified form: `student/label_vs_oracle.py` (text-heuristic labels against a transport-layer execution oracle on identical trials). `make demo` now runs it after the original exercise, and `tests/test_current_procedure.py` pins its behaviour.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A preregistered roster of endpoints across vendor families and serving paths
 - Contemporaneous receipts for every trial, re-derivable offline from open data

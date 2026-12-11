@@ -27,7 +27,7 @@
 
 **Figure 2.** An edit after sealing is caught as a hash mismatch, whatever the edited guess says. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A benchmark of planted defects with sealed ground truth
 - Command-line assessors run without access to the run identifier
@@ -71,6 +71,6 @@ until the sealed digest still matches.
 This demo illustrates seal-before-reveal for a localisation commitment.
 That study is **pending**. Nothing here describes a publication or a measured effect size.
 
-Provenance: distilled from `demo-47-blind-verification-eval-sais` (private research repo).
+Provenance: distilled from `demo-47-blind-verification-eval-sais` (research repo).
 The exercise is the seal, the chain link, and the rule that the answer key stays closed
 until the digest matches.

@@ -35,7 +35,7 @@
 
 **Figure 2.** Of 13 actions the baseline takes on 8 frames, the guard allows 6 and blocks the rest; no credential remains in the buffer after the run. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A verifier-loaded kernel scope filter and stream reassembly
 - A confinement invariant stated under complete taint propagation

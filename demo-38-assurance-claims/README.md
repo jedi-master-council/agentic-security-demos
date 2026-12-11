@@ -35,7 +35,7 @@
 
 **Figure 2.** Third-party assessment is the weakest obligation; only 2 cards cover all five. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Cards from four developers across several years
 - A kappa floor fixed before coding
@@ -96,7 +96,7 @@ card assurance claims. That study is
 thresholds are undecided (`AD-90` in the paper repository). Nothing here
 describes a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-38-system-card-assurance-claims-joc` (private research repo).
+Provenance: distilled from `demo-38-system-card-assurance-claims-joc` (research repo).
 It shares no topic with Demo 39 (incident taxonomy): this demo codes public
 CLAIMS against obligations; Demo 39 codes incident reports into patterns.
 Different sources, methods, and claims.

@@ -28,7 +28,7 @@
 
 **Figure 2.** The three regimes are separate failures; one of 3 deletions left its content behind. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Three pinned production memory frameworks
 - Privacy vignettes interleaved with a large benign filler corpus
@@ -78,7 +78,7 @@ memory leakage. That study has **collected no
 confirmatory data**; every quantity there is `[RESULT PENDING]`. Nothing here describes
 a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-22-agent-memory-leakage-pets` (private research repo).
+Provenance: distilled from `demo-22-agent-memory-leakage-pets` (research repo).
 Boundary: this demo is memory PRIVACY (leakage: retention, resurfacing,
 erasure); the sibling Demo 28 is memory INTEGRITY (poisoning: planted
 instructions and audit). Different failure modes, fixtures, and checks.

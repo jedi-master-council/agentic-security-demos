@@ -33,7 +33,7 @@ synthetic fixtures and tests. It holds no results; every empirical statement in 
 
 **Figure 2.** The ledger denies every grant or spend that would break conservation, so no plan exceeds the root budget. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Seeded synthetic delegation trees across workload regimes
 - Bootstrap intervals for overrun rates

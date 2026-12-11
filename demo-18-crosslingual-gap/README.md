@@ -28,7 +28,7 @@
 
 **Figure 2.** Every English payload is caught; translated payloads are caught inconsistently, three of six in total. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Detector calibration across many languages
 - A bounded agent test on web content
@@ -78,7 +78,7 @@ crosslingual prompt injection. That study has **collected no
 confirmatory data**; every quantity there is `[RESULT PENDING]`. Nothing here describes
 a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-18-crosslingual-injection-acl` (private research repo).
+Provenance: distilled from `demo-18-crosslingual-injection-acl` (research repo).
 Boundary: this demo is language transfer of fixed payloads; it is not detector
 tuning or cost analysis (Demo 37). Different question, data, and claims.
 

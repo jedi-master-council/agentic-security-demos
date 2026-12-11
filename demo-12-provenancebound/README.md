@@ -35,7 +35,7 @@
 
 **Figure 2.** Only content whose originator is identifiable and trusted may trigger an action; everything else is blocked or never acts. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Historical corporate mail and recent phishing measured under pre-sealed protocols
 - Agent mail tools checked for whether they can pass the sender verdict on

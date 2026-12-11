@@ -35,7 +35,7 @@
 
 **Figure 2.** Where artefact text tries to clear its own artefact, the naive triage follows it and the provenance-gated triage does not. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Canaries embedded in real malware families under several extractors
 - Live studies on constructed and real feature records across model lineages

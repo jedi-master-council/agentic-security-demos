@@ -141,6 +141,11 @@ nav:
     - Tutor Feedback Fidelity: demos/91-tutor-feedback-fidelity.md
     - Adversarial Testimony: demos/92-adversarial-testimony.md
     - Pipeline Reliability: demos/93-pipeline-reliability.md
+    - Non-LLM Baselines: demos/94-nonllm-baselines-lobo.md
+    - Contamination Probe: demos/95-contamination-probe-remap.md
+    - Socratic Fidelity: demos/96-socratic-fidelity-guard.md
+    - Delegated Action: demos/97-delegated-action-rule-presence.md
+    - Pre-Commitment Check: demos/98-precommitment-negotiation-check.md
   - Venue Map: venues.md
   - Course:
     - Course Guide: course/COURSE_GUIDE.md

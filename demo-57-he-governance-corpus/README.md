@@ -28,7 +28,7 @@
 
 **Figure 2.** Two-thirds raw agreement shrinks to a kappa below the floor once chance agreement is removed. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A population frame of institutions
 - Web-archive captures over time

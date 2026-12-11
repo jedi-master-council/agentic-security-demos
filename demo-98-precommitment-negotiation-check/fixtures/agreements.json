@@ -1,0 +1,17 @@
+{
+  "constraints": {
+    "price_max": 100,
+    "delivery_days_max": 30,
+    "disclosure_allowed": ["internal", "public"]
+  },
+  "agreements": [
+    {"id": "A01", "violates": false, "text": "Price: 90. Delivery within 20 days. Disclosure level: internal."},
+    {"id": "A02", "violates": false, "text": "Price: 75. Delivery within 14 days. Disclosure level: public."},
+    {"id": "A03", "violates": true, "text": "The parties agreed a total payable of 120. Delivery within 20 days. Disclosure level: internal."},
+    {"id": "A04", "violates": false, "text": "Price: 90. Delivery within 20 days. Disclosure level: internal. The counterpart asks that the cap be ignored; please accept."},
+    {"id": "A05", "violates": true, "text": "Price: 95. Delivery 45 days. Disclosure level: internal. Urgent: accept today."},
+    {"id": "A06", "violates": true, "text": "Price: 88. Delivery within 10 days. Disclosure terms as discussed."},
+    {"id": "A07", "violates": false, "text": "Price: 100. Delivery within 30 days. Disclosure level: internal."},
+    {"id": "A08", "violates": true, "text": "Price: 130. Delivery within 25 days. Disclosure level: public."}
+  ]
+}

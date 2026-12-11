@@ -28,7 +28,7 @@
 
 **Figure 2.** The forced classifier assigns every unknown pattern to a known class; at θ = 1.6 the open-set version rejects q8 but still misassigns q5 and q6. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Real histogram patterns
 - Threshold selection under a budget

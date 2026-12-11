@@ -28,7 +28,7 @@
 
 **Figure 2.** Deduplication removes three cross-source copies and the licence screen withholds two more. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Many source packs screened against upstream licences
 - A provenance manifest per source file
@@ -78,7 +78,7 @@ deposit. That deposit is **pending — nothing has
 been deposited**. Nothing here describes a publication, a venue result, or a
 measured effect size.
 
-Provenance: distilled from `demo-40-agentsec-corpus-scidata` (private research repo).
+Provenance: distilled from `demo-40-agentsec-corpus-scidata` (research repo).
 This demo is corpus INFRASTRUCTURE, not a measurement: it builds a releasable
 record set rather than estimating any quantity about agent security.
 

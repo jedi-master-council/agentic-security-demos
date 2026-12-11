@@ -28,7 +28,7 @@
 
 **Figure 2.** 6 of 10 papers release code and data; 4 reproduce, none in the multi-agent channel. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A registered search and screening protocol
 - Artefact re-execution under a time budget
@@ -77,7 +77,7 @@ data**; every quantity there is `[RESULT PENDING]`. Nothing here describes a
 publication, a venue result, or a measured effect size. Boundary: this demo
 is an audit of the field, with no new attack claims.
 
-Provenance: distilled from `demo-32-agent-security-sok-reproducibility-csur` (private research repo).
+Provenance: distilled from `demo-32-agent-security-sok-reproducibility-csur` (research repo).
 
 ### Difference from the Research Study
 

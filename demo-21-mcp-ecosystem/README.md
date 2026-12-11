@@ -38,7 +38,7 @@
 
 The research procedure for this topic has moved on since the demo was first written. A new step teaches the current procedure in simplified form: `student/registry_hosting.py` (hosting concentration, version cadence and endpoint changes in a registry walk). `make demo` now runs it after the original exercise, and `tests/test_current_procedure.py` pins its behaviour.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - The complete official registry walk on a fixed date
 - Intervals for every share
@@ -89,8 +89,7 @@ MCP ecosystem. That study has **collected no confirmatory
 data**; every quantity there is `[RESULT PENDING]`. Nothing here describes a
 publication, a venue result, or a measured prevalence.
 
-Provenance: distilled from `demo-21-mcp-ecosystem-measurement-eurosp` (private research
-repo), numbered Demo 21 to match its research counterpart. It shares no
+Provenance: distilled from `demo-21-mcp-ecosystem-measurement-eurosp` (research repo), numbered Demo 21 to match its research counterpart. It shares no
 topic with Demo 14 (conformal action gating): this demo is a registry census over
 manifests; Demo 14 is statistical gating over action scores. Different data and claims.
 

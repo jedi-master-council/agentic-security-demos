@@ -33,7 +33,7 @@
 
 **Figure 2.** README is visible in every run and opened in three; the naive comparison says readers resolve less often, but within the same task the difference vanishes. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Public trajectory corpora across many harnesses
 - Task fixed effects and trajectory-length controls

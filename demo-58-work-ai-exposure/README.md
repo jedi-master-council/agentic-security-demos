@@ -28,7 +28,7 @@
 
 **Figure 2.** Learning design is the most exposed family in the toy; exposure says nothing about displacement. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Occupation and task files joined to public exposure labels
 - Six educational role families with Wilson intervals

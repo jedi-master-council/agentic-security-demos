@@ -28,7 +28,7 @@
 
 **Figure 2.** Every planted error fell in the sample, so the checker's sensitivity can be stated, not assumed. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Double validation and provenance masking
 - Model-assisted and active-inference estimators

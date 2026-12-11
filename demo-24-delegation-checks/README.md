@@ -28,7 +28,7 @@
 
 **Figure 2.** One chain changes audience and one widens its scope; each is caught at the hop where it happens. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A symbolic model checked in a protocol prover
 - Agent-to-agent delegation modelled beside the authorisation profile
@@ -78,7 +78,7 @@ delegation authorisation (Tamarin models). That study has
 **collected no confirmatory data**; every quantity there is `[RESULT PENDING]`.
 Nothing here describes a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-24-mcp-authorization-formal-csf` (private research repo).
+Provenance: distilled from `demo-24-mcp-authorization-formal-csf` (research repo).
 Boundary: this demo checks delegation properties (audience binding,
 no amplification); it is not an OAuth scope census — that is Demo 31.
 Different questions, fixtures, and claims.

@@ -33,7 +33,7 @@ fixtures and tests. It holds no results; every empirical statement in a future p
 
 **Figure 2.** Each failure mode breaks exactly one rule: a tier-dependent decision, a stale plan step, or an unmediated action. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Tier independence, re-validation and complete mediation stated as properties
 - A fail-closed monitor costed for a fixed budget

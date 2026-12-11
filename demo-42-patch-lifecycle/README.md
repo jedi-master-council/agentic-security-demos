@@ -28,7 +28,7 @@
 
 **Figure 2.** Lags have a long tail; rose bars are vulnerabilities whose fix a version pin blocked. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Core packages across three ecosystems
 - Survival analysis for unpatched records
@@ -77,7 +77,7 @@ of the LLM stack. That study is **pending**; every
 quantity there is `[RESULT PENDING]`. Nothing here describes a publication, a
 venue result, or a measured effect size.
 
-Provenance: distilled from `demo-42-llm-stack-vulnerability-lifecycle-tse` (private research repo).
+Provenance: distilled from `demo-42-llm-stack-vulnerability-lifecycle-tse` (research repo).
 It shares no topic with Demo 30 (config defaults): this demo is PATCH
 propagation over time; Demo 30 studies configuration defaults. Different
 questions, data, and claims.

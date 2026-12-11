@@ -28,7 +28,7 @@
 
 **Figure 2.** Fail-closed blocks all 6 unattested packages; fail-open installs them with a warning. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - The official registry joined to attestation state for all declared names
 - Coverage by release count
@@ -78,7 +78,7 @@ install-time attestation verification. That study has
 **collected no confirmatory data**; every quantity there is `[RESULT PENDING]`.
 Nothing here describes a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-25-agent-supply-chain-attestations-acns` (private research repo).
+Provenance: distilled from `demo-25-agent-supply-chain-attestations-acns` (research repo).
 Boundary: this demo is provenance verification (allow vs block at
 install time); it is not an ecosystem census — that is Demo 21.
 Different questions, data, and claims.

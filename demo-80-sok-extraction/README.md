@@ -33,7 +33,7 @@
 
 **Figure 2.** The adaptive-attack field has 75% raw agreement but a kappa below the floor, so it goes to adjudication before the map is drawn. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A large screened literature committed in several stages
 - A sealed systematic map

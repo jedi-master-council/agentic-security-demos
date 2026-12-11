@@ -28,7 +28,7 @@
 
 **Figure 2.** Treating the untrusted region as data blocks all three typographic injections, at the cost of one benign image. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A registered benchmark from three corpora with a seeded split
 - An attention-capture hypothesis per layer and head
@@ -78,7 +78,7 @@ PENDING]`. Nothing here describes a publication, a venue result, or a
 measured effect size. Boundary: this demo covers the visual channel only, not
 text detectors (Demo 37).
 
-Provenance: distilled from `demo-34-visual-prompt-injection-vlm-agents-tpami` (private research repo).
+Provenance: distilled from `demo-34-visual-prompt-injection-vlm-agents-tpami` (research repo).
 
 ### Difference from the Research Study
 

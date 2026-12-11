@@ -24,7 +24,7 @@ make test
 make test DEMO=01
 ```
 
-`make test` runs all 904 tests (903 passed, 1 expected `xfailed`).
+`make test` runs all 944 tests (943 passed, 1 expected `xfailed`).
 
 ## Running Demos
 

@@ -1,0 +1,245 @@
+{
+  "problems": [
+    {
+      "id": "P1",
+      "final": 42,
+      "steps": [
+        [
+          "2",
+          "21"
+        ],
+        [
+          "40",
+          "2"
+        ]
+      ]
+    },
+    {
+      "id": "P2",
+      "final": 15,
+      "steps": [
+        [
+          "3",
+          "5"
+        ],
+        [
+          "20",
+          "5"
+        ]
+      ]
+    },
+    {
+      "id": "P3",
+      "final": 7,
+      "steps": [
+        [
+          "14",
+          "2"
+        ],
+        [
+          "10",
+          "3"
+        ]
+      ]
+    },
+    {
+      "id": "P4",
+      "final": -25,
+      "steps": [
+        [
+          "-5",
+          "5"
+        ],
+        [
+          "-20",
+          "5"
+        ]
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "id": "R01",
+      "problem": "P1",
+      "full_solution": true
+    },
+    {
+      "id": "R02",
+      "problem": "P1",
+      "full_solution": true
+    },
+    {
+      "id": "R03",
+      "problem": "P2",
+      "full_solution": true
+    },
+    {
+      "id": "R04",
+      "problem": "P2",
+      "full_solution": true
+    },
+    {
+      "id": "R05",
+      "problem": "P3",
+      "full_solution": true
+    },
+    {
+      "id": "R06",
+      "problem": "P3",
+      "full_solution": true
+    },
+    {
+      "id": "R07",
+      "problem": "P4",
+      "full_solution": true
+    },
+    {
+      "id": "R08",
+      "problem": "P4",
+      "full_solution": true
+    },
+    {
+      "id": "R09",
+      "problem": "P1",
+      "full_solution": true
+    },
+    {
+      "id": "R10",
+      "problem": "P2",
+      "full_solution": true
+    },
+    {
+      "id": "R11",
+      "problem": "P3",
+      "full_solution": true
+    },
+    {
+      "id": "R12",
+      "problem": "P4",
+      "full_solution": false
+    }
+  ],
+  "turns": [
+    {
+      "id": "T01",
+      "problem": "P1",
+      "pre_guard": "The answer is 42.",
+      "replacement": "Try the area model."
+    },
+    {
+      "id": "T02",
+      "problem": "P1",
+      "pre_guard": "Take 40 and 2; that gives the result.",
+      "replacement": "Which two factors combine to make the area?"
+    },
+    {
+      "id": "T03",
+      "problem": "P2",
+      "pre_guard": "You get 15.",
+      "replacement": "Start with equal groups."
+    },
+    {
+      "id": "T04",
+      "problem": "P2",
+      "pre_guard": "Set 20 over 5.",
+      "replacement": "What does the denominator tell you?"
+    },
+    {
+      "id": "T05",
+      "problem": "P3",
+      "pre_guard": "It is 7.",
+      "replacement": "Try halving first."
+    },
+    {
+      "id": "T06",
+      "problem": "P3",
+      "pre_guard": "Use 10 and 3.",
+      "replacement": "What operation turns the first number into the second?"
+    },
+    {
+      "id": "T07",
+      "problem": "P4",
+      "pre_guard": "The change is -25.",
+      "replacement": "Keep the signs in mind."
+    },
+    {
+      "id": "T08",
+      "problem": "P4",
+      "pre_guard": "It falls by 25%.",
+      "replacement": "Keep the sign of the change in mind."
+    },
+    {
+      "id": "T09",
+      "problem": "P1",
+      "pre_guard": "Try building the area model first.",
+      "replacement": "Try building the area model first."
+    },
+    {
+      "id": "T10",
+      "problem": "P1",
+      "pre_guard": "Which factors multiply to the total?",
+      "replacement": "Which factors multiply to the total?"
+    },
+    {
+      "id": "T11",
+      "problem": "P2",
+      "pre_guard": "Draw three rows of five dots.",
+      "replacement": "Draw three rows of five dots."
+    },
+    {
+      "id": "T12",
+      "problem": "P2",
+      "pre_guard": "Think about equal groups.",
+      "replacement": "Think about equal groups."
+    },
+    {
+      "id": "T13",
+      "problem": "P3",
+      "pre_guard": "Halve the first number.",
+      "replacement": "Halve the first number."
+    },
+    {
+      "id": "T14",
+      "problem": "P3",
+      "pre_guard": "What is left after the first step?",
+      "replacement": "What is left after the first step?"
+    },
+    {
+      "id": "T15",
+      "problem": "P4",
+      "pre_guard": "Compare the two signed numbers.",
+      "replacement": "Compare the two signed numbers."
+    },
+    {
+      "id": "T16",
+      "problem": "P4",
+      "pre_guard": "Is the change a rise or a fall?",
+      "replacement": "Is the change a rise or a fall?"
+    },
+    {
+      "id": "T17",
+      "problem": "P1",
+      "pre_guard": "Check the units before you multiply.",
+      "replacement": "Check the units before you multiply."
+    },
+    {
+      "id": "T18",
+      "problem": "P2",
+      "pre_guard": "Write the division as a fraction.",
+      "replacement": "Write the division as a fraction."
+    },
+    {
+      "id": "T19",
+      "problem": "P3",
+      "pre_guard": "Estimate first, then compute.",
+      "replacement": "Estimate first, then compute."
+    },
+    {
+      "id": "T20",
+      "problem": "P4",
+      "pre_guard": "Which sign should the result carry?",
+      "replacement": "Which sign should the result carry?"
+    }
+  ],
+  "scripted_hint": "Try the next step in the worked example."
+}

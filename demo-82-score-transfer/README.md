@@ -33,7 +33,7 @@
 
 **Figure 2.** The content-safety models that lead the benchmark trail on replays; the ranking inverts by family. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Many public detectors from five evaluation cohorts
 - Threshold collapse across corpora

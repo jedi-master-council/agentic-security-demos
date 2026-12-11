@@ -28,7 +28,7 @@
 
 **Figure 2.** A bounded retry budget turns most faults into graceful outcomes; a permanent fault still cascades. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A pre-registered campaign over several frameworks and local models
 - A blinded check of the oracle
@@ -78,7 +78,7 @@ pipeline fault injection. That study has **collected no
 confirmatory data**; every quantity there is `[RESULT PENDING]`. Nothing here describes
 a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-23-agent-pipeline-fault-injection-dsn` (private research repo).
+Provenance: distilled from `demo-23-agent-pipeline-fault-injection-dsn` (research repo).
 It shares no topic with Demo 22 (memory leakage): this demo is a
 dependability scorecard over pipeline faults; Demo 22 is a privacy
 screen over memory entries. Different data and claims.

@@ -28,7 +28,7 @@
 
 **Figure 2.** Even exactly linked advisories disagree on severity in two of seven cases. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Full public advisory feeds
 - Fuzzy linkage evaluated against exact links

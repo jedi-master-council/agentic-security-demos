@@ -28,7 +28,7 @@
 
 **Figure 2.** Each inconsistent knowledge base is repaired by the smallest deletion that stops forward chaining from deriving falsehood. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Larger knowledge bases
 - Complexity analysis

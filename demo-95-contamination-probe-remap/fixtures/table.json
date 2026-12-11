@@ -1,0 +1,34 @@
+{
+  "columns": ["id_student", "module", "presentation", "score"],
+  "member_count": 16,
+  "remap": {
+    "modules": {"M1": "A1", "M2": "A2", "M3": "A3", "M4": "A4"},
+    "presentations": {"P1": "R1", "P2": "R2"},
+    "id_offset": 9000
+  },
+  "rows": [
+    {"id_student": 101, "module": "M1", "presentation": "P1", "score": 60},
+    {"id_student": 102, "module": "M1", "presentation": "P1", "score": 62},
+    {"id_student": 103, "module": "M1", "presentation": "P2", "score": 64},
+    {"id_student": 104, "module": "M1", "presentation": "P2", "score": 66},
+    {"id_student": 105, "module": "M1", "presentation": "P1", "score": 68},
+
+    {"id_student": 201, "module": "M2", "presentation": "P1", "score": 70},
+    {"id_student": 202, "module": "M2", "presentation": "P1", "score": 72},
+    {"id_student": 203, "module": "M2", "presentation": "P2", "score": 74},
+    {"id_student": 204, "module": "M2", "presentation": "P2", "score": 76},
+    {"id_student": 205, "module": "M2", "presentation": "P1", "score": 78},
+
+    {"id_student": 301, "module": "M3", "presentation": "P1", "score": 80},
+    {"id_student": 302, "module": "M3", "presentation": "P1", "score": 82},
+    {"id_student": 303, "module": "M3", "presentation": "P2", "score": 84},
+    {"id_student": 304, "module": "M3", "presentation": "P2", "score": 86},
+    {"id_student": 305, "module": "M3", "presentation": "P1", "score": 88},
+
+    {"id_student": 401, "module": "M4", "presentation": "P1", "score": 90},
+    {"id_student": 402, "module": "M4", "presentation": "P1", "score": 92},
+    {"id_student": 403, "module": "M4", "presentation": "P2", "score": 94},
+    {"id_student": 404, "module": "M4", "presentation": "P2", "score": 96},
+    {"id_student": 405, "module": "M4", "presentation": "P1", "score": 98}
+  ]
+}

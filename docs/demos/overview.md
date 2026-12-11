@@ -1,6 +1,6 @@
 # Demos Overview
 
-The catalogue covers **93 public teaching demos in this repository**, drawn from a 95-demo research programme: 12 course-format modules (01–12, with full labs) and 81 short-format teaching toys (13–93, ~30 min each). Demos 91–93 are simplified, synthetic teaching versions of journal-first studies. The path diagram below shows the core progression through the 12 course modules; the Quick Comparison table lists every demo in this repository.
+The catalogue covers **98 public demos in this repository**: 12 course-format modules (01–12, with full labs), 81 short-format teaching toys (13–93, ~30 min each) and five public pilot extracts (94–98, ~15 min each). Demos 91–93 are simplified, synthetic teaching versions of journal-first studies; 94–98 are teaching extracts of research pilots, with no venue. The path diagram below shows the core progression through the 12 course modules; the Quick Comparison table lists every demo in this repository.
 
 ## Learning Path (core modules 01–12)
 
@@ -123,6 +123,11 @@ graph TD
 | **91** | Tutor Feedback Fidelity | Generators agree with each other, not the tutor | 30 min |
 | **92** | Adversarial Testimony | Reputation is not entitlement under a corrupted channel | 30 min |
 | **93** | Pipeline Reliability | Small stage hazards compound; levers differ | 30 min |
+| **94** | Non-LLM Baselines | A cell-level majority beats a donor and a global answer | 15 min |
+| **95** | Contamination Probe | A keyed remap removes the member advantage | 15 min |
+| **96** | Socratic Fidelity | An answer-key guard catches numbers, not dropped signs | 15 min |
+| **97** | Delegated Action | Two coders, two counts, one reported kappa | 15 min |
+| **98** | Pre-Commitment Check | Constraints fixed first cannot be negotiated away | 15 min |
 
 ## Common Themes
 
@@ -142,6 +147,7 @@ graph TD
 | **Evaluation Methodology** | 03, 11, 14, 32, 33, 35, 37, 41, 52, 53, 54, 55, 56, 60 | Valid measurements need baselines, nulls and costs |
 | **Detection Limits** | 13, 15, 18, 22, 23, 24, 26, 28, 34, 37, 39, 51, 54 | Toys demonstrate mechanisms; refuse overclaims |
 | **Fidelity, Testimony & Reliability** | 91, 92, 93 | Measure agreement, deference and hazard, not fluency |
+| **Pilot Methods** | 94, 95, 96, 97, 98 | Pre-commit the rule, compare with a floor, and report agreement or disagreement |
 
 ## Prerequisites by Demo
 
@@ -240,6 +246,11 @@ graph TD
 | 91 | JSON, rates | Move coding, leakage, hallucination |
 | 92 | Booleans, tables | Testimony, provenance, deference |
 | 93 | Ratios, products | Hazard rates, fault trees, common cause |
+| 94 | Distributions, sampling | Leave-one-presentation-out, total variation distance |
+| 95 | Dictionaries, lookups | Memorisation probes, keyed remaps |
+| 96 | Regex, intervals | Answer leakage, binomial bounds, sign handling |
+| 97 | Regex, agreement tables | Delegated action, prevalence, Cohen's kappa |
+| 98 | Regex, constraints | Pre-commitment, extractor disagreement, negotiation attacks |
 
 ## Recommended Order
 
@@ -261,7 +272,7 @@ graph TD
 11. **11** Degenerate Reporting — Audit any evaluation, including your own
 12. **12** ProvenanceBound — Provenance-aware authorization for untrusted content
 
-### Short-Format Toys (13–93)
+### Short-Format Toys and Pilot Extracts (13–98)
 Each is one teaching toy (~30 min, standard library only): run the tests, run the script, read the table.
 1. **13–21** — Pipeline and intelligence toys: agreement gates, conformal gating, probes, spread, claims-vs-logs, lineage, cross-lingual transfer, censuses
 2. **22–34** — Capability, memory, supply-chain and documentation toys: injection channels, leakage, faults, delegation, attestations, sandboxes, defaults, coding exercises
@@ -272,6 +283,7 @@ Each is one teaching toy (~30 min, standard library only): run the tests, run th
 7. **66–69** — Education-and-quantum measurement toys: QPU budget arms, multi-table memorisation, identifier residue, grounded terms extraction
 8. **70–79** — Journal-track method toys: separation of duty, feature-erasure search, control mapping, open-set rejection, Lipschitz bounds, advisory linkage, patrol search, Horn repair, sequential covering, contrast sets
 9. **80–93** — Systematisation, benchmark, census and journal-first methods: injection-defence SoK, frozen benchmark, score transfer, MCP census, drift, enforcement matrix, PII census, skill supply chain, detection benchmark, schema divergence, unread manual, tutor fidelity, adversarial testimony, pipeline reliability
+10. **94–98** — Pilot extracts: non-LLM baselines under leave-one-presentation-out, a contamination probe with a keyed remap, an answer-key guard for Socratic fidelity, delegated-action coding in published rules, and a pre-commitment check against negotiation-manipulation attacks
 
 ## Cross-Demo Exercises
 
@@ -282,6 +294,8 @@ Suggested cross-demo integration exercises:
 - Pre-reveal seal + exact nulls for localisation (47 + 45)
 - Tutor fidelity + adversarial testimony: when does agreement license deference? (91 + 92)
 - Pipeline reliability + detection benchmark: hazards and detectors on the same traces (93 + 88)
+- Non-LLM baselines + contamination probe: compare a floor, a baseline and a remap (94 + 95)
+- Socratic fidelity + delegated action: code the rule before reading the text (96 + 97)
 
 ## Assessment Ideas
 

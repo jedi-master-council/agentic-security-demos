@@ -25,7 +25,7 @@
 
 **Figure 2.** A small rotation stays under the simulated study's mean shift; an orthogonal swap is far above it. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Malicious-package records and model cards as the artefact set
 - A seeded rotation-plus-warp family
@@ -49,5 +49,5 @@ The frozen mean is a label copied from the simulated study so the comparison is 
 
 ## Research Connection
 
-Distilled from `radanliev/demo-46-simulated-embedding-drift-aibom` (private).
+Distilled from `radanliev/demo-46-simulated-embedding-drift-aibom` (research repository).
 That study still uses simulated representation spaces. This folder teaches the shift formula on two hand-built vectors.

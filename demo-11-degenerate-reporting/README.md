@@ -35,7 +35,7 @@
 
 **Figure 2.** A naive reviewer accepts seven of eight papers; the audit fails four that never rule out a do-nothing policy and leaves two inconclusive. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Many coded rows from works and detector model cards
 - Quote-verified positive codes and a frozen string screen

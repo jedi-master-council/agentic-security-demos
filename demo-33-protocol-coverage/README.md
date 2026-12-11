@@ -28,7 +28,7 @@
 
 **Figure 2.** Discovery and streaming carry known attacks that neither specification mitigates normatively. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Pinned specification revisions and their OAuth foundations
 - Normative text coded per element

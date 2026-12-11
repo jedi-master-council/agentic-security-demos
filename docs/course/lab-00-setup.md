@@ -9,7 +9,7 @@
 By the end of this module, you will be able to:
 
 1. Set up a fully offline, reproducible lab environment
-2. Verify that all 904 tests pass on your machine
+2. Verify that all 944 tests pass on your machine
 3. Run the safety verification and understand what it checks
 4. Execute your first demo and locate its JSON results
 5. Sign the safety contract and understand legal boundaries
@@ -73,7 +73,7 @@ cd agentic-security-demos
 make setup
 ```
 
-**What this does**: For each of the 93 demo directories, this:
+**What this does**: For each of the 98 demo directories, this:
 1. Installs Python dependencies from the root `requirements.txt` (pytest, pyyaml, cryptography) — quietly, skipping if already installed
 2. Creates the `results/` output directory
 
@@ -98,7 +98,7 @@ Setup complete.
 make test
 ```
 
-**What this does**: Enters each of the 93 demo directories (and then `shared/`) and runs `pytest tests/ -v`. This executes **904 tests** covering every concept in the course; one of them (`demo-04`'s `test_traversal_is_blocked`) is an *expected* failure (`xfailed`) that Exercise 4.3 turns green.
+**What this does**: Enters each of the 98 demo directories (and then `shared/`) and runs `pytest tests/ -v`. This executes **944 tests** covering every concept in the course; one of them (`demo-04`'s `test_traversal_is_blocked`) is an *expected* failure (`xfailed`) that Exercise 4.3 turns green.
 
 **Why it matters**: This is your **baseline sanity check**. If any test fails here, your environment is broken — fix it *before* starting Module 1, or every later lab will confuse "my code is wrong" with "my environment is wrong."
 
@@ -121,7 +121,7 @@ tests/test_blind_verification.py::TestBlindVerification::test_scenarios_exist PA
 === All tests passed ===
 ```
 
-**Checkpoint**: The run ends with `=== All tests passed ===`. Across the 93 demos plus `shared/` you should see **903 passed and 1 xfailed**. The per-demo line counts no longer fit on one screen; spot-check demo-01 (`22 passed`), demo-04 (`21 passed, 1 xfailed`) and demo-10 (`53 passed`). If yes → continue. If no → see Troubleshooting below.
+**Checkpoint**: The run ends with `=== All tests passed ===`. Across the 98 demos plus `shared/` you should see **943 passed and 1 xfailed**. The per-demo line counts no longer fit on one screen; spot-check demo-01 (`22 passed`), demo-04 (`21 passed, 1 xfailed`) and demo-10 (`53 passed`). If yes → continue. If no → see Troubleshooting below.
 
 ---
 
@@ -219,9 +219,9 @@ ls demo-01-blind-verification/student/
 ls demo-01-blind-verification/tests/
 ```
 
-**What this does**: Lists the standard directory structure shared by all 93 demos.
+**What this does**: Lists the standard directory structure shared by all 98 demos.
 
-**Why it matters**: Once you learn one demo's anatomy, you know all 93. The pattern is always:
+**Why it matters**: Once you learn one demo's anatomy, you know all 98. The pattern is always:
 
 | Directory | Contents | You will... |
 |-----------|----------|-------------|
@@ -231,7 +231,7 @@ ls demo-01-blind-verification/tests/
 | `results/` | Your JSON outputs | Submit as evidence |
 | `README.md` | Objectives, safety notice | Read first, always |
 
-**Expected output**: Directory listings showing `fixtures/`, `student/`, `tests/`, `results/`, `Makefile`, `README.md` — identical structure in all 93 demos.
+**Expected output**: Directory listings showing `fixtures/`, `student/`, `tests/`, `results/`, `Makefile`, `README.md` — identical structure in all 98 demos.
 
 ---
 
@@ -259,7 +259,7 @@ cat > LAB_NOTES.md << 'EOF'
 - Date: 
 - Python version: 
 - OS: 
-- Tests passed: 903 passed, 1 xfailed  [ ] yes [ ] no
+- Tests passed: 943 passed, 1 xfailed  [ ] yes [ ] no
 - Safety verification:  [ ] passed
 - Safety contract signed: [ ] yes
 
@@ -306,7 +306,7 @@ EOF
 - [ ] Python 3.11+ confirmed
 - [ ] Repository cloned
 - [ ] `make setup` completed
-- [ ] `make test` ends with `=== All tests passed ===` (903 passed, 1 xfailed)
+- [ ] `make test` ends with `=== All tests passed ===` (943 passed, 1 xfailed)
 - [ ] `make verify-safety` passes
 - [ ] `make demo DEMO=01` runs successfully
 - [ ] `results/comparison_table.json` inspected

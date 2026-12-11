@@ -28,7 +28,7 @@
 
 **Figure 2.** The spectral product is never looser than the Frobenius product, and is much tighter for some maps. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Deeper networks
 - Tighter bounds than the product

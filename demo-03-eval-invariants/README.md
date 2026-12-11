@@ -40,7 +40,7 @@
 
 The research procedure for this topic has moved on since the demo was first written. A new step teaches the current procedure in simplified form: `student/leakage_rules.py` (whole-corpus Jaccard against per-item containment, and threshold transport as the reference grows). `make demo` now runs it after the original exercise, and `tests/test_current_procedure.py` pins its behaviour.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A large item bank with per-item provenance and a response matrix re-derived from published runs
 - A natural experiment in which a released benchmark declares the source task of each item

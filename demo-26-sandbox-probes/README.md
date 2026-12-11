@@ -28,7 +28,7 @@
 
 **Figure 2.** Only the strict configuration contains every probe; the default subprocess setting still leaks network and environment. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Executor files mined across pinned framework repositories
 - Advisories classified across the stack

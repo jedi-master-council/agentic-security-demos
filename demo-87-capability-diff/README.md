@@ -33,7 +33,7 @@
 
 **Figure 2.** Two skills can do more than they declare (a shell call, a network post); two declare capabilities their code never uses. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Marketplace listings and public repositories
 - Wilson intervals and exact tests

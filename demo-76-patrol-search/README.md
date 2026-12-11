@@ -28,7 +28,7 @@
 
 **Figure 2.** Greedy matches the exhaustive optimum on these graphs; in g3 and g6 no pair of patrol nodes covers every attacker path. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Larger graphs
 - Anytime bounds

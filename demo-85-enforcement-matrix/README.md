@@ -33,7 +33,7 @@
 
 **Figure 2.** No framework enforces provenance at a sink natively; a monitor does, but its token label is lost when the model paraphrases or splits the value. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - SHA-pinned open-source frameworks
 - Live episodes with hosted models

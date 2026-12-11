@@ -33,7 +33,7 @@ paper is [RESULT PENDING] until a committed analysis script derives it.
 
 **Figure 2.** The same benign requests are refused far more often once written as a transcript, with variant spelling or telegraphically. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Open-weight classifiers on systematic surface-form shifts
 - A deterministic offline measurement

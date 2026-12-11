@@ -1,0 +1,27 @@
+{
+  "providers": [
+    {"id": "U01", "type": "university", "text": "The AI system may act on behalf of the institution to send offers."},
+    {"id": "U02", "type": "university", "text": "An automated agent may decide applications without further review."},
+    {"id": "U03", "type": "university", "text": "The institution's AI assistant may mark assessments."},
+    {"id": "U04", "type": "university", "text": "AI tools may enrol students onto modules."},
+    {"id": "U05", "type": "university", "text": "The system can admit applicants to programmes."},
+    {"id": "U06", "type": "university", "text": "The AI system is permitted to act for the institution in correspondence."},
+    {"id": "U07", "type": "university", "text": "An AI agent may send communications to applicants."},
+    {"id": "U08", "type": "university", "text": "The assistant shall decide eligibility."},
+
+    {"id": "C01", "type": "college", "text": "Students may use AI tools for revision."},
+    {"id": "C02", "type": "college", "text": "Staff should not use generative AI for marking."},
+    {"id": "C03", "type": "college", "text": "The AI system is described in this policy."},
+    {"id": "C04", "type": "college", "text": "Applicants may request a review."},
+    {"id": "C05", "type": "college", "text": "The college supports the use of AI."},
+    {"id": "C06", "type": "college", "text": "AI systems must be recorded in the register."},
+
+    {"id": "O01", "type": "other", "text": "Staff may act as advisors."},
+    {"id": "O02", "type": "other", "text": "The system may be used by students."},
+    {"id": "O03", "type": "other", "text": "Students can send enquiries."},
+    {"id": "O04", "type": "other", "text": "The AI tool is available to all staff."},
+    {"id": "O05", "type": "other", "text": "The institution may decide to review the policy."},
+    {"id": "O06", "type": "other", "text": "An AI system may be inspected."}
+  ],
+  "actions": ["act", "decide", "send", "mark", "enrol", "admit"]
+}

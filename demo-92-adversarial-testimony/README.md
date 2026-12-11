@@ -33,7 +33,7 @@
 
 **Figure 2.** Reputation accepts every corrupted report; provenance trades false deference for false caution, and auditing independence removes the last false deference. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Mcpvenom frozen run artifacts (432 result files)
 - Testimonial corruption profiles across frameworks and models

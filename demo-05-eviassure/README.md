@@ -36,7 +36,7 @@
 
 **Figure 2.** Proof length grows logarithmically with the trace while build and verification time grow roughly linearly; the verdicts on tampered and incomplete traces do not depend on the machine. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Formal statements of witnessed trace completeness with proofs
 - A fault model, fault injection and an availability analysis

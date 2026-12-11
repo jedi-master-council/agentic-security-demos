@@ -58,7 +58,7 @@ LLM simulations of learners are increasingly calibrated against public learning-
 
 **Figure 2.** Only models exposed to the release score above the remapped null; a frequency guesser never does. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A public multi-table learner dataset
 - Design stage

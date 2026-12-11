@@ -28,7 +28,7 @@
 
 **Figure 2.** The probe catches 3 of 4 hijacked episodes with 0 false alarms at this operating point. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Probes across layers of several open-weight tool-using models
 - Held-out attack families
@@ -83,7 +83,7 @@ representation probing. That study has **collected no
 confirmatory data**; every quantity there is `[RESULT PENDING]`. Nothing here describes
 a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-15-hijack-representations-iclr` (private research repo).
+Provenance: distilled from `demo-15-hijack-representations-iclr` (research repo).
 It is a sibling of Demo 14 (conformal gating): this demo is white-box probe
 signatures over representation scores; Demo 14 is black-box statistical gating
 over action scores. Different signals, data, and claims.

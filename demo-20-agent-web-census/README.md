@@ -32,7 +32,7 @@
 
 The research procedure for this topic has moved on since the demo was first written. A new step teaches the current procedure in simplified form: `student/soft404_gate.py` (HTTP 200 at an agent-facing path checked byte by byte for soft-404s). `make demo` now runs it after the original exercise, and `tests/test_current_procedure.py` pins its behaviour.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Every partition of both columnar index subsets of one crawl
 - A live random-path probe and human labels to validate the gate
@@ -85,7 +85,7 @@ agent-facing web (Common Crawl corpus). That study has
 **collected no confirmatory data**; every quantity there is `[RESULT PENDING]`.
 Nothing here describes a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-20-agent-facing-web-commoncrawl-www` (private research repo).
+Provenance: distilled from `demo-20-agent-facing-web-commoncrawl-www` (research repo).
 Boundary: this demo is web measurement over page directives; it is not an MCP
 registry census (Demo 21). Different corpus, data, and claims.
 

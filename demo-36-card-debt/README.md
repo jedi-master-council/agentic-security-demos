@@ -28,7 +28,7 @@
 
 **Figure 2.** Missing safety sections cluster in the long tail; whether that makes the download-weighted rate higher depends on the estimator. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A census of model cards and derivation edges
 - A fixed-weight blend of download-tier rates
@@ -76,7 +76,7 @@ data**; every quantity there is `[RESULT PENDING]`. Nothing here describes a
 publication, a venue result, or a measured effect size. Boundary: this demo
 covers card disclosure only, not lineage risk (Demo 19).
 
-Provenance: distilled from `demo-36-model-card-documentation-debt-nmi` (private research repo).
+Provenance: distilled from `demo-36-model-card-documentation-debt-nmi` (research repo).
 
 ### Difference from the Research Study
 

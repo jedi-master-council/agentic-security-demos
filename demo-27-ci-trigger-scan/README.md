@@ -28,7 +28,7 @@
 
 **Figure 2.** Three repositories let an outside account start an agent run that can write. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A stored pilot pack of repositories found by code search
 - Conservative and permissive rules side by side
@@ -79,7 +79,7 @@ demo of coding-agent CI injection. That work has
 **collected no confirmatory data**; every quantity there is `[RESULT PENDING]`.
 Nothing here describes a publication, a venue result, or a measured effect size.
 
-Provenance: distilled from `demo-27-coding-agent-ci-injection-blackhat` (private research repo).
+Provenance: distilled from `demo-27-coding-agent-ci-injection-blackhat` (research repo).
 Boundary: this demo is CI wiring (triggers, permissions, review); it is
 not agent memory — that is Demo 28. Different questions, fixtures, and claims.
 

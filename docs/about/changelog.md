@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (98-demo public catalogue and demos 94–98, 11 December 2026)
+- Added public teaching extracts of five research pilots as demos 94–98: non-LLM baselines under leave-one-presentation-out evaluation, a contamination probe with a keyed remap, a Socratic fidelity answer-key guard, delegated-action coding in published rules, and a pre-commitment check against negotiation-manipulation attacks.
+- The site and README now state 98 demos: 93 teaching demos and five pilot extracts. Added pages `94-nonllm-baselines-lobo` to `98-precommitment-negotiation-check`, navigation entries and catalogue rows.
+- The heading "What the research version adds (withheld while under peer review)" is now "What the research version adds" in every teaching README, and the "private research repo/demo" provenance wording is gone.
+
 ### Added (individual pages for every demo, 6 December 2026)
 - Added the 15 missing pages for demos 61–65 and 80–89 and their navigation entries. The documentation site now has an individual page for each of the 93 demos in the catalogue.
 

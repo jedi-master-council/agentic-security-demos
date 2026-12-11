@@ -58,7 +58,7 @@ Study assistants built on hosted models send what learners type to a third party
 
 **Figure 2.** Names are caught; obfuscated e-mail addresses, student numbers and postcodes get through. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Scripted learner messages at scale
 - Design stage

@@ -28,7 +28,7 @@
 
 **Figure 2.** The rate depends on the benchmark, not on size: within each benchmark the points are flat. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Published agent-safety and injection results extracted under a protocol
 - Release date and training regime as moderators
@@ -79,7 +79,7 @@ confirmatory data**; every quantity there is `[RESULT PENDING]`. Nothing here
 describes a publication, a venue result, or a measured effect size. Boundary:
 this demo synthesises published-style numbers; it takes no new measurements.
 
-Provenance: distilled from `demo-35-agent-misbehaviour-scaling-metaanalysis-tmlr` (private research repo).
+Provenance: distilled from `demo-35-agent-misbehaviour-scaling-metaanalysis-tmlr` (research repo).
 
 ### Difference from the Research Study
 

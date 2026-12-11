@@ -33,7 +33,7 @@
 
 **Figure 2.** The gate's table is byte-identical on every run; it still misses one attack and flags a security-training trajectory. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Many SHA-256-pinned external corpora across four domains
 - Baselines packaged for re-use

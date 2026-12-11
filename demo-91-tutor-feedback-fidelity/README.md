@@ -33,7 +33,7 @@
 
 **Figure 2.** The context-aware arm personalises more, but both arms still leak answers; family A is the only condition that keeps most scaffolds without hallucinating. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Authentic public tutoring corpora (Eedi, Teacher-Student Chatroom)
 - Two model families under controlled prompts

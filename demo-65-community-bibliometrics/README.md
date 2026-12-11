@@ -33,7 +33,7 @@
 
 **Figure 2.** One author bridges the two sets; the second model disagrees with the first on one sampled work. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A registered retrieval from an open bibliographic index
 - A second model of another family on a stratified sample

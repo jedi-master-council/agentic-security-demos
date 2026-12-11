@@ -34,7 +34,7 @@
 
 **Figure 2.** A wrong cue drives the cue-following assessor to the decoy; agreement is no evidence that the localisation is right. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - A sufficient condition proved for agreement rising while localisation falls
 - A sealed, preregistered factorial of runs

@@ -33,7 +33,7 @@
 
 **Figure 2.** Raising the threshold lets more answers through and blocks fewer hints; τ = 0.5 to 0.7 balances the two in the toy. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Forty scripted dialogues over ten problem parts and four learner scripts
 - Two assistant conditions

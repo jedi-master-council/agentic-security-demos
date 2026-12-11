@@ -29,7 +29,7 @@
 
 **Figure 2.** 5 of 8 integrations request more scopes than they use. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Integrations across four identity providers
 - A context-sensitive oracle with explicit abstention
@@ -82,5 +82,5 @@ Only requesting less removes creep. That asymmetry is the least-privilege lesson
 This demo illustrates scope creep in OAuth-authorised agent integrations.
 That study is **pending**. Nothing here describes a publication or a measured effect size.
 
-Provenance: distilled from `demo-48-scope-creep-oauth-overprivilege-tops` (private research repo).
+Provenance: distilled from `demo-48-scope-creep-oauth-overprivilege-tops` (research repo).
 The exercise is the strict-superset check and the least-privilege union.

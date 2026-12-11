@@ -28,7 +28,7 @@
 
 **Figure 2.** A detector that is perfect in distribution misses both shifted attacks at the same threshold. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Agentic tutoring systems under both settings
 - Model-identity logging and a scenario schema

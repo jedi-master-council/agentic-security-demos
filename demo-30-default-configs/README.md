@@ -28,7 +28,7 @@
 
 **Figure 2.** 6 of 10 stacks ship an insecure default; the most frequent reason in the toy is pinned vuln. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Deduplicated configurations across several serving stacks
 - A versioned codebook and snapshot date

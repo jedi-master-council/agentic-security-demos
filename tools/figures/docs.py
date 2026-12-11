@@ -52,7 +52,7 @@ def section(n, d):
                 "The research procedure for this topic has moved on since the demo was first written. A new step teaches "
                 f"the current procedure in simplified form: {s['new'].rstrip('.')}. `make demo` now runs it after the original exercise, "
                 "and `tests/test_current_procedure.py` pins its behaviour.", ""]
-    out += ["### What the research version adds (withheld while under peer review)", ""]
+    out += ["### What the research version adds", ""]
     out += [f"- {cap_first(a)}" for a in s["adds"]]
     out += ["", "The study's data, exact protocol, thresholds and results are not part of this teaching demo. "
             "They will be linked here once the paper is published open access.", "", E]

@@ -35,7 +35,7 @@
 
 **Figure 2.** 5 of 8 integrations declare more authority than they exercise. Values come from `make demo` on the synthetic fixture: they are illustrative and are not research results.
 
-### What the research version adds (withheld while under peer review)
+### What the research version adds
 
 - Every latest version in the official registry
 - Provider scope catalogues for four identity providers
@@ -96,7 +96,7 @@ describes a publication, a venue result, or a measured effect size. Boundary:
 this demo covers MCP registry declarations only, not capability classes (Demo
 21) nor delegation properties (Demo 24).
 
-Provenance: distilled from `demo-31-agent-integration-scope-creep-tops` (private research repo).
+Provenance: distilled from `demo-31-agent-integration-scope-creep-tops` (research repo).
 
 ### Difference from the Research Study
 
