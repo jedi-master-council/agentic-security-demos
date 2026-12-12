@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (portfolio sync, 12 December 2026)
+- Re-fetched and checked all 98 demo repositories against GitHub and GitLab. Eighty fast-forward pushes across 40 repositories brought 830 local-branch/remote pairs level, and both hosts now carry identical branch sets. No force-push, history rewrite or branch deletion was used.
+- Uncommitted working files in 74 repositories were left untouched under the 11 December sync rule. Demo 61's `main` remains diverged (38 commits ahead, 36 behind) and was skipped for author reconciliation; demo 37's stray `core.fsmonitor=false` branch was not pushed.
+- The public catalogue remains 98 demos (93 teaching demos and five pilot extracts) with 944 tests.
+
 ### Changed (stricter four-part venue re-verification, 12 December 2026)
 - Re-verified every journal option for demos 94–98 against the four-part test: free to publish at Oxford or the Open University, Scopus-indexed, Web of Science–indexed, and Q1 only in the primary JCR category. The revised ladders are:
   - 94 Non-LLM Baselines — A: *Computers & Education*; B: *Education and Information Technologies*; C: *Educational Technology Research and Development* (unchanged).
