@@ -4,7 +4,7 @@
 
 <h1 align="center">Agentic AI Security Demos</h1>
 <p align="center">
-  <strong>98 reproducible demos for agentic AI security — 93 teaching demos and five pilot extracts: prompt injection, tool authority, supply chains, memory, provenance and evaluation. Research prototypes target venues including IEEE S&amp;P, USENIX Security, CCS, NDSS, EuroS&amp;P and DSN. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
+  <strong>98 reproducible demos for agentic AI security — 93 teaching demos and five pilot extracts. Learn by running small, offline experiments on prompt injection, tool authority, supply chains, memory, provenance and evaluation. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
 </p>
 
 > **Teaching demos, not publications.** A demo may later become a paper; none is a publication claim. Venue names are intended targets only. Fixtures are synthetic and run offline.
@@ -30,6 +30,21 @@
 </p>
 
 ---
+
+## 🎓 How to learn from these demos
+
+Each teaching demo is a small, self-contained experiment. Start with the title and focus, run the demo offline, inspect the synthetic evidence it produces, then change one assumption and run it again. The learning value is in seeing which control actually changes the outcome — and which merely looks reassuring.
+
+| Learning pathway | Start with | What you practise |
+|---|---|---|
+| **Foundations: authority and injection** | Demos 01, 04, 09, 12, 26 | Separating instructions from data, confining tool authority, and checking who authorised an action before it runs. |
+| **Supply chains and provenance** | Demos 02, 19, 21, 25, 31, 83, 87 | Tracing where components, tools and permissions came from, and spotting declared-versus-actual capability gaps. |
+| **Memory, delegation and multi-agent risk** | Demos 16, 22, 24, 49, 85 | Following instructions and data across agents, memory stores and model changes without losing the security boundary. |
+| **Evaluation that can fail** | Demos 03, 11, 13, 14, 17, 80–82, 88 | Denominators, leakage, calibration, benchmark shift and why a perfect score can still prove very little. |
+| **Detection, measurement and reliability** | Demos 07, 10, 15, 20, 23, 73–79, 84, 93 | Building measurable detectors, reading uncertainty honestly, and designing pipelines that degrade safely. |
+| **People, education and trust** | Demos 65, 90–92, 94–98 | Tutor fidelity, feedback quality, delegated action and the human judgements wrapped around automated systems. |
+
+**A good study loop for any demo:** predict the result first, run the synthetic fixture, compare the evidence with your prediction, identify the control that mattered, then write down one way the same failure could appear in a real deployment and one test that would catch it.
 
 ## 🎯 Demos
 
@@ -133,6 +148,8 @@
 | 96 | **Socratic Fidelity** | Deterministic answer-key guard on scripted tutor dialogues, with its sign miss | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-education" target="_blank" rel="noopener noreferrer">Computers &amp; Education</a> |
 | 97 | **Delegated Action** | What published rules say an AI system may do, coded by two readers | 🔵 <a href="https://link.springer.com/journal/10734" target="_blank" rel="noopener noreferrer">Higher Education</a> |
 | 98 | **Pre-Commitment Check** | Constraint check against negotiation-manipulation attacks | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">Journal of Cybersecurity</a> |
+
+Use the **Focus** column as a learning prompt: it names the security question each demo lets you test, not just the topic it covers. Titles stay descriptive so learners and instructors can find the right exercise quickly; the venue table below is kept separate and generic.
 
 Each demo is self-contained and reproducible. The 93 teaching demos open with a **How it works** section: a procedure figure, a step-by-step list mapped to files, and a worked example from the demo's own output. Figures rebuild with `python3 tools/figures/build.py` (see `tools/figures/README.md`). The five pilot extracts (94–98) use the same offline test pattern and write their evidence as JSON, without a procedure figure. Every demo has:
 
@@ -296,7 +313,7 @@ All demos follow the **Agentic Security Reproducibility Standard**:
 | 38 | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">J. Cybersecurity</a> | 🔵 <a href="https://dl.acm.org/journal/jrc" target="_blank" rel="noopener noreferrer">ACM JRC</a> |
 | 39 | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">J. Cybersecurity</a> | 🔵 <a href="https://cacm.acm.org/" target="_blank" rel="noopener noreferrer">CACM Practice</a> |
 | 40 | 🔵 <a href="https://link.springer.com/journal/10579" target="_blank" rel="noopener noreferrer">Language Resources &amp; Evaluation</a><br>🔵 rolling | 🔵 <a href="https://neurips.cc/" target="_blank" rel="noopener noreferrer">NeurIPS 2027 D&B (call unpublished)</a> | 🔵 <a href="https://data.mlr.press/" target="_blank" rel="noopener noreferrer">DMLR</a> |
-| 41 | 🔵 <a href="https://cacm.acm.org/" target="_blank" rel="noopener noreferrer">CACM Research &amp; Advances</a><br>🔵 rolling (USENIX C2 dropped AD-98) | 🔵 <a href="https://www.sigsac.org/ccs/CCS2027/" target="_blank" rel="noopener noreferrer">ACM CCS 2027 (dates TBD)</a> | 🔵 <a href="https://queue.acm.org/" target="_blank" rel="noopener noreferrer">ACM Queue</a> |
+| 41 | 🔵 <a href="https://cacm.acm.org/" target="_blank" rel="noopener noreferrer">CACM Research &amp; Advances</a><br>🔵 rolling | 🔵 <a href="https://www.sigsac.org/ccs/CCS2027/" target="_blank" rel="noopener noreferrer">ACM CCS 2027 (dates TBD)</a> | 🔵 <a href="https://queue.acm.org/" target="_blank" rel="noopener noreferrer">ACM Queue</a> |
 | 42 | 🟢 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a><br>🟢 <a href="https://asiaccs2027.cityu.edu.mo/call-for-papers/index.html" target="_blank" rel="noopener noreferrer">papers 11 Dec</a> | 🔵 <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> | 🔵 <a href="https://link.springer.com/journal/10664" target="_blank" rel="noopener noreferrer">EMSE</a> |
 | 43 | 🟢 <a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">WWW</a> | 🔵 <a href="https://www.aies-conference.com/" target="_blank" rel="noopener noreferrer">AIES</a> | 🔵 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
 | 44 | 🟢 <a href="https://eurosp2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">EuroS&P</a> | 🔵 <a href="https://www.ndss-symposium.org/" target="_blank" rel="noopener noreferrer">NDSS (next cycle)</a> | 🔵 <a href="https://dl.acm.org/journal/tosem" target="_blank" rel="noopener noreferrer">ACM TOSEM</a> |
@@ -438,7 +455,7 @@ Distributed under the **MIT License**. See [LICENSE](LICENSE). Some demos includ
 
 ## 🙏 Acknowledgments
 
-Thanks to anonymous reviewers and the agentic AI security community.
+Thanks to the agentic AI security community.
 
 ---
 
