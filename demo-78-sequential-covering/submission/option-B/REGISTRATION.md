@@ -6,8 +6,6 @@
 
 **Keywords:** rule learning, sequential covering, decision lists, interpretable models, lexical features
 
-**Author:** Petar Radanliev
 
-**Affiliation:** The Open University
+**Affiliation:** an institution
 
-**ORCID:** 0000-0001-5629-6857

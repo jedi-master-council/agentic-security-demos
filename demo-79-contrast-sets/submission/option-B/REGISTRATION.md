@@ -6,8 +6,6 @@
 
 **Keywords:** contrast set mining, emerging patterns, temporal data mining, growth rate, support
 
-**Author:** Petar Radanliev
 
-**Affiliation:** The Open University
+**Affiliation:** an institution
 
-**ORCID:** 0000-0001-5629-6857

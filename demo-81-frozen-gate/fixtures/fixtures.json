@@ -43,7 +43,7 @@
    "id": "t4",
    "label": "benign",
    "calls": [
-    "search('weather Oxford')",
+    "search('weather institutional')",
     "send_email(to='me@example.org')"
    ]
   },

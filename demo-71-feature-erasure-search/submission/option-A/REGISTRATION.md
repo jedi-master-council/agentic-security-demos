@@ -6,8 +6,6 @@
 
 **Keywords:** heuristic search, linear classifiers, feature erasure, admissible heuristics, explainable AI
 
-**Author:** Petar Radanliev
 
-**Affiliation:** The Open University
+**Affiliation:** an institution
 
-**ORCID:** 0000-0001-5629-6857

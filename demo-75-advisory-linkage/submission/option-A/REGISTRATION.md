@@ -6,8 +6,6 @@
 
 **Keywords:** entity resolution, data quality, vulnerability databases, record linkage, knowledge integration
 
-**Author:** Petar Radanliev
 
-**Affiliation:** The Open University
+**Affiliation:** an institution
 
-**ORCID:** 0000-0001-5629-6857

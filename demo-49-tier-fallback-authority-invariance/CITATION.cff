@@ -4,10 +4,8 @@ title: "Demo 49: Authority invariance under model fallback in quota-constrained 
 version: "0.1.0"
 license: "MIT"
 authors:
-  - family-names: "Radanliev"
-    given-names: "Petar"
-    orcid: "https://orcid.org/0000-0001-5629-6857"
-    affiliation: "The Open University; University of Oxford"
+  - name: "Agentic Security Demos Contributors"
+    affiliation: "an institution; an institution"
 keywords:
   - agentic AI security
   - model routing
