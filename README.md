@@ -252,7 +252,7 @@ All demos follow the **Agentic Security Reproducibility Standard**:
 
 > Venue names link to the venue; dates link to the call or portal.
 >
-> Journal options for the five pilot extracts (94–98) were re-verified on 12 December 2026 against four tests: free at Oxford or the OU, Scopus-indexed, Web of Science–indexed and Q1. No submission is claimed. Journal options for demos 99–116 were verified on 14 December 2026: Web of Science and/or Scopus indexed, free-to-publish route at Oxford or the Open University.
+> Journal options for the five pilot extracts (94–98) were re-verified on 12 December 2026 against four tests: free at Oxford or the OU, Scopus-indexed, Web of Science–indexed and Q1. No submission is claimed. Journal options for demos 99–116 were verified on 14 December 2026: Web of Science and/or Scopus indexed.
 
 | Demo | Option A | Option B | Option C |
 |:---:|---|---|---|
