@@ -252,7 +252,7 @@ All demos follow the **Agentic Security Reproducibility Standard**:
 
 > Venue names link to the venue; dates link to the call or portal.
 >
-> Journal options for the five pilot extracts (94–98) were re-verified on 12 December 2026 against four tests: free at Oxford or the OU, Scopus-indexed, Web of Science–indexed and Q1. No submission is claimed.
+> Journal options for the five pilot extracts (94–98) were re-verified on 12 December 2026 against four tests: free at Oxford or the OU, Scopus-indexed, Web of Science–indexed and Q1. No submission is claimed. Journal options for demos 99–116 were verified on 14 December 2026: Web of Science and/or Scopus indexed.
 
 | Demo | Option A | Option B | Option C |
 |:---:|---|---|---|
@@ -354,6 +354,24 @@ All demos follow the **Agentic Security Reproducibility Standard**:
 | 96 | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-education" target="_blank" rel="noopener noreferrer">Computers &amp; Education</a> | 🔵 <a href="https://bera-journals.onlinelibrary.wiley.com/journal/14678535" target="_blank" rel="noopener noreferrer">British Journal of Educational Technology</a> | 🔵 <a href="https://onlinelibrary.wiley.com/journal/13652729" target="_blank" rel="noopener noreferrer">Journal of Computer Assisted Learning</a> |
 | 97 | 🔵 <a href="https://link.springer.com/journal/10734" target="_blank" rel="noopener noreferrer">Higher Education</a> | 🔵 <a href="https://onlinelibrary.wiley.com/journal/17585996" target="_blank" rel="noopener noreferrer">Regulation &amp; Governance</a> | 🔵 <a href="https://link.springer.com/journal/11077" target="_blank" rel="noopener noreferrer">Policy Sciences</a> |
 | 98 | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">Journal of Cybersecurity</a> | 🔵 <a href="https://www.sciencedirect.com/journal/decision-support-systems" target="_blank" rel="noopener noreferrer">Decision Support Systems</a> | 🔵 <a href="https://www.sciencedirect.com/journal/knowledge-based-systems" target="_blank" rel="noopener noreferrer">Knowledge-Based Systems</a> |
+| 99 | AI & Society | Ethics and Information Technology | Philosophy & Technology |
+| 100 | Minds and Machines | Philosophy & Technology | AI & Society |
+| 101 | Futures | Technology in Society | Technological Forecasting and Social Change |
+| 102 | Minds and Machines | Philosophy & Technology | Ethics and Information Technology |
+| 103 | History and Technology | Technology in Society | Studies in History and Philosophy of Science |
+| 104 | AI & Society | Minds and Machines | Ethics and Information Technology |
+| 105 | Computers & Security | Journal of Cybersecurity | International Journal of Information Security |
+| 106 | Computers & Security | ACM Transactions on Intelligent Systems and Technology | Autonomous Agents and Multi-Agent Systems |
+| 107 | Journal of Cybersecurity | Computers & Security | ACM Digital Threats: Research and Practice |
+| 108 | Computers & Security | ACM Transactions on Privacy and Security | Information Sciences |
+| 109 | Journal of Cybersecurity | Computers & Security | Expert Systems with Applications |
+| 110 | Machine Learning | Artificial Intelligence | Neurocomputing |
+| 111 | Electric Power Systems Research | Reliability Engineering & System Safety | Applied Energy |
+| 112 | Machine Learning | Artificial Intelligence | Engineering Applications of Artificial Intelligence |
+| 113 | Autonomous Robots | Robotics and Autonomous Systems | ACM Transactions on Human-Robot Interaction |
+| 114 | Artificial Intelligence | Computers & Security | Ethics and Information Technology |
+| 115 | Journal of Financial Stability | Computers & Security | Journal of Information Security and Applications |
+| 116 | Journal of Information Security and Applications | International Journal of Information Security | Computers & Security |
 ---
 
 ## 📖 Citation
