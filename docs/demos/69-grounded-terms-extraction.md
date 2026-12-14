@@ -67,10 +67,5 @@ B and C are sequential fallbacks: each is used only after the previous option's 
 | Python | 3.11+ (standard library only) |
 | Command | `make demo DEMO=69` |
 
-## Author
-
-Petar Radanliev, The Open University (ORCID [0000-0001-5629-6857](https://orcid.org/0000-0001-5629-6857)).
-
 ---
-
 Source: [`demo-69-grounded-terms-extraction`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-69-grounded-terms-extraction) in the repository.

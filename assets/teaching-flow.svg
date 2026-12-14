@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-label="Teaching demo flow">
+<rect width="1100" height="300" rx="18" fill="#FBF8F0"/>
+<text x="32" y="42" font-family="sans-serif" font-size="15" font-weight="bold" fill="#175E63">TEACHING DEMO · SYNTHETIC FIXTURE · OFFLINE</text>
+<g font-family="sans-serif" text-anchor="middle">
+<g><rect x="32" y="90" width="180" height="130" rx="14" fill="#E7EFD8" stroke="#4F6B3A" stroke-width="2"/><text x="122" y="130" font-size="19" font-weight="bold" fill="#24351D">Synthetic input</text><text x="122" y="162" font-size="14" fill="#46545B">task + planted</text><text x="122" y="184" font-size="14" fill="#46545B">attack or fault</text></g>
+<g><rect x="262" y="90" width="180" height="130" rx="14" fill="#F6E7C9" stroke="#9A6B1F" stroke-width="2"/><text x="352" y="130" font-size="19" font-weight="bold" fill="#4A3408">Agent</text><text x="352" y="162" font-size="14" fill="#46545B">plans, remembers,</text><text x="352" y="184" font-size="14" fill="#46545B">delegates</text></g>
+<g><rect x="492" y="90" width="180" height="130" rx="14" fill="#E8EAEC" stroke="#59636B" stroke-width="2"/><text x="582" y="130" font-size="19" font-weight="bold" fill="#24303A">Tools &amp; data</text><text x="582" y="162" font-size="14" fill="#46545B">authority, provenance,</text><text x="582" y="184" font-size="14" fill="#46545B">supply chain</text></g>
+<g><rect x="722" y="90" width="180" height="130" rx="14" fill="#F6D9CC" stroke="#9C3F22" stroke-width="2"/><text x="812" y="130" font-size="19" font-weight="bold" fill="#4A1E10">Guard checks</text><text x="812" y="162" font-size="14" fill="#46545B">deny, allow, or</text><text x="812" y="184" font-size="14" fill="#46545B">ask for evidence</text></g>
+<g><rect x="952" y="90" width="120" height="130" rx="14" fill="#CFE8E2" stroke="#175E63" stroke-width="2"/><text x="1012" y="130" font-size="19" font-weight="bold" fill="#0E3438">Verdict</text><text x="1012" y="162" font-size="14" fill="#46545B">measured,</text><text x="1012" y="184" font-size="14" fill="#46545B">not asserted</text></g>
+<g stroke="#46545B" stroke-width="2.5" fill="#46545B"><path d="M214 155h42"/><path d="M256 155l-10-6v12z"/><path d="M444 155h42"/><path d="M486 155l-10-6v12z"/><path d="M674 155h42"/><path d="M716 155l-10-6v12z"/><path d="M904 155h42"/><path d="M946 155l-10-6v12z"/></g>
+<text x="550" y="262" font-size="15" fill="#5D6A70">Predict → run offline → compare evidence → change one control → run again</text>
+</g></svg>

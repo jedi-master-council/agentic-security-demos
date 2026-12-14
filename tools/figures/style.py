@@ -16,8 +16,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 PALETTE = {
-    "defender": ("#D8ECE8", "#216365"),
-    "adversary": ("#F3DDD4", "#A64B2A"),
+    "defender": ("#CFE8E2", "#175E63"),
+    "adversary": ("#F6D9CC", "#9C3F22"),
     "env": ("#E7EFD8", "#4F6B3A"),
     "agent": ("#F6E7C9", "#9A6B1F"),
     "infra": ("#E8EAEC", "#59636B"),
@@ -39,15 +39,15 @@ WARN = "#A64B2A"
 FONT = "DejaVu Sans"
 SERIF = "DejaVu Serif"
 MONO = "DejaVu Sans Mono"
-FS_ROLE = 8.0
-FS_LAW = 7.2
-FS_NOTE = 6.8
+FS_ROLE = 8.6
+FS_LAW = 7.6
+FS_NOTE = 7.2
 FS_FLOW = 6.8
 FS_AXIS = 7.4
 FS_TICK = 6.8
 FS_PANEL = 8.2
 
-WIDTH_IN = 7.0  # print width: the full text width of a two-column page
+WIDTH_IN = 7.4  # print width: the full text width of a two-column page
 
 # Set by tools/figures/build.py before each demo is drawn, so every figure can
 # carry its own number.  None is valid when a primitive is used directly.

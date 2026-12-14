@@ -22,7 +22,7 @@ from style import (FONT, FS_FLOW, FS_LAW, FS_NOTE, FS_ROLE, INK, MONO,
                    MUTED, PALETTE, PAPER, PANEL_BG, RULE, SERIF, WIDTH_IN,
                    apply, cover_tag, save)
 
-BOX_H = 1.32
+BOX_H = 1.48
 GAP = 0.62
 CHANNEL = 0.74
 SCOPE_PAD = 0.30   # label strip above the cards of a scope band
@@ -50,7 +50,7 @@ def _box(ax, x, y, w, h, kind, role, law, note, number=None):
                                 fc=SHADOW, ec="none", zorder=1))
     card = FancyBboxPatch((x, y), w, h,
                           boxstyle="round,pad=0,rounding_size=0.07",
-                          fc=PANEL_BG, ec=edge, lw=0.9, zorder=2)
+                          fc=PANEL_BG, ec=edge, lw=1.15, zorder=2)
     ax.add_patch(card)
 
     tx = x + (0.38 if number is not None else 0.18)
@@ -102,7 +102,7 @@ def _arrow(ax, pts, color=FLOW_INK, dashed=False, lw=1.0):
     for (x0, y0), (x1, y1) in zip(pts[:-2], pts[1:-1]):
         ax.plot([x0, x1], [y0, y1], color=color, lw=lw,
                 ls=(0, (1, 2)) if dashed else "-", solid_capstyle="round", zorder=4)
-    ax.add_patch(FancyArrowPatch(pts[-2], pts[-1], arrowstyle="-|>", mutation_scale=7,
+    ax.add_patch(FancyArrowPatch(pts[-2], pts[-1], arrowstyle="-|>", mutation_scale=9,
                                  color=color, lw=lw, ls=(0, (1, 2)) if dashed else "-",
                                  shrinkA=0, shrinkB=0, zorder=4))
 
