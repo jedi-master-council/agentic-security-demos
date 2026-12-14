@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed (stricter four-part venue re-verification, 12 December 2026)
-- Re-verified every option for demos 94–98 against the four-part test: free at Oxford or the Open University, Scopus-indexed, Web of Science–indexed, and Q1 only. Superseded ladders:
+- Re-verified every option for demos 94–98 against the four-part test: free under an institutional agreement, Scopus-indexed, Web of Science–indexed, and Q1 only. Superseded ladders:
   - 94 unchanged: *Computers & Education* / *Education and Information Technologies* / *Educational Technology Research and Development*.
   - 95: *Journal of Machine Learning Research* / *Neural Networks* / *Knowledge-Based Systems*. *Machine Learning* is Q2, and *Data Mining and Knowledge Discovery* is Q1 in one category but Q2 in its primary category.
   - 96: *Computers & Education* / *British Journal of Educational Technology* / *Journal of Computer Assisted Learning*. *IJAIED* is absent from the Springer Jisc eligible-title list.
