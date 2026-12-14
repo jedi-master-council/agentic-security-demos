@@ -6,8 +6,7 @@ message: >-
   evidence.
 type: software
 authors:
-  - family-names: Radanliev
-    given-names: Petar
+  - name: "Agentic Security Demos Contributors"
 license: MIT
 repository-code: "https://github.com/jedi-master-council/agentic-security-demos"
 keywords:

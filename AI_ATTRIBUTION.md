@@ -7,7 +7,7 @@ trailers (visible in `git log` and on the GitHub commit pages).
 Agent conventions used across these projects:
 
     Co-authored-by: Google Antigravity <noreply@google.com>
-    Co-authored-by: ZCode <radanliev+zcode@yahoo.com>
+    Co-authored-by: ZCode <zcode@noreply.invalid>
 
 Other agents appearing in this repository's and the wider project family's
 histories include Claude (Anthropic), Cursor, and GitHub Copilot; `git log`

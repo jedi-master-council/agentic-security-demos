@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The public catalogue remains 98 demos (93 teaching demos and five pilot extracts) with 944 tests.
 
 ### Changed (stricter four-part venue re-verification, 12 December 2026)
-- Re-verified every journal option for demos 94–98 against the four-part test: free to publish at Oxford or the Open University, Scopus-indexed, Web of Science–indexed, and Q1 only in the primary JCR category. The revised ladders are:
+- Re-verified every journal option for demos 94–98 against the four-part test: free to publish under an institutional agreement, Scopus-indexed, Web of Science–indexed, and Q1 only in the primary JCR category. The revised ladders are:
   - 94 Non-LLM Baselines — A: *Computers & Education*; B: *Education and Information Technologies*; C: *Educational Technology Research and Development* (unchanged).
   - 95 Contamination Probe — A: *Journal of Machine Learning Research*; B: *Neural Networks*; C: *Knowledge-Based Systems*.
   - 96 Socratic Fidelity — A: *Computers & Education*; B: *British Journal of Educational Technology*; C: *Journal of Computer Assisted Learning*.
@@ -23,7 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated the README tables, `docs/venues.md`, the affected demo pages and the four affected `venue.yaml` files. Every option remains a rolling journal (🔵, no deadline), and no submission is claimed.
 
 ### Added (venue ladders for demos 94–98 and catalogue wording cleanup, 11 December 2026)
-- Gave the five pilot extracts a journal venue ladder, each option Web of Science-listed and free to publish under an OU or Oxford agreement or with no APC:
+- Gave the five pilot extracts a journal venue ladder, each option Web of Science-listed and free to publish under an institutional agreement or with no APC:
   - 94 Non-LLM Baselines — A: *Computers & Education*; B: *Education and Information Technologies*; C: *Educational Technology Research and Development*.
   - 95 Contamination Probe — A: *Machine Learning*; B: *Journal of Machine Learning Research*; C: *Data Mining and Knowledge Discovery*. (Superseded on 12 December 2026.)
   - 96 Socratic Fidelity — A: *International Journal of Artificial Intelligence in Education*; B: *Computers & Education*; C: *British Journal of Educational Technology*. (Superseded on 12 December 2026.)
@@ -47,7 +47,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed (PoPETs Issue 3 quick rejects and the next venues, 11 December 2026)
 - PoPETs 2027 Issue 3 marked all four submissions **Quick Reject** on 10 December 2026 (demos 22, 67, 68 and 86); no reviews were given, so the outcome is the editorial quality ground, not scope.
 - The four demos move to their next venues, updated in the demo table, the Venues & Publications table, `docs/venues.md`, each demo README and each `venue.yaml`: demo 22 Journal of Cybersecurity (OUP); demo 67 JAIR (B Machine Learning, C Information Processing & Management); demo 68 British Journal of Educational Technology (B International Journal of AI in Education, C open); demo 86 ACM TOPS (B USENIX Security 2028 Cycle 1, C open).
-- New author rule, 11 December 2026: every journal must be listed on Web of Science and free to publish under the OU or Oxford deals. TMLR is no longer a target where no WoS listing was found, and the International Journal of Information Security was dropped for demo 68 after it became fully open access (APC GBP 2,690) on 1 January 2026.
+- New author rule, 11 December 2026: every journal must be listed on Web of Science and free to publish under institutional deals. TMLR is no longer a target where no WoS listing was found, and the International Journal of Information Security was dropped for demo 68 after it became fully open access (APC GBP 2,690) on 1 January 2026.
 - Demo 79 KDD 2027 Cycle 2 dates corrected: abstract 18 January 2027, paper 25 January 2027 (not "February, date unpublished").
 
 ### Changed (portfolio synchronisation audit, 11 December 2026)

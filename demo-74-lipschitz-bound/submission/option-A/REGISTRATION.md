@@ -6,8 +6,6 @@
 
 **Keywords:** Lipschitz constant, spectral norm, neural networks, certified robustness, linear maps
 
-**Author:** Petar Radanliev
 
-**Affiliation:** The Open University
+**Affiliation:** an institution
 
-**ORCID:** 0000-0001-5629-6857

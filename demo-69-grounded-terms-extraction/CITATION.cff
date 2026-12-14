@@ -5,10 +5,7 @@ message: >-
   All cases and outputs are synthetic; this is not research evidence.
 type: software
 authors:
-  - family-names: Radanliev
-    given-names: Petar
-    affiliation: "The Open University"
-    orcid: "https://orcid.org/0000-0001-5629-6857"
+  - name: "Agentic Security Demos Contributors"
 license: MIT
 keywords:
   - teaching

@@ -3,9 +3,9 @@
 The venue plan of the root `README`, mirrored here so every link opens in a new tab.
 A venue name is a training ground for the exercise, never a publication claim.
 
-> **Free-to-publish rule, 5 December 2026.** A journal must be hybrid and free to publish open access under an Open University or University of Oxford agreement, or charge no APC. IEEE journals (TSE, TDSC, TIFS, TPAMI, TNNLS, TKDE, TAI, COMST, ToN, Trans. Reliability, S&P Magazine, Proc. IEEE) and fully gold titles (Scientific Data, Patterns, Computers and Education: AI, IJETHE, Data in Brief), plus QSS, fail that rule. Where this table and a demo's `submission/option-*/README.md` disagree, the demo's file is current. The replacements for every demo are listed in `VENUE_FREE_OA_AUDIT_2026-12-05.md` at the Projects root.
+> **Free-to-publish rule, 5 December 2026.** A journal must be hybrid and free to publish open access under an institutional agreement, or charge no APC. IEEE journals (TSE, TDSC, TIFS, TPAMI, TNNLS, TKDE, TAI, COMST, ToN, Trans. Reliability, S&P Magazine, Proc. IEEE) and fully gold titles (Scientific Data, Patterns, Computers and Education: AI, IJETHE, Data in Brief), plus QSS, fail that rule. Where this table and a demo's `submission/option-*/README.md` disagree, the demo's file is current. The replacements for every demo are listed in `VENUE_FREE_OA_AUDIT_2026-12-05.md` at the Projects root.
 >
-> **Four-part test for the pilot extracts, 12 December 2026.** Every journal option for demos 94–98 is free at Oxford or the OU, Scopus-indexed, Web of Science–indexed and Q1 in its primary JCR category. No submission is claimed.
+> **Four-part test for the pilot extracts, 12 December 2026.** Every journal option for demos 94–98 is free under an institutional agreement, Scopus-indexed, Web of Science–indexed and Q1 in its primary JCR category. No submission is claimed.
 
 | Demo | Option A | Option B | Option C |
 |:---:|---|---|---|

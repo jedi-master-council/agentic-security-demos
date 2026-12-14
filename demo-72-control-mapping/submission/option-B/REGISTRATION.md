@@ -6,8 +6,6 @@
 
 **Keywords:** knowledge engineering, intelligent systems, control mapping, MITRE ATT&CK, NIST SP 800-53
 
-**Author:** Petar Radanliev
 
-**Affiliation:** The Open University
+**Affiliation:** an institution
 
-**ORCID:** 0000-0001-5629-6857

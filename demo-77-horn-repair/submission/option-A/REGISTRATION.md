@@ -6,8 +6,6 @@
 
 **Keywords:** Horn clauses, belief revision, knowledge representation, consistency restoration, automated reasoning
 
-**Author:** Petar Radanliev
 
-**Affiliation:** The Open University
+**Affiliation:** an institution
 
-**ORCID:** 0000-0001-5629-6857

@@ -3,8 +3,7 @@ title: "Demo 46: Embedding-swap cosine shift (teaching toy)"
 message: Teaching demo with synthetic vectors only.
 type: software
 authors:
-  - family-names: Radanliev
-    given-names: Petar
+  - name: "Agentic Security Demos Contributors"
 license: MIT
 keywords:
   - teaching

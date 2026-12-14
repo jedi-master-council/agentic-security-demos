@@ -34,7 +34,6 @@ Ease disclaimer: nearly linearly separable bag-of-words upper bound — **not** 
 ## C. Nemotron IPI corpus — offline dual-reporting plan (CPU / Mac later)
 
 **Hub:** `nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1`  
-**Inspected via HF MCP** (`@Radanliev`), 2026-09-20: config `default` / split `train` ≈ 1.3K rows, ~9.8 MB parquet.
 
 **Schema relevant to dual metrics:**
 

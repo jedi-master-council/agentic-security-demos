@@ -6,8 +6,6 @@
 
 **Keywords:** access control, segregation of duties, role-based access control, IT audit, control effectiveness
 
-**Author:** Petar Radanliev
 
-**Affiliation:** The Open University
+**Affiliation:** an institution
 
-**ORCID:** 0000-0001-5629-6857

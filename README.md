@@ -46,6 +46,8 @@ Each teaching demo is a small, self-contained experiment. Start with the title a
 
 **A good study loop for any demo:** predict the result first, run the synthetic fixture, compare the evidence with your prediction, identify the control that mattered, then write down one way the same failure could appear in a real deployment and one test that would catch it.
 
+![How a teaching demo works: synthetic input, agent, tools, guard checks and an evidence-backed verdict](assets/teaching-flow.svg)
+
 ## 🎯 Demos
 
 | # | Demo | Focus | Status |
@@ -94,10 +96,10 @@ Each teaching demo is a small, self-contained experiment. Start with the title a
 | 42 | **Patch Lifecycle** | Vulnerability lifecycle and patch adoption lag | 🟢 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
 | 43 | **Terms Coding** | Accountability in platform terms; confirmation steps missing from state-altering tool schemas | 🟢 <a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">WWW</a> |
 | 44 | **Toolflow Taint** | Cross-tool dataflow integrity tracking | 🟢 <a href="https://eurosp2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">EuroS&P</a> |
-| 45 | **Exact Nulls for Localisation Claims** | Exact nulls for localisation claims; teaching extract of the research version | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
-| 46 | **Embedding-swap Cosine Shift** | `1 − cosine` shift against the frozen mean 0.1222; teaching extract of the research version | 🟢 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
-| 47 | **Pre-reveal Seal** | Pre-reveal hash of a localisation commitment; teaching extract of the research version | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
-| 48 | **OAuth Over-privilege** | OAuth scope over-privilege and scope creep; teaching extract of the research version | 🔵 <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> |
+| 45 | **Exact Nulls** | Exact nulls for localisation claims | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
+| 46 | **Embedding Shift** | `1 − cosine` shift against the frozen mean 0.1222 | 🟢 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
+| 47 | **Pre-reveal Seal** | Pre-reveal hash of a localisation commitment | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
+| 48 | **OAuth Over-privilege** | OAuth scope over-privilege and scope creep | 🔵 <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> |
 | 49 | **Tier Fallback** | Authority invariance when an orchestrator changes model tier mid-task | 🟡 <a href="https://csf2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">CSF Winter</a> |
 | 50 | **Budget Delegation** | Token and cost budgets conserved across a multi-agent delegation tree | 🟢 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS R2</a> |
 | 51 | **Guardrail Equity** | Accessibility-related false-positive disparity in input guardrails | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
@@ -106,15 +108,15 @@ Each teaching demo is a small, self-contained experiment. Start with the title a
 | 54 | **Stress Transfer** | A detector that passes in-distribution stress items fails under shift | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
 | 55 | **Scaffolding Retention** | Analytic power for an immediate versus residual two-arm contrast | 🔵 <a href="https://rr.peercommunityin.org/" target="_blank" rel="noopener noreferrer">Stage 1 Registered Report (PCI RR)</a> |
 | 56 | **Learning Meta-analysis** | Inverse-variance fixed-effect summary of synthetic study rows | 🔵 <a href="https://journals.sagepub.com/toc/cam/current" target="_blank" rel="noopener noreferrer">Campbell Systematic Reviews</a> |
-| 57 | **Governance Corpus** | Codebook validation and rater agreement on synthetic HE policy excerpts | 🔵 <a href="https://cscw.acm.org/rolling.html" target="_blank" rel="noopener noreferrer">CSCW</a> |
-| 58 | **Work Exposure** | Task-level exposure and an agentic-action share for synthetic HE roles | 🔵 <a href="https://www.sciencedirect.com/journal/technological-forecasting-and-social-change" target="_blank" rel="noopener noreferrer">TFSC / HE Journal (rolling)</a> |
+| 57 | **Governance Corpus** | Codebook validation and rater agreement on synthetic policy excerpts | 🔵 <a href="https://cscw.acm.org/rolling.html" target="_blank" rel="noopener noreferrer">CSCW</a> |
+| 58 | **Work Exposure** | Task-level exposure and an agentic-action share for synthetic roles | 🔵 <a href="https://www.sciencedirect.com/journal/technological-forecasting-and-social-change" target="_blank" rel="noopener noreferrer">TFSC (rolling)</a> |
 | 59 | **Foresight Delphi** | Median, IQR and consensus on synthetic ratings bound to a briefing hash | 🔵 <a href="https://www.sciencedirect.com/journal/technological-forecasting-and-social-change" target="_blank" rel="noopener noreferrer">Technological Forecasting &amp; Social Change</a> |
 | 60 | **EngBio Battery** | Score three synthetic analysis tasks against predeclared references | 🔵 <a href="https://jmlr.org/tmlr/" target="_blank" rel="noopener noreferrer">TMLR</a> |
 | 61 | **Re-execution Checks** | Re-execution and number-provenance checks of agent-written analyses | 🟡 <a href="https://icml.cc/Conferences/2027/CallForPapers" target="_blank" rel="noopener noreferrer">ICML 2027</a> |
 | 62 | **LLM Learner Policy** | Schema adherence, persona sensitivity and calibration of an LLM learner policy against baselines | 🟡 <a href="https://educationaldatamining.org/edm2027/call-for-papers/" target="_blank" rel="noopener noreferrer">EDM 2027</a> |
-| 63 | **Policy-Coding Reliability** | How reliably two model families code public institutional AI policies across two archive waves | 🔵 <a href="https://link.springer.com/journal/10676" target="_blank" rel="noopener noreferrer">Ethics &amp; Information Technology</a> |
+| 63 | **Policy-Coding Reliability** | How reliably two model families code public AI policies across two archive waves | 🔵 <a href="https://link.springer.com/journal/10676" target="_blank" rel="noopener noreferrer">Ethics &amp; Information Technology</a> |
 | 64 | **Socratic Answer Guard** | Calibration of an answer guard on scripted adversarial learner dialogues | 🟡 <a href="https://aied-conference.org/2027/call-for-papers/main-track" target="_blank" rel="noopener noreferrer">AIED 2027</a> |
-| 65 | **Security–Education Bibliometrics** | Registered bibliometric screen of UK agentic-security and AI-education co-authorship, 2023–2026 | 🔵 <a href="https://link.springer.com/journal/11192" target="_blank" rel="noopener noreferrer">Scientometrics</a> |
+| 65 | **Security–Education Bibliometrics** | Bibliometric screen of agentic-security and AI-education co-authorship | 🔵 <a href="https://link.springer.com/journal/11192" target="_blank" rel="noopener noreferrer">Scientometrics</a> |
 | 66 | **QPU Budget Arms** | Accepted results per simulated QPU-second across three workflow arms | 🔵 <a href="https://qce.quantum.ieee.org/" target="_blank" rel="noopener noreferrer">IEEE QCE 2027</a> |
 | 67 | **Multi-Table Memorisation Probe** | Row and cross-table completion against a remapped-table null | 🟡 <a href="https://www.jair.org/" target="_blank" rel="noopener noreferrer">JAIR</a> |
 | 68 | **Identifier Filter** | Span recall, residue and k = 1 re-identification after redaction | 🟡 <a href="https://bera-journals.onlinelibrary.wiley.com/journal/14678535" target="_blank" rel="noopener noreferrer">British Journal of Educational Technology</a> |

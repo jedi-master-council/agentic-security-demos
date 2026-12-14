@@ -95,6 +95,3 @@ B and C are sequential fallbacks: each is used only after the previous option's 
 | Python | 3.11+ (standard library only) |
 | Command | `make demo DEMO=66` |
 
-## Author
-
-Petar Radanliev, The Open University (ORCID [0000-0001-5629-6857](https://orcid.org/0000-0001-5629-6857)).
