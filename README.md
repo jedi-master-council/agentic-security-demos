@@ -4,7 +4,7 @@
 
 <h1 align="center">Agentic AI Security Demos</h1>
 <p align="center">
-  <strong>98 reproducible demos for agentic AI security — 93 teaching demos and five pilot extracts. Learn by running small, offline experiments on prompt injection, tool authority, supply chains, memory, provenance and evaluation. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
+  <strong>116 listed demos for agentic AI security — 93 teaching demos, five pilot extracts and 18 additional entries. Learn by running small, offline experiments on prompt injection, tool authority, supply chains, memory, provenance and evaluation. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
 </p>
 
 > **Teaching demos, not publications.** A demo may later become a paper; none is a publication claim. Venue names are intended targets only. Fixtures are synthetic and run offline.
