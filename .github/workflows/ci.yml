@@ -117,7 +117,8 @@ jobs:
       - name: Run all demos and verify deterministic output
         run: |
           make setup
-          for demo in $(seq -w 1 116); do
+          for demo in $(seq 1 116); do
+            demo=$(printf '%02d' "$demo")
             echo "=== Running demo-$demo ==="
             set -o pipefail; make demo DEMO=$demo 2>&1 | tail -20
             echo ""
