@@ -1,0 +1,11 @@
+demo: 107
+slug: disinformation-attacks
+title: "Disinformation Attacks"
+option_a:
+  venue: "Journal of Cybersecurity"
+option_b:
+  markdown: "Backup: Computers & Security"
+  constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: ACM Digital Threats: Research and Practice"
+  constraint: "Use only after option B's official notification."

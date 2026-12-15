@@ -1,0 +1,11 @@
+demo: 113
+slug: navigation-trust
+title: "Navigation Trust"
+option_a:
+  venue: "Autonomous Robots"
+option_b:
+  markdown: "Backup: Robotics and Autonomous Systems"
+  constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: ACM Transactions on Human-Robot Interaction"
+  constraint: "Use only after option B's official notification."

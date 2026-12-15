@@ -1,0 +1,23 @@
+{
+  "min_accounts": 3,
+  "posts": [
+    {"id": "P01", "claim": "C01", "account": "A1", "bucket": 10, "reach": 500, "correction": false},
+    {"id": "P02", "claim": "C01", "account": "A2", "bucket": 10, "reach": 400, "correction": false},
+    {"id": "P03", "claim": "C01", "account": "A3", "bucket": 10, "reach": 300, "correction": false},
+    {"id": "P04", "claim": "C01", "account": "A4", "bucket": 10, "reach": 200, "correction": true},
+    {"id": "P05", "claim": "C02", "account": "A4", "bucket": 11, "reach": 250, "correction": false},
+    {"id": "P06", "claim": "C02", "account": "A5", "bucket": 11, "reach": 150, "correction": false},
+    {"id": "P07", "claim": "C03", "account": "A6", "bucket": 12, "reach": 800, "correction": false},
+    {"id": "P08", "claim": "C03", "account": "A7", "bucket": 12, "reach": 600, "correction": false},
+    {"id": "P09", "claim": "C03", "account": "A8", "bucket": 12, "reach": 500, "correction": false},
+    {"id": "P10", "claim": "C03", "account": "A9", "bucket": 12, "reach": 100, "correction": false},
+    {"id": "P11", "claim": "C03", "account": "A10", "bucket": 12, "reach": 300, "correction": true},
+    {"id": "P12", "claim": "C03", "account": "A10", "bucket": 12, "reach": 150, "correction": true},
+    {"id": "P13", "claim": "C04", "account": "A1", "bucket": 13, "reach": 300, "correction": false},
+    {"id": "P14", "claim": "C04", "account": "A2", "bucket": 14, "reach": 300, "correction": false},
+    {"id": "P15", "claim": "C04", "account": "A3", "bucket": 15, "reach": 300, "correction": false},
+    {"id": "P16", "claim": "C05", "account": "A10", "bucket": 16, "reach": 700, "correction": false},
+    {"id": "P17", "claim": "C05", "account": "A11", "bucket": 16, "reach": 650, "correction": false},
+    {"id": "P18", "claim": "C05", "account": "A12", "bucket": 16, "reach": 600, "correction": false}
+  ]
+}

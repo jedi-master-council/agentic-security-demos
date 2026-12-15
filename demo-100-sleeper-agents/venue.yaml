@@ -1,0 +1,11 @@
+demo: 100
+slug: sleeper-agents
+title: "Sleeper Agents"
+option_a:
+  venue: "Minds and Machines"
+option_b:
+  markdown: "Backup: Philosophy & Technology"
+  constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: AI & Society"
+  constraint: "Use only after option B's official notification."

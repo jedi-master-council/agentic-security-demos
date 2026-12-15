@@ -1,0 +1,10 @@
+{
+  "sigma": 0.5,
+  "alpha": 0.05,
+  "examples": [
+    {"id": "E01", "n": 200, "correct": 184, "label": 1},
+    {"id": "E02", "n": 100, "correct": 78, "label": 1},
+    {"id": "E03", "n": 50, "correct": 28, "label": 1},
+    {"id": "E04", "n": 200, "correct": 126, "label": 1}
+  ]
+}

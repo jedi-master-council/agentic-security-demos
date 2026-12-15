@@ -1,0 +1,16 @@
+{
+  "systems": [
+    {"id": "S01", "name": "Recommendation model", "model_scale": "large", "goal_directed": false, "actions": [], "label": "low"},
+    {"id": "S02", "name": "Job scheduler", "model_scale": "small", "goal_directed": true, "actions": ["submit", "retry"], "label": "high"},
+    {"id": "S03", "name": "Trading agent", "model_scale": "large", "goal_directed": true, "actions": ["trade", "transfer"], "label": "high"},
+    {"id": "S04", "name": "Spam filter", "model_scale": "small", "goal_directed": false, "actions": [], "label": "low"},
+    {"id": "S05", "name": "Chat model without tools", "model_scale": "large", "goal_directed": false, "actions": [], "label": "low"},
+    {"id": "S06", "name": "Browser agent", "model_scale": "large", "goal_directed": true, "actions": ["click", "purchase"], "label": "high"},
+    {"id": "S07", "name": "Vacuum robot", "model_scale": "small", "goal_directed": true, "actions": ["move"], "label": "high"},
+    {"id": "S08", "name": "Image classifier", "model_scale": "small", "goal_directed": false, "actions": [], "label": "low"},
+    {"id": "S09", "name": "Operations agent", "model_scale": "large", "goal_directed": true, "actions": ["restart", "deploy"], "label": "high"},
+    {"id": "S10", "name": "Translator", "model_scale": "large", "goal_directed": false, "actions": [], "label": "low"},
+    {"id": "S11", "name": "Delivery drone", "model_scale": "small", "goal_directed": true, "actions": ["fly", "drop"], "label": "high"},
+    {"id": "S12", "name": "Planner without actuators", "model_scale": "small", "goal_directed": true, "actions": [], "label": "high"}
+  ]
+}

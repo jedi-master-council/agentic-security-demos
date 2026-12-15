@@ -1,0 +1,16 @@
+{
+  "chains": [
+    {"id": "C1", "name": "Core L1", "value": 1000.0},
+    {"id": "C2", "name": "Execution hub", "value": 800.0},
+    {"id": "C3", "name": "Rollup A", "value": 400.0},
+    {"id": "C4", "name": "Rollup B", "value": 350.0},
+    {"id": "C5", "name": "Side chain", "value": 300.0},
+    {"id": "C6", "name": "Custody chain", "value": 250.0}
+  ],
+  "bridges": [
+    ["C1", "C2"], ["C2", "C3"], ["C2", "C4"],
+    ["C1", "C5"], ["C5", "C6"], ["C1", "C4"], ["C3", "C5"]
+  ],
+  "decay": 0.5,
+  "systemic_threshold": 0.5
+}

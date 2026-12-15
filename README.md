@@ -4,7 +4,7 @@
 
 <h1 align="center">Agentic AI Security Demos</h1>
 <p align="center">
-  <strong>116 listed demos for agentic AI security — 93 teaching demos, five pilot extracts and 18 additional entries. Learn by running small, offline experiments on prompt injection, tool authority, supply chains, memory, provenance and evaluation. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
+  <strong>116 listed demos for agentic AI security — 111 teaching demos and five pilot extracts. Learn by running small, offline experiments on prompt injection, tool authority, supply chains, memory, provenance and evaluation. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
 </p>
 
 > **Teaching demos, not publications.** A demo may later become a paper; none is a publication claim. Venue names are intended targets only. Fixtures are synthetic and run offline.
@@ -43,6 +43,8 @@ Each teaching demo is a small, self-contained experiment. Start with the title a
 | **Evaluation that can fail** | Demos 03, 11, 13, 14, 17, 80–82, 88 | Denominators, leakage, calibration, benchmark shift and why a perfect score can still prove very little. |
 | **Detection, measurement and reliability** | Demos 07, 10, 15, 20, 23, 73–79, 84, 93 | Building measurable detectors, reading uncertainty honestly, and designing pipelines that degrade safely. |
 | **People, education and trust** | Demos 65, 90–92, 94–98 | Tutor fidelity, feedback quality, delegated action and the human judgements wrapped around automated systems. |
+| **Governance, agency and trust** | Demos 99, 100, 104, 105, 113, 114 | Safeguards, trigger conditions, goal-directed action, shadow use, asymmetric trust and rogue-machine detection. |
+| **Attribution, robustness and resilience** | Demos 101–103, 106–112, 115, 116 | Change points, attribution to objects, stored programmes, autonomous reach, disinformation, Shapley blame, certified bounds, cascades, escalation and quantum exposure. |
 
 **A good study loop for any demo:** predict the result first, run the synthetic fixture, compare the evidence with your prediction, identify the control that mattered, then write down one way the same failure could appear in a real deployment and one test that would catch it.
 
@@ -150,10 +152,28 @@ Each teaching demo is a small, self-contained experiment. Start with the title a
 | 96 | **Socratic Fidelity** | Deterministic answer-key guard on scripted tutor dialogues, with its sign miss | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-education" target="_blank" rel="noopener noreferrer">Computers &amp; Education</a> |
 | 97 | **Delegated Action** | What published rules say an AI system may do, coded by two readers | 🔵 <a href="https://link.springer.com/journal/10734" target="_blank" rel="noopener noreferrer">Higher Education</a> |
 | 98 | **Pre-Commitment Check** | Constraint check against negotiation-manipulation attacks | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">Journal of Cybersecurity</a> |
+| 99 | **Kill-Switch Dilemma** | Recorded safeguard removal and attribution of AI harm | 🔵 <a href="https://link.springer.com/journal/146" target="_blank" rel="noopener noreferrer">AI &amp; Society</a> |
+| 100 | **Sleeper Agents** | A trigger-conditioned behaviour probe on synthetic refusal logs | 🔵 <a href="https://link.springer.com/journal/11023" target="_blank" rel="noopener noreferrer">Minds and Machines</a> |
+| 101 | **Without AI** | Change points in scale and organising form across a small corpus | 🔵 <a href="https://www.sciencedirect.com/journal/futures" target="_blank" rel="noopener noreferrer">Futures</a> |
+| 102 | **Attraction to Objects** | Agency and reciprocity attributed to made objects in a small corpus | 🔵 <a href="https://link.springer.com/journal/11023" target="_blank" rel="noopener noreferrer">Minds and Machines</a> |
+| 103 | **Stored Programmes** | Gear ratios, periods and a copied tooth count in mechanical devices | 🔵 <a href="https://www.tandfonline.com/journals/ghat20/about-this-journal" target="_blank" rel="noopener noreferrer">History and Technology</a> |
+| 104 | **Agency Is the Threat** | Goal-directed action versus model scale in threat classification | 🔵 <a href="https://link.springer.com/journal/146" target="_blank" rel="noopener noreferrer">AI &amp; Society</a> |
+| 105 | **Shadow AI** | Unsanctioned tool use and the accountability gap left by a gate | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-security" target="_blank" rel="noopener noreferrer">Computers &amp; Security</a> |
+| 106 | **Autonomous Malware** | Reach and speed on a segmented network; the edge an agent chooses | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-security" target="_blank" rel="noopener noreferrer">Computers &amp; Security</a> |
+| 107 | **Disinformation Attacks** | Coordination, reach and the limit of corrections | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">Journal of Cybersecurity</a> |
+| 108 | **Atlas of Misalignment** | Coverage and empty cells in a misalignment case matrix | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-security" target="_blank" rel="noopener noreferrer">Computers &amp; Security</a> |
+| 109 | **Causal Attribution** | Shapley values split responsibility where first-cause blame does not | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">Journal of Cybersecurity</a> |
+| 110 | **Certified Robustness** | Randomised smoothing and exact certified bounds | 🔵 <a href="https://link.springer.com/journal/10994" target="_blank" rel="noopener noreferrer">Machine Learning</a> |
+| 111 | **GNN Cascade Awareness** | Fixed-weight message passing compared with a degree baseline | 🔵 <a href="https://www.sciencedirect.com/journal/electric-power-systems-research" target="_blank" rel="noopener noreferrer">Electric Power Systems Research</a> |
+| 112 | **MARL Escalation** | Independent Q-learning and the cost of aggression | 🔵 <a href="https://link.springer.com/journal/10994" target="_blank" rel="noopener noreferrer">Machine Learning</a> |
+| 113 | **Navigation Trust** | Asymmetric trust updates on a noisy guide | 🔵 <a href="https://link.springer.com/journal/10514" target="_blank" rel="noopener noreferrer">Autonomous Robots</a> |
+| 114 | **Rogue Machines** | Out-of-purpose actions versus windowed purpose drift | 🔵 <a href="https://www.sciencedirect.com/journal/artificial-intelligence" target="_blank" rel="noopener noreferrer">Artificial Intelligence</a> |
+| 115 | **Bitcoin and Quantum** | UTXO category exposure and a hypothetical qubit/time scenario table | 🔵 <a href="https://www.sciencedirect.com/journal/journal-of-financial-stability" target="_blank" rel="noopener noreferrer">Journal of Financial Stability</a> |
+| 116 | **Cross-Chain Quantum** | Propagation, shared exposure and single points of failure in a bridge graph | 🔵 <a href="https://www.sciencedirect.com/journal/journal-of-information-security-and-applications" target="_blank" rel="noopener noreferrer">Journal of Information Security and Applications</a> |
 
 Use the **Focus** column as a learning prompt: it names the security question each demo lets you test, not just the topic it covers. Titles stay descriptive so learners and instructors can find the right exercise quickly; the venue table below is kept separate and generic.
 
-Each demo is self-contained and reproducible. The 93 teaching demos open with a **How it works** section: a procedure figure, a step-by-step list mapped to files, and a worked example from the demo's own output. Figures rebuild with `python3 tools/figures/build.py` (see `tools/figures/README.md`). The five pilot extracts (94–98) use the same offline test pattern and write their evidence as JSON, without a procedure figure. Every demo has:
+Each demo is self-contained and reproducible. Teaching demos 01–93 open with a **How it works** section: a procedure figure, a step-by-step list mapped to files, and a worked example from the demo's own output. Figures rebuild with `python3 tools/figures/build.py` (see `tools/figures/README.md`). Teaching extracts 99–116 open with a **How it works** section mapped to the demo's script and write a pass rule and lesson to `results/`. The five pilot extracts (94–98) use the same offline test pattern and write their evidence as JSON, without a procedure figure. Every demo has:
 
 - 📦 Frozen dependencies and environment specs
 - 📊 Pre-computed evidence (JSON)
@@ -177,7 +197,7 @@ pip install -e ".[dev]"
 # Run every demo's test suite
 make test
 
-# Run one demo's suite (folders demo-01 … demo-98)
+# Run one demo's suite (folders demo-01 … demo-116)
 make test DEMO=01
 ```
 
@@ -194,7 +214,7 @@ cd agentic-security-demos
 ```
 
 Check that you are in the right place: `pwd` ends with `agentic-security-demos`
-and `ls` shows `demo-01-blind-verification` … `demo-98-precommitment-negotiation-check`.
+and `ls` shows `demo-01-blind-verification` … `demo-116-crosschain-quantum`.
 `cd demo-01-blind-verification` only works **after** the `cd` above; from your
 home folder it fails with `no such file or directory`.
 
@@ -211,6 +231,7 @@ make demo DEMO=07
 make demo DEMO=90
 make demo DEMO=93
 make demo DEMO=98
+make demo DEMO=116
 
 make test DEMO=01
 
@@ -220,7 +241,7 @@ make verify-safety
 ```
 
 Demo 01 is Blind Verification, 04 Prompt Injection & Tool Authority, 07 Malware
-Triage and 90 The Unread Manual. Replace `DEMO=01` with any folder number from 01 to 98.
+Triage and 90 The Unread Manual. Replace `DEMO=01` with any folder number from 01 to 116.
 
 Lines beginning with `#` elsewhere in this repository are comments. An
 interactive zsh does **not** treat `#` as a comment, so pasting a comment line
@@ -228,8 +249,10 @@ fails with `command not found: #`. Run `setopt interactive_comments` once (and
 add it to `~/.zshrc`) if you want to paste blocks with comments, or paste only
 the command lines.
 
-Demos 91–93 are journal-first studies and 94–98 are public teaching extracts of research
-pilots; the teaching versions here are simplified, synthetic extracts of the research procedure.
+Demos 91–93 are journal-first studies, 94–98 are public teaching extracts of research
+pilots, and 99–116 are public teaching extracts of further studies in the research
+programme; the teaching versions here are simplified, synthetic extracts of the research
+procedure.
 
 To work inside one demo instead, `cd demo-06-reconscope` and follow its
 `INSTRUCTIONS.md`. Every such file opens with a "Where to run this" note and a

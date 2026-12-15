@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (demos 99–116 as public teaching demos, 15 December 2026)
+- Added 18 public teaching demos, numbered 99–116: kill-switch dilemma, sleeper agents, without-AI change points, attraction to objects, stored programmes in mechanical devices, agency as the threat, shadow AI, autonomous malware, disinformation attacks, misalignment atlas, causal attribution with Shapley values, certified robustness, GNN cascade awareness, MARL escalation, navigation trust, rogue machines, Bitcoin quantum exposure and cross-chain quantum propagation.
+- Each demo has a synthetic fixture, a standard-library deterministic script, a `results/*.json` pass rule, 8 tests, `README.md`, `INSTRUCTIONS.md`, `CITATION.cff`, `venue.yaml`, a `Makefile`, a demo page under `docs/demos/`, and a `mkdocs.yml` navigation entry. The catalogue is now 116 demos: 111 teaching demos and five pilot extracts.
+- Updated the root `Makefile` with the new demo directories and per-demo targets through 116 (also restoring the missing demo-61 to demo-65 targets), the CI reproducibility loop, `tools/check_instructions.py` (requires numbers 01–116), the README demo table and counts, `docs/index.md`, `docs/demos/overview.md`, `docs/getting-started/`, the course setup counts, `CONTRIBUTING.md`, `RELEASE_TEMPLATE.md` and the changelog mirror. The full suite is now 1,088 tests (1,087 passed, 1 expected `xfailed`).
+
 ### Changed (portfolio sync, 12 December 2026)
 - Re-fetched and checked all 98 demo repositories against GitHub and GitLab. Eighty fast-forward pushes across 40 repositories brought 830 local-branch/remote pairs level, and both hosts now carry identical branch sets. No force-push, history rewrite or branch deletion was used.
 - Uncommitted working files in 74 repositories were left untouched under the 11 December sync rule. Demo 61's `main` remains diverged (38 commits ahead, 36 behind) and was skipped for author reconciliation; demo 37's stray `core.fsmonitor=false` branch was not pushed.

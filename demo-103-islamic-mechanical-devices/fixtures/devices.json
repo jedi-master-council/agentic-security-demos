@@ -1,0 +1,8 @@
+{
+  "devices": [
+    {"id": "D01", "name": "Banu Musa lamp", "stages": [[12, 36], [10, 20]], "described_period": 6},
+    {"id": "D02", "name": "al-Jazari pitcher", "stages": [[8, 32], [16, 24], [9, 18]], "described_period": 12},
+    {"id": "D03", "name": "Water clock", "stages": [[10, 30], [12, 36], [15, 40]], "described_period": 12},
+    {"id": "D04", "name": "Flute automaton", "stages": [[9, 27]], "described_period": 3}
+  ]
+}

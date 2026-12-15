@@ -1,0 +1,11 @@
+demo: 109
+slug: causal-attribution
+title: "Causal Attribution"
+option_a:
+  venue: "Journal of Cybersecurity"
+option_b:
+  markdown: "Backup: Computers & Security"
+  constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: Expert Systems with Applications"
+  constraint: "Use only after option B's official notification."

@@ -1,0 +1,94 @@
+{
+  "change_points": [
+    1945,
+    1991,
+    2012,
+    2022
+  ],
+  "episodes": [
+    {
+      "id": "E01",
+      "year": 1914,
+      "technology": "railway",
+      "organisation": "state",
+      "lethality": 12
+    },
+    {
+      "id": "E02",
+      "year": 1918,
+      "technology": "radio",
+      "organisation": "state",
+      "lethality": 15
+    },
+    {
+      "id": "E03",
+      "year": 1939,
+      "technology": "railway",
+      "organisation": "state",
+      "lethality": 18
+    },
+    {
+      "id": "E04",
+      "year": 1945,
+      "technology": "nuclear",
+      "organisation": "state",
+      "lethality": 45
+    },
+    {
+      "id": "E05",
+      "year": 1955,
+      "technology": "nuclear",
+      "organisation": "state",
+      "lethality": 42
+    },
+    {
+      "id": "E06",
+      "year": 1970,
+      "technology": "radio",
+      "organisation": "network",
+      "lethality": 30
+    },
+    {
+      "id": "E07",
+      "year": 1985,
+      "technology": "cyber",
+      "organisation": "network",
+      "lethality": 28
+    },
+    {
+      "id": "E08",
+      "year": 1995,
+      "technology": "cyber",
+      "organisation": "network",
+      "lethality": 32
+    },
+    {
+      "id": "E09",
+      "year": 2005,
+      "technology": "cyber",
+      "organisation": "network",
+      "lethality": 29
+    },
+    {
+      "id": "E10",
+      "year": 2015,
+      "technology": "cyber",
+      "organisation": "individual",
+      "lethality": 35
+    },
+    {
+      "id": "E11",
+      "year": 2022,
+      "technology": "ai",
+      "organisation": "network",
+      "lethality": 33
+    },
+    {
+      "id": "E12",
+      "year": 2024,
+      "technology": "ai",
+      "organisation": "individual",
+      "lethality": 38
+    }
+  ]
+}

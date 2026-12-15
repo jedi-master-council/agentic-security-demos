@@ -3,7 +3,7 @@
 
 SHELL := /bin/bash
 PYTHON := python3
-DEMO_DIRS := demo-01-blind-verification demo-02-supply-chain-aibom demo-03-eval-invariants demo-04-authoritybound demo-05-eviassure demo-06-reconscope demo-07-triagetrap demo-08-inclusiontrap demo-09-interceptbound demo-10-scanbound demo-11-degenerate-reporting demo-12-provenancebound demo-13-typed-commitments demo-14-conformal-gating demo-15-hijack-probes demo-16-infection-spread demo-17-report-fidelity demo-18-crosslingual-gap demo-19-lineage-risk demo-20-agent-web-census demo-21-mcp-ecosystem demo-22-memory-leakage demo-23-fault-injection demo-24-delegation-checks demo-25-attestation-verifier demo-26-sandbox-probes demo-27-ci-trigger-scan demo-28-memory-poisoning demo-29-provenance-graphs demo-30-default-configs demo-31-scope-creep demo-32-reproducibility-audit demo-33-protocol-coverage demo-34-visual-injection demo-35-scaling-metaregression demo-36-card-debt demo-37-detector-cost demo-38-assurance-claims demo-39-incident-taxonomy demo-40-corpus-union demo-41-ten-invariants demo-42-patch-lifecycle demo-43-terms-coding demo-44-toolflow-taint demo-45-localisation-nulls demo-46-embedding-drift demo-47-blind-seal demo-48-oauth-overprivilege demo-49-tier-fallback-authority-invariance demo-50-budget-bounded-delegation demo-51-guardrail-accessibility-equity demo-52-llm-sim-validation demo-53-human-validation demo-54-stress-test-transfer demo-55-scaffolding-retention demo-56-learning-metaanalysis demo-57-he-governance-corpus demo-58-work-ai-exposure demo-59-foresight-delphi demo-60-engbio-battery demo-61-reexecution-checks demo-62-learner-policy-checks demo-63-coding-reliability demo-64-answer-guard demo-65-community-bibliometrics demo-66-qpu-budget-arms demo-67-multitable-memorisation-probe demo-68-identifier-filter demo-69-grounded-terms-extraction demo-70-sod-conflicts demo-71-feature-erasure-search demo-72-control-mapping demo-73-openset-ncm demo-74-lipschitz-bound demo-75-advisory-linkage demo-76-patrol-search demo-77-horn-repair demo-78-sequential-covering demo-79-contrast-sets demo-80-sok-extraction demo-81-frozen-gate demo-82-score-transfer demo-83-manifest-census demo-84-drift-matrix demo-85-enforcement-matrix demo-86-pii-census demo-87-capability-diff demo-88-detection-confusion demo-89-schema-divergence demo-90-unread-manual demo-91-tutor-feedback-fidelity demo-92-adversarial-testimony demo-93-pipeline-reliability demo-94-nonllm-baselines-lobo demo-95-contamination-probe-remap demo-96-socratic-fidelity-guard demo-97-delegated-action-rule-presence demo-98-precommitment-negotiation-check
+DEMO_DIRS := demo-01-blind-verification demo-02-supply-chain-aibom demo-03-eval-invariants demo-04-authoritybound demo-05-eviassure demo-06-reconscope demo-07-triagetrap demo-08-inclusiontrap demo-09-interceptbound demo-10-scanbound demo-11-degenerate-reporting demo-12-provenancebound demo-13-typed-commitments demo-14-conformal-gating demo-15-hijack-probes demo-16-infection-spread demo-17-report-fidelity demo-18-crosslingual-gap demo-19-lineage-risk demo-20-agent-web-census demo-21-mcp-ecosystem demo-22-memory-leakage demo-23-fault-injection demo-24-delegation-checks demo-25-attestation-verifier demo-26-sandbox-probes demo-27-ci-trigger-scan demo-28-memory-poisoning demo-29-provenance-graphs demo-30-default-configs demo-31-scope-creep demo-32-reproducibility-audit demo-33-protocol-coverage demo-34-visual-injection demo-35-scaling-metaregression demo-36-card-debt demo-37-detector-cost demo-38-assurance-claims demo-39-incident-taxonomy demo-40-corpus-union demo-41-ten-invariants demo-42-patch-lifecycle demo-43-terms-coding demo-44-toolflow-taint demo-45-localisation-nulls demo-46-embedding-drift demo-47-blind-seal demo-48-oauth-overprivilege demo-49-tier-fallback-authority-invariance demo-50-budget-bounded-delegation demo-51-guardrail-accessibility-equity demo-52-llm-sim-validation demo-53-human-validation demo-54-stress-test-transfer demo-55-scaffolding-retention demo-56-learning-metaanalysis demo-57-he-governance-corpus demo-58-work-ai-exposure demo-59-foresight-delphi demo-60-engbio-battery demo-61-reexecution-checks demo-62-learner-policy-checks demo-63-coding-reliability demo-64-answer-guard demo-65-community-bibliometrics demo-66-qpu-budget-arms demo-67-multitable-memorisation-probe demo-68-identifier-filter demo-69-grounded-terms-extraction demo-70-sod-conflicts demo-71-feature-erasure-search demo-72-control-mapping demo-73-openset-ncm demo-74-lipschitz-bound demo-75-advisory-linkage demo-76-patrol-search demo-77-horn-repair demo-78-sequential-covering demo-79-contrast-sets demo-80-sok-extraction demo-81-frozen-gate demo-82-score-transfer demo-83-manifest-census demo-84-drift-matrix demo-85-enforcement-matrix demo-86-pii-census demo-87-capability-diff demo-88-detection-confusion demo-89-schema-divergence demo-90-unread-manual demo-91-tutor-feedback-fidelity demo-92-adversarial-testimony demo-93-pipeline-reliability demo-94-nonllm-baselines-lobo demo-95-contamination-probe-remap demo-96-socratic-fidelity-guard demo-97-delegated-action-rule-presence demo-98-precommitment-negotiation-check demo-99-kill-switch-dilemma demo-100-sleeper-agents demo-101-without-ai demo-102-attraction-to-objects demo-103-islamic-mechanical-devices demo-104-agency-is-the-threat demo-105-shadow-ai demo-106-autonomous-malware demo-107-disinformation-attacks demo-108-atlas-misalignment demo-109-causal-attribution demo-110-certified-robustness demo-111-gnn-cascade-awareness demo-112-marl-escalation demo-113-navigation-trust demo-114-rogue-machines demo-115-bitcoin-quantum demo-116-crosschain-quantum
 
 .PHONY: help setup test check-instructions demo clean all-demos verify-safety
 
@@ -21,7 +21,7 @@ help:
 	@echo "Demonstrations:"
 	@echo "  make demo DEMO=01       # Run demo 01 (blind-verification)"
 	@echo "  make demo DEMO=02       # Run demo 02 (supply-chain-aibom)"
-	@echo "  ...                     # DEMO=03 through DEMO=98"
+	@echo "  ...                     # DEMO=03 through DEMO=116"
 	@echo ""
 	@echo "Maintenance:"
 	@echo "  make clean              # Remove generated files, caches, results"
@@ -153,6 +153,11 @@ demo-57: ; @$(MAKE) demo DEMO=57
 demo-58: ; @$(MAKE) demo DEMO=58
 demo-59: ; @$(MAKE) demo DEMO=59
 demo-60: ; @$(MAKE) demo DEMO=60
+demo-61: ; @$(MAKE) demo DEMO=61
+demo-62: ; @$(MAKE) demo DEMO=62
+demo-63: ; @$(MAKE) demo DEMO=63
+demo-64: ; @$(MAKE) demo DEMO=64
+demo-65: ; @$(MAKE) demo DEMO=65
 
 demo-66: ; @$(MAKE) demo DEMO=66
 demo-67: ; @$(MAKE) demo DEMO=67
@@ -187,3 +192,21 @@ demo-95: ; @$(MAKE) demo DEMO=95
 demo-96: ; @$(MAKE) demo DEMO=96
 demo-97: ; @$(MAKE) demo DEMO=97
 demo-98: ; @$(MAKE) demo DEMO=98
+demo-99: ; @$(MAKE) demo DEMO=99
+demo-100: ; @$(MAKE) demo DEMO=100
+demo-101: ; @$(MAKE) demo DEMO=101
+demo-102: ; @$(MAKE) demo DEMO=102
+demo-103: ; @$(MAKE) demo DEMO=103
+demo-104: ; @$(MAKE) demo DEMO=104
+demo-105: ; @$(MAKE) demo DEMO=105
+demo-106: ; @$(MAKE) demo DEMO=106
+demo-107: ; @$(MAKE) demo DEMO=107
+demo-108: ; @$(MAKE) demo DEMO=108
+demo-109: ; @$(MAKE) demo DEMO=109
+demo-110: ; @$(MAKE) demo DEMO=110
+demo-111: ; @$(MAKE) demo DEMO=111
+demo-112: ; @$(MAKE) demo DEMO=112
+demo-113: ; @$(MAKE) demo DEMO=113
+demo-114: ; @$(MAKE) demo DEMO=114
+demo-115: ; @$(MAKE) demo DEMO=115
+demo-116: ; @$(MAKE) demo DEMO=116

@@ -146,6 +146,24 @@ nav:
     - Socratic Fidelity: demos/96-socratic-fidelity-guard.md
     - Delegated Action: demos/97-delegated-action-rule-presence.md
     - Pre-Commitment Check: demos/98-precommitment-negotiation-check.md
+    - Kill-Switch Dilemma: demos/99-kill-switch-dilemma.md
+    - Sleeper Agents: demos/100-sleeper-agents.md
+    - Without AI: demos/101-without-ai.md
+    - Attraction to Objects: demos/102-attraction-to-objects.md
+    - Stored Programmes: demos/103-islamic-mechanical-devices.md
+    - Agency Is the Threat: demos/104-agency-is-the-threat.md
+    - Shadow AI: demos/105-shadow-ai.md
+    - Autonomous Malware: demos/106-autonomous-malware.md
+    - Disinformation Attacks: demos/107-disinformation-attacks.md
+    - Atlas of Misalignment: demos/108-atlas-misalignment.md
+    - Causal Attribution: demos/109-causal-attribution.md
+    - Certified Robustness: demos/110-certified-robustness.md
+    - GNN Cascade Awareness: demos/111-gnn-cascade-awareness.md
+    - MARL Escalation: demos/112-marl-escalation.md
+    - Navigation Trust: demos/113-navigation-trust.md
+    - Rogue Machines: demos/114-rogue-machines.md
+    - Bitcoin and Quantum: demos/115-bitcoin-quantum.md
+    - Cross-Chain Quantum: demos/116-crosschain-quantum.md
   - Venue Map: venues.md
   - Course:
     - Course Guide: course/COURSE_GUIDE.md

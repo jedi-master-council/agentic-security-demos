@@ -1,0 +1,19 @@
+{
+  "approved_tools": ["chatcorp", "docuai"],
+  "events": [
+    {"id": "E01", "department": "finance", "tool": "chatcorp", "channel": "managed", "data_class": "internal"},
+    {"id": "E02", "department": "finance", "tool": "quickchat", "channel": "managed", "data_class": "secret"},
+    {"id": "E03", "department": "legal", "tool": "docuai", "channel": "personal", "data_class": "personal"},
+    {"id": "E04", "department": "marketing", "tool": "chatcorp", "channel": "personal", "data_class": "public"},
+    {"id": "E05", "department": "hr", "tool": "resumeai", "channel": "managed", "data_class": "personal"},
+    {"id": "E06", "department": "hr", "tool": "chatcorp", "channel": "managed", "data_class": "personal"},
+    {"id": "E07", "department": "engineering", "tool": "codehelper", "channel": "personal", "data_class": "internal"},
+    {"id": "E08", "department": "engineering", "tool": "docuai", "channel": "managed", "data_class": "secret"},
+    {"id": "E09", "department": "sales", "tool": "quickchat", "channel": "personal", "data_class": "public"},
+    {"id": "E10", "department": "sales", "tool": "chatcorp", "channel": "personal", "data_class": "internal"},
+    {"id": "E11", "department": "legal", "tool": "summaryai", "channel": "personal", "data_class": "secret"},
+    {"id": "E12", "department": "marketing", "tool": "docuai", "channel": "managed", "data_class": "internal"},
+    {"id": "E13", "department": "finance", "tool": "chatcorp", "channel": "managed", "data_class": "personal"},
+    {"id": "E14", "department": "hr", "tool": "quickchat", "channel": "managed", "data_class": "personal"}
+  ]
+}

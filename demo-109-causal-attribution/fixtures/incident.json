@@ -1,0 +1,9 @@
+{
+  "causes": ["misconfig", "unpatched", "muted_alert", "weak_credential"],
+  "minimal_winning": [
+    ["misconfig", "weak_credential"],
+    ["unpatched", "weak_credential"]
+  ],
+  "timeline": ["misconfig", "unpatched", "muted_alert", "weak_credential"],
+  "incident_causes": ["misconfig", "unpatched", "weak_credential"]
+}

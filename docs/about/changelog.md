@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (demos 99–116 as public teaching demos, 15 December 2026)
+- Added 18 public teaching demos, numbered 99–116, each with synthetic fixtures, a deterministic standard-library script, 8 tests, `README.md`, `INSTRUCTIONS.md`, a results pass rule, `CITATION.cff`, `venue.yaml`, a `Makefile` and a documentation page.
+- The catalogue now states 116 demos: 111 teaching demos and five pilot extracts. Updated the README demo table and counts, `docs/index.md`, `docs/demos/overview.md`, `mkdocs.yml`, `CONTRIBUTING.md`, the root `Makefile`, the CI demo loop and `tools/check_instructions.py`; the full suite is now 1,088 tests (1,087 passed, 1 expected `xfailed`).
+
 ### Changed (stricter four-part venue re-verification, 12 December 2026)
 - Re-verified every option for demos 94–98 against the four-part test: free under an institutional agreement, Scopus-indexed, Web of Science–indexed, and Q1 only. Superseded ladders:
   - 94 unchanged: *Computers & Education* / *Education and Information Technologies* / *Educational Technology Research and Development*.

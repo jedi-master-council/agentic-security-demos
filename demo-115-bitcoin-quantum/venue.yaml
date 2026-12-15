@@ -1,0 +1,11 @@
+demo: 115
+slug: bitcoin-quantum
+title: "Bitcoin and Quantum"
+option_a:
+  venue: "Journal of Financial Stability"
+option_b:
+  markdown: "Backup: Computers & Security"
+  constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: Journal of Information Security and Applications"
+  constraint: "Use only after option B's official notification."

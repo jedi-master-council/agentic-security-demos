@@ -1,0 +1,11 @@
+demo: 104
+slug: agency-is-the-threat
+title: "Agency Is the Threat"
+option_a:
+  venue: "AI & Society"
+option_b:
+  markdown: "Backup: Minds and Machines"
+  constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: Ethics and Information Technology"
+  constraint: "Use only after option B's official notification."

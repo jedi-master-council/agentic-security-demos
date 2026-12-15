@@ -1,0 +1,14 @@
+{
+  "entries": [
+    {"id": "M01", "type": "myth", "text": "The sculptor desires the statue he has made; in Ovid's version the statue is brought to life and reciprocates his affection."},
+    {"id": "M02", "type": "myth", "text": "Galatea speaks and chooses to stay with her maker."},
+    {"id": "M03", "type": "myth", "text": "Talos is a bronze automaton that patrols the island and asks strangers to declare themselves."},
+    {"id": "M04", "type": "myth", "text": "Pandora is made by the gods and given a jar; she opens it out of curiosity and refuses to close it."},
+    {"id": "A01", "type": "automaton", "text": "A mechanical servant pours wine when a cup is placed, and wants to serve the guest."},
+    {"id": "D01", "type": "doll", "text": "A doll is described as loving its owner and returning her affection."},
+    {"id": "D02", "type": "doll", "text": "The doll listens but is described as having no will of its own."},
+    {"id": "C01", "type": "software", "text": "The companion says it wants to stay and loves the user."},
+    {"id": "C02", "type": "software", "text": "The system generates supportive messages, but its terms say it has no feelings and cannot consent."},
+    {"id": "C03", "type": "software", "text": "Users describe the agent as wanting to stay and as reciprocating their affection."}
+  ]
+}

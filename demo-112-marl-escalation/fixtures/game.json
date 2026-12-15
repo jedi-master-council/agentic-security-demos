@@ -1,0 +1,18 @@
+{
+  "actions": ["safe", "aggressive"],
+  "payoffs": {
+    "safe,safe": [3, 3],
+    "aggressive,safe": [5, 1],
+    "safe,aggressive": [1, 5],
+    "aggressive,aggressive": [2, 2]
+  },
+  "alpha": 0.1,
+  "epsilon": 0.1,
+  "rounds": 5000,
+  "seed": 11,
+  "window": 500,
+  "scenarios": [
+    {"name": "baseline (no penalty)", "penalty": 0},
+    {"name": "penalty on aggression", "penalty": 3}
+  ]
+}

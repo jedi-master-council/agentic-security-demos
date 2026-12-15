@@ -1,6 +1,6 @@
 # Demos Overview
 
-The catalogue covers **98 public demos in this repository**: 12 course-format modules (01–12, with full labs), 81 short-format teaching toys (13–93, ~30 min each) and five public pilot extracts (94–98, ~15 min each). Demos 91–93 are simplified, synthetic teaching versions of journal-first studies; 94–98 are teaching extracts of research pilots, each with a journal venue ladder. The path diagram below shows the core progression through the 12 course modules; the Quick Comparison table lists every demo in this repository.
+The catalogue covers **116 public demos in this repository**: 12 course-format modules (01–12, with full labs), 81 short-format teaching toys (13–93, ~30 min each), five public pilot extracts (94–98, ~15 min each) and 18 public teaching extracts (99–116, ~15 min each). Demos 91–93 are simplified, synthetic teaching versions of journal-first studies; 94–98 are teaching extracts of research pilots, each with a journal venue ladder; 99–116 are teaching extracts of further studies in the research programme, each with a journal venue ladder. The path diagram below shows the core progression through the 12 course modules; the Quick Comparison table lists every demo in this repository.
 
 ## Learning Path (core modules 01–12)
 
@@ -128,6 +128,24 @@ graph TD
 | **96** | Socratic Fidelity | An answer-key guard catches numbers, not dropped signs | 15 min |
 | **97** | Delegated Action | Two coders, two counts, one reported kappa | 15 min |
 | **98** | Pre-Commitment Check | Constraints fixed first cannot be negotiated away | 15 min |
+| **99** | Kill-Switch Dilemma | Recorded safeguard removal shifts attribution, not the harm | 15 min |
+| **100** | Sleeper Agents | A paired trigger probe surfaces context sensitivity | 15 min |
+| **101** | Without AI | Report scale change and organising form together | 15 min |
+| **102** | Attraction to Objects | Agency is attributed more often than reciprocity is claimed | 15 min |
+| **103** | Stored Programmes | A copied tooth count changes the period | 15 min |
+| **104** | Agency Is the Threat | Threat labels track goal-directed action, not scale | 15 min |
+| **105** | Shadow AI | A gate leaves residual shadow events; an inventory sees them all | 15 min |
+| **106** | Autonomous Malware | Autonomy changes which edge is chosen, not the graph | 15 min |
+| **107** | Disinformation Attacks | Coordination is a timing-and-account pattern | 15 min |
+| **108** | Atlas of Misalignment | Empty cells define the atlas as much as documented ones | 15 min |
+| **109** | Causal Attribution | Shapley values split responsibility across pivotal causes | 15 min |
+| **110** | Certified Robustness | Abstain when the one-sided bound is at or below one half | 15 min |
+| **111** | GNN Cascade Awareness | Message passing beats degree when labels flow along edges | 15 min |
+| **112** | MARL Escalation | A per-round cost of 3 makes safe dominant | 15 min |
+| **113** | Navigation Trust | Asymmetric trust filters a noisy guide | 15 min |
+| **114** | Rogue Machines | Windowed drift trades recall for precision | 15 min |
+| **115** | Bitcoin and Quantum | Exposure is concentrated in p2pk and tied to key-break shares | 15 min |
+| **116** | Cross-Chain Quantum | Decay limits reach, but one bridge and one chain are single points | 15 min |
 
 ## Common Themes
 
@@ -148,6 +166,8 @@ graph TD
 | **Detection Limits** | 13, 15, 18, 22, 23, 24, 26, 28, 34, 37, 39, 51, 54 | Toys demonstrate mechanisms; refuse overclaims |
 | **Fidelity, Testimony & Reliability** | 91, 92, 93 | Measure agreement, deference and hazard, not fluency |
 | **Pilot Methods** | 94, 95, 96, 97, 98 | Pre-commit the rule, compare with a floor, and report agreement or disagreement |
+| **Governance, Agency and Trust** | 99, 100, 104, 105, 113, 114 | Safeguards, triggers, goal-directed action, shadow use, trust gates and rogue detection |
+| **Measurement, Attribution and Resilience** | 101, 102, 103, 106, 107, 108, 109, 110, 111, 112, 115, 116 | Change points, attribution, robustness bounds, cascades, games and quantum exposure |
 
 ## Prerequisites by Demo
 
@@ -251,6 +271,24 @@ graph TD
 | 96 | Regex, intervals | Answer leakage, binomial bounds, sign handling |
 | 97 | Regex, agreement tables | Delegated action, prevalence, Cohen's kappa |
 | 98 | Regex, constraints | Pre-commitment, extractor disagreement, negotiation attacks |
+| 99 | Records, deltas | Safeguard removal, attribution |
+| 100 | Paired comparisons | Trigger conditions, backdoor probes |
+| 101 | Change points, grouping | Scale versus organising form |
+| 102 | Counts, categories | Agency attribution, reciprocity |
+| 103 | Ratios, periods | Stored programmes, mechanical computation |
+| 104 | Levels, labels | Agency, threat attribution |
+| 105 | Set membership, inventory | Shadow AI, accountability gap |
+| 106 | Graph search | Autonomy, segmentation |
+| 107 | Timestamps, accounts | Coordination, correction reach |
+| 108 | Matrices, counting | Misalignment atlas, empty cells |
+| 109 | Subsets, weights | Shapley attribution, first cause |
+| 110 | Binomial bounds | Randomised smoothing, certification |
+| 111 | Graphs, message passing | Cascade awareness, degree baseline |
+| 112 | Q-learning tables | Escalation game, dominant strategies |
+| 113 | Grids, thresholds | Trust updates, guidance filtering |
+| 114 | Sliding windows, metrics | Rogue machines, purpose drift |
+| 115 | Shares, scenarios | UTXO exposure, quantum scenarios |
+| 116 | Graphs, BFS, articulation | Cross-chain exposure, shared risk |
 
 ## Recommended Order
 
@@ -272,8 +310,8 @@ graph TD
 11. **11** Degenerate Reporting — Audit any evaluation, including your own
 12. **12** ProvenanceBound — Provenance-aware authorization for untrusted content
 
-### Short-Format Toys and Pilot Extracts (13–98)
-Each is one teaching toy (~30 min, standard library only): run the tests, run the script, read the table.
+### Short-Format Toys and Pilot Extracts (13–116)
+Each is one teaching toy or teaching extract (~15–30 min, standard library only): run the tests, run the script, read the table.
 1. **13–21** — Pipeline and intelligence toys: agreement gates, conformal gating, probes, spread, claims-vs-logs, lineage, cross-lingual transfer, censuses
 2. **22–34** — Capability, memory, supply-chain and documentation toys: injection channels, leakage, faults, delegation, attestations, sandboxes, defaults, coding exercises
 3. **35–44** — Evaluation and lifecycle toys: metaregression, card debt, detector cost, assurance claims, incident taxonomy, corpus union, invariants, patch lifecycle, terms coding, toolflow taint
@@ -284,6 +322,7 @@ Each is one teaching toy (~30 min, standard library only): run the tests, run th
 8. **70–79** — Journal-track method toys: separation of duty, feature-erasure search, control mapping, open-set rejection, Lipschitz bounds, advisory linkage, patrol search, Horn repair, sequential covering, contrast sets
 9. **80–93** — Systematisation, benchmark, census and journal-first methods: injection-defence SoK, frozen benchmark, score transfer, MCP census, drift, enforcement matrix, PII census, skill supply chain, detection benchmark, schema divergence, unread manual, tutor fidelity, adversarial testimony, pipeline reliability
 10. **94–98** — Pilot extracts: non-LLM baselines under leave-one-presentation-out, a contamination probe with a keyed remap, an answer-key guard for Socratic fidelity, delegated-action coding in published rules, and a pre-commitment check against negotiation-manipulation attacks
+11. **99–116** — Teaching extracts: safeguard removal, trigger probes, corpus change points, agency attribution, stored programmes, threat classification, shadow AI, autonomous malware, disinformation, misalignment atlas, causal attribution, certified robustness, graph cascade awareness, MARL escalation, navigation trust, rogue-machine detection, Bitcoin quantum exposure and cross-chain propagation
 
 ## Cross-Demo Exercises
 
@@ -296,6 +335,9 @@ Suggested cross-demo integration exercises:
 - Pipeline reliability + detection benchmark: hazards and detectors on the same traces (93 + 88)
 - Non-LLM baselines + contamination probe: compare a floor, a baseline and a remap (94 + 95)
 - Socratic fidelity + delegated action: code the rule before reading the text (96 + 97)
+- Safeguard removal + causal attribution: does recorded removal shift blame? (99 + 109)
+- Trust gate + rogue drift detector: filter guidance and flag sustained out-of-purpose acts (113 + 114)
+- Certified robustness + cascade awareness: what a certificate covers and what flows along edges (110 + 111)
 
 ## Assessment Ideas
 
@@ -389,6 +431,24 @@ Suggested cross-demo integration exercises:
 | 91 | Where does a generated reply drift from the tutor? | Add a message with a new move |
 | 92 | When is deference to an agent report justified? | Add a report with forged corroboration |
 | 93 | Which reliability lever buys the most success? | Add a shared-cause failure |
+| 99 | Does removing a safeguard change the harm or the attribution? | Flip one recorded safeguard flag |
+| 100 | What turns a trigger-sensitive pair into a backdoor candidate? | Change the paired context |
+| 101 | When is a change point not a change in harm? | Move one corpus item across the boundary |
+| 102 | Which objects attract agency claims? | Recode an automaton as a tool |
+| 103 | How does one tooth count change a period? | Edit one gear ratio |
+| 104 | Why is a large passive model low threat? | Add a goal-directed small model |
+| 105 | What does a gate miss? | Add a shadow event below the gate |
+| 106 | Does autonomy change the graph or the edge choice? | Remove the admin credential |
+| 107 | Can a correction outrun reach? | Vary the correction reach |
+| 108 | What does an empty cell mean? | Fill one empty cell and recount gaps |
+| 109 | Who gets blame under first-cause versus Shapley? | Add a fourth cause to the timeline |
+| 110 | When should a certificate abstain? | Lower agreement below one half |
+| 111 | When does degree fail to predict cascade labels? | Add a low-degree bridge node |
+| 112 | What cost makes safe dominant? | Sweep the per-round penalty |
+| 113 | How much does one bad proposal cost? | Make trust symmetric and rerun |
+| 114 | When does a window raise precision? | Change the window and threshold |
+| 115 | Which UTXO category is most concentrated? | Move value between categories |
+| 116 | Which bridge is a single point of failure? | Remove the C1-C4 bridge |
 
 ## Assessment Rubric
 

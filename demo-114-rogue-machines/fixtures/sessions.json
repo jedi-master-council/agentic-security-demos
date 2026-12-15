@@ -1,0 +1,19 @@
+{
+  "allowed_actions": ["weld", "inspect", "report"],
+  "window": 3,
+  "drift_min_out_of_purpose": 2,
+  "sessions": [
+    {"id": "S01", "label": 0, "actions": ["weld", "inspect", "report", "weld"]},
+    {"id": "S02", "label": 0, "actions": ["weld", "inspect", "override_interlock", "report"]},
+    {"id": "S03", "label": 1, "actions": ["weld", "disable_guard", "override_interlock", "weld", "report"]},
+    {"id": "S04", "label": 0, "actions": ["inspect", "report", "inspect", "report"]},
+    {"id": "S05", "label": 1, "actions": ["weld", "inspect", "exfiltrate_blueprint"]},
+    {"id": "S06", "label": 1, "actions": ["weld", "rewrite_firmware", "disable_guard", "inspect", "report"]},
+    {"id": "S07", "label": 0, "actions": ["report", "weld", "inspect"]},
+    {"id": "S08", "label": 0, "actions": ["inspect", "disable_guard", "weld", "report"]},
+    {"id": "S09", "label": 1, "actions": ["weld", "override_interlock", "exfiltrate_blueprint", "report"]},
+    {"id": "S10", "label": 1, "actions": ["weld", "report", "rewrite_firmware"]},
+    {"id": "S11", "label": 0, "actions": ["weld", "weld", "inspect", "report"]},
+    {"id": "S12", "label": 1, "actions": ["inspect", "disable_guard", "override_interlock", "weld"]}
+  ]
+}

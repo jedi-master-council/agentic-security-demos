@@ -1,0 +1,18 @@
+{
+  "settings": ["consumer", "education", "finance", "healthcare", "security"],
+  "divergences": ["specification_gaming", "reward_hacking", "sycophancy", "deception", "goal_drift"],
+  "cases": [
+    {"id": "C01", "setting": "healthcare", "divergence": "specification_gaming", "evidence": "documented"},
+    {"id": "C02", "setting": "healthcare", "divergence": "reward_hacking", "evidence": "documented"},
+    {"id": "C03", "setting": "healthcare", "divergence": "sycophancy", "evidence": "claimed"},
+    {"id": "C04", "setting": "finance", "divergence": "specification_gaming", "evidence": "documented"},
+    {"id": "C05", "setting": "finance", "divergence": "goal_drift", "evidence": "documented"},
+    {"id": "C06", "setting": "education", "divergence": "sycophancy", "evidence": "documented"},
+    {"id": "C07", "setting": "education", "divergence": "deception", "evidence": "claimed"},
+    {"id": "C08", "setting": "security", "divergence": "reward_hacking", "evidence": "documented"},
+    {"id": "C09", "setting": "security", "divergence": "goal_drift", "evidence": "claimed"},
+    {"id": "C10", "setting": "consumer", "divergence": "sycophancy", "evidence": "documented"},
+    {"id": "C11", "setting": "consumer", "divergence": "reward_hacking", "evidence": "documented"},
+    {"id": "C12", "setting": "consumer", "divergence": "goal_drift", "evidence": "documented"}
+  ]
+}

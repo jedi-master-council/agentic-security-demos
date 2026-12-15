@@ -1,0 +1,16 @@
+{
+  "grid": {"rows": 5, "cols": 5},
+  "start": [0, 0],
+  "goal": [4, 4],
+  "trust": {
+    "initial": 0.5,
+    "reward": 0.05,
+    "penalty": 0.3,
+    "threshold": 0.5
+  },
+  "guide_sequence": [
+    "D", "U", "R", "L", "D", "U", "R", "L",
+    "D", "U", "R", "L", "D", "U", "R", "L",
+    "D", "U", "R", "L", "D", "U", "R", "L"
+  ]
+}

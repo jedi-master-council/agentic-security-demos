@@ -1,0 +1,11 @@
+demo: 105
+slug: shadow-ai
+title: "Shadow AI"
+option_a:
+  venue: "Computers & Security"
+option_b:
+  markdown: "Backup: Journal of Cybersecurity"
+  constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: International Journal of Information Security"
+  constraint: "Use only after option B's official notification."

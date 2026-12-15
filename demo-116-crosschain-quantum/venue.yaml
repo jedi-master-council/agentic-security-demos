@@ -1,0 +1,11 @@
+demo: 116
+slug: crosschain-quantum
+title: "Cross-Chain Quantum"
+option_a:
+  venue: "Journal of Information Security and Applications"
+option_b:
+  markdown: "Backup: International Journal of Information Security"
+  constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Backup: Computers & Security"
+  constraint: "Use only after option B's official notification."

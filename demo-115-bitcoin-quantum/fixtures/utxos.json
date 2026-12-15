@@ -1,0 +1,17 @@
+{
+  "categories": [
+    {"id": "p2pk", "utxos": 20, "btc": 1200.0, "public_key_exposed": true, "script_risk": 1.0},
+    {"id": "p2pkh", "utxos": 150, "btc": 900.0, "public_key_exposed": false, "script_risk": 0.35},
+    {"id": "p2sh", "utxos": 90, "btc": 600.0, "public_key_exposed": false, "script_risk": 0.20},
+    {"id": "p2wpkh", "utxos": 110, "btc": 750.0, "public_key_exposed": false, "script_risk": 0.15},
+    {"id": "p2tr", "utxos": 40, "btc": 400.0, "public_key_exposed": false, "script_risk": 0.10},
+    {"id": "multisig", "utxos": 30, "btc": 350.0, "public_key_exposed": false, "script_risk": 0.25},
+    {"id": "op_return", "utxos": 10, "btc": 0.0, "public_key_exposed": false, "script_risk": 0.0}
+  ],
+  "scenarios": [
+    {"name": "near_term", "qubits": 2000, "hours": 24, "break_share": 0.0},
+    {"name": "gate_2035", "qubits": 10000, "hours": 24, "break_share": 0.02},
+    {"name": "early_ft", "qubits": 100000, "hours": 8, "break_share": 0.25},
+    {"name": "full_ecdsa", "qubits": 1000000, "hours": 1, "break_share": 1.0}
+  ]
+}
