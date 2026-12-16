@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (portfolio sync, 16 December 2026)
+- Re-checked all 116 demo repositories against GitHub and GitLab. Forty-six local commits across 14 repositories were fast-forwarded to both hosts, and both hosts carry identical branch sets. No force-push or history rewrite was used.
+- Ten demos were active within 60 minutes and were left untouched, together with 1,343 uncommitted working entries across 115 repositories. Demo 61's `main` remains diverged (51 commits ahead, 36 behind) and demo 37's stray local branch was not pushed.
+- The public catalogue is unchanged at 116 demos (111 teaching demos and five pilot extracts) with 1,088 tests.
+
 ### Added (demos 99–116 as public teaching demos, 15 December 2026)
 - Added 18 public teaching demos, numbered 99–116: kill-switch dilemma, sleeper agents, without-AI change points, attraction to objects, stored programmes in mechanical devices, agency as the threat, shadow AI, autonomous malware, disinformation attacks, misalignment atlas, causal attribution with Shapley values, certified robustness, GNN cascade awareness, MARL escalation, navigation trust, rogue machines, Bitcoin quantum exposure and cross-chain quantum propagation.
 - Each demo has a synthetic fixture, a standard-library deterministic script, a `results/*.json` pass rule, 8 tests, `README.md`, `INSTRUCTIONS.md`, `CITATION.cff`, `venue.yaml`, a `Makefile`, a demo page under `docs/demos/`, and a `mkdocs.yml` navigation entry. The catalogue is now 116 demos: 111 teaching demos and five pilot extracts.
