@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (portfolio sync, 18 December 2026)
+- Re-checked all 116 demo repositories against GitHub and GitLab. Both hosts carry identical branch sets. No demo commits were published: all 73 active repositories were skipped under the 60-minute rule, and the 43 inactive repositories were already level on both hosts.
+- Five local-branch/remote pairs remain non-level, all in active repositories: demo 6 `main` is 1 commit ahead on both hosts, demo 7 `main` is 3 ahead on both hosts, demo 92 `main` is 8 ahead on GitLab only, and demo 37's stray `core.fsmonitor=false` branch and demo 92's local `final-check` branch are on neither host.
+- Three new local-only demo folders (117–119) have Git initialised but no commits or remotes and remain outside the public catalogue. The report-close snapshot has 351 uncommitted entries across 100 of the 119 folders, left untouched under the 11 December sync rule.
+- The public catalogue is unchanged at 116 demos (111 teaching demos and five pilot extracts) with 1,088 tests.
+
 ### Changed (portfolio sync, 17 December 2026)
 - Re-checked all 116 demo repositories against GitHub and GitLab. Both hosts carry identical branch sets. No demo commits were published because every repository was active within the previous 60 minutes: a portfolio-wide draft and simulated-review pass wrote into every demo from 08:43 UTC, with the latest edit at 09:11 UTC.
 - Sixteen branches across sixteen repositories remain 94 commits ahead on both hosts; demo 61's `main` remains diverged (51 commits ahead, 36 behind) and demo 37's stray local branch was not pushed. Uncommitted working files were left untouched under the 11 December sync rule.
