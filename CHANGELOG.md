@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (portfolio sync, 19 December 2026)
+- Re-checked all 120 demo folders: 116 original repositories, the three new quantum/PQ demos 117–119 (now onboarded to both hosts), and new demo 122. Created three private GitLab projects for demos 117–119 and pushed their existing `master` branches; every demo now has both GitHub and GitLab remotes with identical branch sets.
+- All 74 active repositories were skipped under the 60-minute rule. No local commits were ahead on any existing remote: 1,010 local-branch/remote comparisons, 1,008 level, with only demo 37's known stray `core.fsmonitor=false` branch absent from both hosts. No branch was ahead, behind or diverged.
+- `push-all.sh` now covers all 120 demo repositories, including demos 117–119 and 122.
+- The report-close snapshot at 19:49 UTC has 184 uncommitted entries across 56 of 120 folders, left untouched under the 11 December sync rule.
+- The public catalogue is unchanged at 116 demos (111 teaching demos and five pilot extracts) with 1,088 tests; the new private demos remain outside it.
+
 ### Changed (portfolio sync, 18 December 2026)
 - Re-checked all 116 demo repositories against GitHub and GitLab. Both hosts carry identical branch sets. No demo commits were published: all 73 active repositories were skipped under the 60-minute rule, and the 43 inactive repositories were already level on both hosts.
 - Five local-branch/remote pairs remain non-level, all in active repositories: demo 6 `main` is 1 commit ahead on both hosts, demo 7 `main` is 3 ahead on both hosts, demo 92 `main` is 8 ahead on GitLab only, and demo 37's stray `core.fsmonitor=false` branch and demo 92's local `final-check` branch are on neither host.
