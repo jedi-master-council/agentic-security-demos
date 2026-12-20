@@ -63,3 +63,17 @@ instructor/
 *.instructor.md
 # Conference submission packages stay in the private demo repositories (double-blind review)
 /*/submission/
+
+# Environment variants, IBM Quantum / Qiskit account files, grant proposals and drafts
+# (added 20 Dec 2026: keep private details out of this public repository)
+.env.*
+!.env.example
+qiskit-ibm.json
+.qiskit/
+*qiskit*account*.json
+*ibm*credentials*.json
+**/proposal/
+**/proposals/
+**/drafts/
+*_draft.*
+*_DRAFT.*
