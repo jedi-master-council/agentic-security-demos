@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (portfolio sync, 22 December 2026)
+- Re-checked all 120 demo repositories against GitHub and GitLab. All 120 fetched cleanly and both hosts carry identical branch sets for every repository, including demos 117–119 and 122.
+- 1,010 local-branch/remote comparisons: 1,008 level, with only demo 37's known stray `core.fsmonitor=false` branch absent from both hosts. No branch was ahead, behind or diverged, so no demo commits needed publishing.
+- All 120 repositories were inactive at the snapshot, so none was skipped under the 60-minute rule. The snapshot at 20:04 UTC has 149 uncommitted entries across 57 of 120 folders, left untouched under the 11 December sync rule; 63 repositories are clean.
+- The public catalogue is unchanged at 116 demos (111 teaching demos and five pilot extracts) with 1,088 tests; the private demos remain outside it.
+
 ### Changed (portfolio sync, 19 December 2026)
 - Re-checked all 120 demo folders: 116 original repositories, the three new quantum/PQ demos 117–119 (now onboarded to both hosts), and new demo 122. Created three private GitLab projects for demos 117–119 and pushed their existing `master` branches; every demo now has both GitHub and GitLab remotes with identical branch sets.
 - All 74 active repositories were skipped under the 60-minute rule. No local commits were ahead on any existing remote: 1,010 local-branch/remote comparisons, 1,008 level, with only demo 37's known stray `core.fsmonitor=false` branch absent from both hosts. No branch was ahead, behind or diverged.
