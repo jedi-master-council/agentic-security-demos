@@ -1,6 +1,6 @@
 # Demo 71: Minimum-Cost Feature Erasure Search for Linear Classifiers
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-71-feature-erasure-search/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-071-feature-erasure-search/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -45,4 +45,4 @@ a venue result, or a measured effect size.
 
 ---
 
-Source: [`demo-71-feature-erasure-search`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-71-feature-erasure-search) in the repository.
+Source: [`demo-071-feature-erasure-search`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-071-feature-erasure-search) in the repository.

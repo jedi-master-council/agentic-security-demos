@@ -1,6 +1,6 @@
 # Demo 75: Multi-Source Linkage and Severity Disagreement in Public Vulnerability Advisories
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-75-advisory-linkage/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-075-advisory-linkage/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -45,4 +45,4 @@ a venue result, or a measured effect size.
 
 ---
 
-Source: [`demo-75-advisory-linkage`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-75-advisory-linkage) in the repository.
+Source: [`demo-075-advisory-linkage`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-075-advisory-linkage) in the repository.

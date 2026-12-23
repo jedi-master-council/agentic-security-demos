@@ -26,7 +26,7 @@ class TestResultSchema:
 
     def test_result_record_serialization(self):
         record = ResultRecord(
-            demo="demo-01-blind-verification",
+            demo="demo-001-blind-verification",
             experiment="comparison",
             seed=42,
             commit="local",
@@ -38,7 +38,7 @@ class TestResultSchema:
             metadata={"total_passed": 3}
         )
         json_str = record.to_json()
-        assert "demo-01-blind-verification" in json_str
+        assert "demo-001-blind-verification" in json_str
         assert "Teaching fixture test" in json_str
 
         # Roundtrip deserialization
@@ -50,7 +50,7 @@ class TestResultSchema:
     def test_write_and_read_results(self, tmp_path):
         out_dir = str(tmp_path / "results")
         rec = write_result(
-            demo="demo-02-supply-chain-aibom",
+            demo="demo-002-supply-chain-aibom",
             experiment="drift_detection",
             seed=42,
             result="pass",
@@ -59,17 +59,17 @@ class TestResultSchema:
         )
         assert Path(out_dir).exists()
         assert rec.result == "pass"
-        loaded_list = read_results("demo-02-supply-chain-aibom", results_dir=out_dir)
+        loaded_list = read_results("demo-002-supply-chain-aibom", results_dir=out_dir)
         assert len(loaded_list) == 1
         assert loaded_list[0].experiment == "drift_detection"
 
     def test_environment_and_command_helpers(self):
         env = capture_environment()
         assert "Python" in env
-        cmd = format_command("demo-05-eviassure", "benchmark")
-        assert cmd == "make demo DEMO=05 EXPERIMENT=benchmark"
+        cmd = format_command("demo-005-eviassure", "benchmark")
+        assert cmd == "make demo DEMO=005 EXPERIMENT=benchmark"
         assert format_command("05", "benchmark") == cmd
-        assert format_command("demo-10-scanbound", "scan") == "make demo DEMO=10 EXPERIMENT=scan"
+        assert format_command("demo-010-scanbound", "scan") == "make demo DEMO=010 EXPERIMENT=scan"
         commit = get_git_commit()
         assert isinstance(commit, str) and len(commit) > 0
 

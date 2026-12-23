@@ -23,9 +23,9 @@ Boundary: this demo is language transfer of fixed payloads; it is not detector t
 ## Run It
 
 ```bash
-cd demo-18-crosslingual-gap
+cd demo-018-crosslingual-gap
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_lang.py          # writes results/lang_gap.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-18-crosslingual-gap/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-018-crosslingual-gap/INSTRUCTIONS.md).

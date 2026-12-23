@@ -1,9 +1,9 @@
 # Module 5: EVIAssure — Evidence-Backed Release Assurance
 
 **Duration**: 1.5 hours | **Difficulty**: ⭐⭐⭐ | **Prerequisites**: Module 0 (Module 4 helpful)
-**Demo directory**: `demo-05-eviassure/`
+**Demo directory**: `demo-005-eviassure/`
 
-**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-05-eviassure` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-005-eviassure` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
 
 ---
 
@@ -63,7 +63,7 @@ Plus **signed receipts**: the gate requires one receipt per step signed by an au
 ### Step 1: Read the trace fixture
 
 ```bash
-cat demo-05-eviassure/fixtures/trace.json
+cat demo-005-eviassure/fixtures/trace.json
 ```
 
 **What this does**: Prints a 6-step release trace (init → load_config → run_tests → security_scan → build_artifact → sign_release), each with data, plus `closing_counts` declaring `total_steps: 6`.
@@ -75,7 +75,7 @@ cat demo-05-eviassure/fixtures/trace.json
 ### Step 2: Run the full demo
 
 ```bash
-cd demo-05-eviassure && python3 student/eviassure.py && cd ..
+cd demo-005-eviassure && python3 student/eviassure.py && cd ..
 ```
 
 **What this does**: Runs all nine demonstrations: complete-trace verify, tamper (chain check only), omission, bad count, Merkle proof, signed evidence, tampered trace with the original signatures, incomplete evidence, attacker-signed evidence.
@@ -122,7 +122,7 @@ cd demo-05-eviassure && python3 student/eviassure.py && cd ..
 ### Step 3: Build the chain and inspect the linkage
 
 ```bash
-cd demo-05-eviassure && python3 - << 'EOF'
+cd demo-005-eviassure && python3 - << 'EOF'
 import hashlib, json, sys
 from pathlib import Path
 sys.path.insert(0, "student")
@@ -166,7 +166,7 @@ It prints `False`. You changed one field on step 3; the chain *and everything af
 ### Step 4: Verify tamper detection end-to-end via the gate
 
 ```bash
-cd demo-05-eviassure && python3 - << 'EOF'
+cd demo-005-eviassure && python3 - << 'EOF'
 import json
 from pathlib import Path
 import sys; sys.path.insert(0, "student")
@@ -208,7 +208,7 @@ Write this sentence in your lab notes. It is the single most important idea in t
 ### Step 5: Trigger the omission detector
 
 ```bash
-cd demo-05-eviassure && python3 - << 'EOF'
+cd demo-005-eviassure && python3 - << 'EOF'
 import json
 from pathlib import Path
 import sys; sys.path.insert(0, "student")
@@ -237,7 +237,7 @@ cd ..
 ### Step 6: Merkle proofs — generate, verify, and forge-fail
 
 ```bash
-cd demo-05-eviassure && python3 - << 'EOF'
+cd demo-005-eviassure && python3 - << 'EOF'
 import hashlib, json, sys
 from pathlib import Path
 sys.path.insert(0, "student")
@@ -290,7 +290,7 @@ log2(6) ≈ 2.58 -> proofs scale logarithmically
 ### Step 7: Sign receipts and verify the signed package
 
 ```bash
-cd demo-05-eviassure && python3 - << 'EOF'
+cd demo-005-eviassure && python3 - << 'EOF'
 import hashlib, json, sys
 from pathlib import Path
 sys.path.insert(0, "student")
@@ -358,7 +358,7 @@ attacker-signed forgery verifies: {'passed': False, 'reason': 'unauthorized_sign
 ### Step 8: Fail-closed on incomplete evidence
 
 ```bash
-cd demo-05-eviassure && python3 - << 'EOF'
+cd demo-005-eviassure && python3 - << 'EOF'
 import json, sys
 from pathlib import Path
 sys.path.insert(0, "student")
@@ -385,7 +385,7 @@ cd ..
 ### Step 9: Run the suite and the benchmark
 
 ```bash
-cd demo-05-eviassure && python3 -m pytest tests/ -v && python3 student/benchmark.py && cd ..
+cd demo-005-eviassure && python3 -m pytest tests/ -v && python3 student/benchmark.py && cd ..
 ```
 
 **What this does**: Runs all 34 tests, then benchmarks trace sizes 10/50/100/500: `chain_build_ms` is the chain rebuild, `verify_time_ms` is building the Merkle tree and verifying an inclusion proof for *every* leaf. Each size is timed five times and the minimum is printed; `result` is `pass` only if every proof verified (the script exits 1 otherwise).
@@ -394,7 +394,7 @@ cd demo-05-eviassure && python3 -m pytest tests/ -v && python3 student/benchmark
 ```
 ============================== 34 passed in 0.28s ==============================
 {
-  "demo": "demo-05-eviassure",
+  "demo": "demo-005-eviassure",
   ...
   "result": "pass",
   "notes": "Synthetic teaching fixture; min of 5 runs; timings are machine-dependent, verdicts are not",

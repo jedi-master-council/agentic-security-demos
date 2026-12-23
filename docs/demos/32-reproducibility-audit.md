@@ -31,9 +31,9 @@ Boundary: this demo is an audit of the field with no new attack claims; it is no
 ## Run It
 
 ```bash
-cd demo-32-reproducibility-audit
+cd demo-032-reproducibility-audit
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_audit.py         # writes results/sok_audit.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-32-reproducibility-audit/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-032-reproducibility-audit/INSTRUCTIONS.md).

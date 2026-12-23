@@ -23,9 +23,9 @@ Boundary: this demo is weight-supply-chain inheritance; it is not model-card dis
 ## Run It
 
 ```bash
-cd demo-19-lineage-risk
+cd demo-019-lineage-risk
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_lineage.py       # writes results/lineage.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-19-lineage-risk/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-019-lineage-risk/INSTRUCTIONS.md).

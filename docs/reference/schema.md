@@ -29,7 +29,7 @@ Every demo produces JSON results with this schema:
 
 | Field | Type | Required | Description |
 |-------|------|----------|-------------|
-| `demo` | string | ✅ | Demo identifier (e.g., `demo-01-blind-verification`) |
+| `demo` | string | ✅ | Demo identifier (e.g., `demo-001-blind-verification`) |
 | `experiment` | string | ✅ | Experiment name (e.g., `comparison`, `drift_detection`) |
 | `seed` | integer | ✅ | Random seed for determinism (default: 42) |
 | `commit` | string | ✅ | Git SHA or `local` |
@@ -49,7 +49,7 @@ Values below are from a real run of the patched repository (`make all-demos` at 
 
 ```json
 {
-  "demo": "demo-01-blind-verification",
+  "demo": "demo-001-blind-verification",
   "experiment": "comparison",
   "seed": 42,
   "commit": "71b37fc",
@@ -68,7 +68,7 @@ Values below are from a real run of the patched repository (`make all-demos` at 
 
 ```json
 {
-  "demo": "demo-02-supply-chain-aibom",
+  "demo": "demo-002-supply-chain-aibom",
   "experiment": "drift_detection",
   "seed": 42,
   "commit": "71b37fc",
@@ -87,7 +87,7 @@ Values below are from a real run of the patched repository (`make all-demos` at 
 
 ```json
 {
-  "demo": "demo-05-eviassure",
+  "demo": "demo-005-eviassure",
   "experiment": "benchmark",
   "seed": 42,
   "commit": "71b37fc",

@@ -1,6 +1,6 @@
 # Demo 80: SoK Extraction Protocol
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-80-sok-extraction/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-080-sok-extraction/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -40,4 +40,4 @@ This demo distils, in simplified form, the procedure of a study in the author's 
 
 ---
 
-Source: [`demo-80-sok-extraction`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-80-sok-extraction) in the repository.
+Source: [`demo-080-sok-extraction`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-080-sok-extraction) in the repository.

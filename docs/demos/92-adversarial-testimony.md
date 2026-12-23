@@ -1,6 +1,6 @@
 # Demo 92: Adversarial Testimony — Deference Under a Corrupted Channel
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-92-adversarial-testimony/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-092-adversarial-testimony/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -34,7 +34,7 @@ Target venue (option A): **Minds and Machines**. Options B and C are the sequent
 | Python | 3.10+ (standard library only) |
 | OS | Linux/macOS/Windows |
 | Command | `make demo DEMO=92` |
-| Output | `demo-92-adversarial-testimony/results/testimony.json` |
+| Output | `demo-092-adversarial-testimony/results/testimony.json` |
 
 ## Exercise
 
@@ -46,4 +46,4 @@ This demo distils, in simplified form, the procedure of a study in the author's 
 
 ---
 
-Source: [`demo-92-adversarial-testimony`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-92-adversarial-testimony) in the repository.
+Source: [`demo-092-adversarial-testimony`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-092-adversarial-testimony) in the repository.

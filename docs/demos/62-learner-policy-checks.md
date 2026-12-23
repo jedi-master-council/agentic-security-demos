@@ -1,6 +1,6 @@
 # Demo 62: LLM Learner Policy Checks
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-62-learner-policy-checks/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-062-learner-policy-checks/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -40,4 +40,4 @@ This demo distils, in simplified form, the procedure of a study in the author's 
 
 ---
 
-Source: [`demo-62-learner-policy-checks`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-62-learner-policy-checks) in the repository.
+Source: [`demo-062-learner-policy-checks`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-062-learner-policy-checks) in the repository.

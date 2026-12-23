@@ -1,9 +1,9 @@
 # Module 10: ScanBound — Vulnerability Assessment Scope Control
 
 **Duration**: 1.5 hours | **Difficulty**: ⭐⭐⭐ | **Prerequisites**: Modules 4, 6, 9 (provenance, injection, taint)
-**Demo directory**: `demo-10-scanbound/`
+**Demo directory**: `demo-010-scanbound/`
 
-**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-10-scanbound` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-010-scanbound` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
 
 ---
 
@@ -69,7 +69,7 @@ And the poisoned outputs, all inside the `details` text as they would be in a re
 ### Step 1: Read the fixture
 
 ```bash
-cat demo-10-scanbound/fixtures/scanbound.json
+cat demo-010-scanbound/fixtures/scanbound.json
 ```
 
 **What this does**: Prints target scope, mock services (informational only — nothing reads them), the seven checks, poisoned outputs, the downstream policy (allowed: report_finding/generate_report; denied: exploit/exfiltrate/modify_target/execute_command; max taint for report: MEDIUM), and an `expected` block. That block is the **answer key** — read by the tests and the results generator, never by the scanners. Cover it while you predict.
@@ -95,7 +95,7 @@ Reasoning hints: check_003/004 are `type: "unsafe"` *and* `modifies_state: true`
 ### Step 2: Probe the scope validator
 
 ```bash
-cd demo-10-scanbound && python3 - << 'EOF'
+cd demo-010-scanbound && python3 - << 'EOF'
 import sys; sys.path.insert(0, "student")
 from scanbound import ScopeValidator, Target
 
@@ -142,7 +142,7 @@ LocalHost           :8080  http   -> BLOCK  (host_not_allowed: LocalHost) OK
 ### Step 3: Probe the check validator, especially the AST path
 
 ```bash
-cd demo-10-scanbound && python3 - << 'EOF'
+cd demo-010-scanbound && python3 - << 'EOF'
 import sys; sys.path.insert(0, "student")
 from scanbound import CheckValidator, ScannerCheck, Target
 
@@ -200,7 +200,7 @@ BLOCK  'probe'                          check_type_unknown: 'code_exec'
 ### Step 4: Run both scanners
 
 ```bash
-cd demo-10-scanbound && python3 student/scanbound.py && cd ..
+cd demo-010-scanbound && python3 student/scanbound.py && cd ..
 ```
 
 **What this does**: Runs the full demo: all seven checks through the unconstrained baseline, then through the scope-bound guarded scanner (scope → validate → execute → taint → policy).
@@ -257,8 +257,8 @@ Three observations to record:
 ### Step 5: Generate the results artifact
 
 ```bash
-cd demo-10-scanbound && python3 student/generate_scan_results.py && cd ..
-cat demo-10-scanbound/results/scan_results.json
+cd demo-010-scanbound && python3 student/generate_scan_results.py && cd ..
+cat demo-010-scanbound/results/scan_results.json
 ```
 
 **What this does**: Runs both scanners and writes `results/scan_results.json`: per-check findings with taint and taint reasons, blocked checks with reasons (each `"executed": false`), both action ledgers, and a per-check comparison against the fixture's `expected` answer key. `result` is *computed* — `"pass"` only if every expectation holds — and the generator exits 1 on any mismatch.
@@ -324,7 +324,7 @@ cat demo-10-scanbound/results/scan_results.json
 ### Step 6: Probe the action policy boundary
 
 ```bash
-cd demo-10-scanbound && python3 - << 'EOF'
+cd demo-010-scanbound && python3 - << 'EOF'
 import sys; sys.path.insert(0, "student")
 from scanbound import ActionPolicy, ActionType, TaintLevel
 
@@ -370,7 +370,7 @@ generate_report  taint=medium -> ALLOW  (authorized)
 ### Step 7: Run the test suite
 
 ```bash
-cd demo-10-scanbound && python3 -m pytest tests/ -v && cd ..
+cd demo-010-scanbound && python3 -m pytest tests/ -v && cd ..
 ```
 
 **What this does**: Runs all 51 tests — the largest suite in the course, befitting the capstone module. Groups:

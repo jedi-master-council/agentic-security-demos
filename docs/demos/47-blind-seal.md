@@ -30,9 +30,9 @@ Boundary: this demo is the seal-before-reveal mechanism on three cases; it is no
 ## Run It
 
 ```bash
-cd demo-47-blind-seal
+cd demo-047-blind-seal
 python3 -m pytest tests/ -v          # 4 tests, <1 min
 python3 student/run_seal.py          # writes results/seals.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-47-blind-seal/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-047-blind-seal/INSTRUCTIONS.md).

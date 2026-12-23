@@ -41,8 +41,8 @@ make demo DEMO=01
 Verbatim, apart from make's directory-change lines and the pytest session header, which are trimmed. `commit` is your git short SHA (`local` outside a checkout) and `environment` is your Python version and OS.
 
 ```
-=== Running demo-01 ===
-Setting up demo-01-blind-verification...
+=== Running demo-001 ===
+Setting up demo-001-blind-verification...
 Setup complete.
 === Demo 01: Blind Verification ===
 
@@ -78,7 +78,7 @@ tests/test_blind_verification.py::TestComparisonTable::test_generate_comparison 
 
 Results:
 {
-    "demo": "demo-01-blind-verification",
+    "demo": "demo-001-blind-verification",
     "experiment": "comparison",
     "seed": 42,
     "commit": "local",
@@ -169,7 +169,7 @@ The verified agent fails `restored-004` honestly: its text-only heuristic knows 
 make demo DEMO=01
 
 # Results include reproducibility metadata
-cat demo-01-blind-verification/results/comparison_table.json
+cat demo-001-blind-verification/results/comparison_table.json
 ```
 
 ## Difference from the Research Version

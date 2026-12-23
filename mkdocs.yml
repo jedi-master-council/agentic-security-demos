@@ -164,6 +164,10 @@ nav:
     - Rogue Machines: demos/114-rogue-machines.md
     - Bitcoin and Quantum: demos/115-bitcoin-quantum.md
     - Cross-Chain Quantum: demos/116-crosschain-quantum.md
+    - Precertified Circuits: demos/117-precertified-circuits.md
+    - Learned Quantum Checking: demos/118-learned-quantum-checking.md
+    - PQ Delegation Chains: demos/119-pq-delegation-chains.md
+    - Certified Randomness: demos/122-certified-randomness.md
   - Venue Map: venues.md
   - Course:
     - Course Guide: course/COURSE_GUIDE.md

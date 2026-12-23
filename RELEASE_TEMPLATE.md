@@ -21,7 +21,7 @@ Use this template when creating a new release (tag `vX.Y.Z`).
 ---
 
 ### ✨ Enhancements
-- **Demo XX**: Specific improvement (e.g., "Added saturation detection invariant to demo-03")
+- **Demo XX**: Specific improvement (e.g., "Added saturation detection invariant to demo-003")
 - **Demo XX**: New exercise level (e.g., "Added extension exercise for provenance chaining")
 
 ---
@@ -93,7 +93,7 @@ Thanks to @username1, @username2 for their contributions!
 
 ## Pre-Release Checklist
 
-- [ ] `make test` passes (all 1088 tests; 1 expected failure)
+- [ ] `make test` passes (all 1120 tests; 1 expected failure)
 - [ ] `make verify-safety` passes
 - [ ] `make clean && make test` passes (clean build)
 - [ ] `CHANGELOG.md` updated

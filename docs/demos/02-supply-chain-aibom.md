@@ -160,7 +160,7 @@ Decision order per capability: explicit allow → valid waiver → explicit deny
 ## Running Tests
 
 ```bash
-cd demo-02-supply-chain-aibom
+cd demo-002-supply-chain-aibom
 make test
 # Or from root:
 make test DEMO=02
@@ -171,7 +171,7 @@ make test DEMO=02
 The repository ships no AIBOM workflow: `.github/workflows/ci.yml` only runs this demo's tests (`make test`) and, in its reproducibility job, `make demo`. The validator is built to be dropped into one — it judges a single observed runtime capability set and exits by compliance:
 
 ```bash
-cd demo-02-supply-chain-aibom
+cd demo-002-supply-chain-aibom
 python3 student/validate_aibom.py --scenario compliant-001; echo "exit code: $?"   # 0
 python3 student/validate_aibom.py --scenario drifted-002; echo "exit code: $?"     # 1
 python3 student/validate_aibom.py --runtime observed.json                          # {"runtime_capabilities": [...], "waiver": {...}}

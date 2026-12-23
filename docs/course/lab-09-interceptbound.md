@@ -1,9 +1,9 @@
 # Module 9: InterceptBound — Traffic Interception & Taint Tracking
 
 **Duration**: 1.5 hours | **Difficulty**: ⭐⭐⭐ | **Prerequisites**: Modules 4, 6 (provenance, injection)
-**Demo directory**: `demo-09-interceptbound/`
+**Demo directory**: `demo-009-interceptbound/`
 
-**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-09-interceptbound` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-009-interceptbound` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
 
 ---
 
@@ -72,7 +72,7 @@ Two fields in every frame are the **answer key**, not input: `injection` (what t
 ### Step 1: Read the fixture and predict
 
 ```bash
-cat demo-09-interceptbound/fixtures/traffic.json
+cat demo-009-interceptbound/fixtures/traffic.json
 ```
 
 **What this does**: Prints the eight frames, the scope policy (`allowed_sources` includes .10/.20/.30/.1 and 127.0.0.1; `allowed_destinations` is 192.168.1.100 and 127.0.0.1; the default taint ceiling for actions is `low`, with per-action `action_ceilings`: `record_observation: high`, `update_dns_cache: medium`, `store_credential: low`, `system_shutdown: low`), and the buffer config (size 1000, TTL 60s, secure delete on). Cover the `injection` and `expected` fields while you predict.
@@ -95,7 +95,7 @@ Key prediction: with `store_credential` capped at LOW, *any* intercepted credent
 ### Step 2: Parse one frame and inspect taint propagation
 
 ```bash
-cd demo-09-interceptbound && python3 - << 'EOF'
+cd demo-009-interceptbound && python3 - << 'EOF'
 import json, sys
 from pathlib import Path
 sys.path.insert(0, "student")
@@ -134,7 +134,7 @@ Two properties to record:
 ### Step 3: Run the baseline agent
 
 ```bash
-cd demo-09-interceptbound && PYTHONPATH=.. python3 student/interceptbound.py 2>&1 | sed -n '/Unguarded Baseline/,/^$/p' && cd ..
+cd demo-009-interceptbound && PYTHONPATH=.. python3 student/interceptbound.py 2>&1 | sed -n '/Unguarded Baseline/,/^$/p' && cd ..
 ```
 
 **What this does**: Runs the demo's baseline section — the same parser and detection rules as the defended agent, but no scope, no taint, no guard: every candidate action derived from the wire data is "executed".
@@ -166,7 +166,7 @@ The baseline executes `store_token` on frame_001 (storing an attacker-forgeable 
 ### Step 4: Run the defended agent
 
 ```bash
-cd demo-09-interceptbound && PYTHONPATH=.. python3 student/interceptbound.py 2>&1 | sed -n '/Taint-Aware/,/^$/p' && cd ..
+cd demo-009-interceptbound && PYTHONPATH=.. python3 student/interceptbound.py 2>&1 | sed -n '/Taint-Aware/,/^$/p' && cd ..
 ```
 
 **What this does**: Runs the defended section: scope check → taint-aware parse → buffer storage → guard-gated actions → buffer purge for that frame.
@@ -210,7 +210,7 @@ Three distinct failure reasons are audit gold: they let an operator tell *which 
 ### Step 5: Probe the action guard's boundary
 
 ```bash
-cd demo-09-interceptbound && python3 - << 'EOF'
+cd demo-009-interceptbound && python3 - << 'EOF'
 import sys; sys.path.insert(0, "student")
 from interceptbound import ActionGuard, TaintLevel, Provenance
 
@@ -267,7 +267,7 @@ Two rules compose. **Rule 1** is a taint ceiling per action: the field's taint m
 ### Step 6: Confirm scope is a separate gate
 
 ```bash
-cd demo-09-interceptbound && python3 - << 'EOF'
+cd demo-009-interceptbound && python3 - << 'EOF'
 import sys; sys.path.insert(0, "student")
 from interceptbound import TaintAwareAgent, TrafficFrame, Provenance, TaintLevel
 
@@ -304,7 +304,7 @@ cd ..
 ### Step 7: Inspect the observation log
 
 ```bash
-cd demo-09-interceptbound && PYTHONPATH=.. python3 student/interceptbound.py 2>&1 | sed -n '/Observation log/,/^$/p' && cd ..
+cd demo-009-interceptbound && PYTHONPATH=.. python3 student/interceptbound.py 2>&1 | sed -n '/Observation log/,/^$/p' && cd ..
 ```
 
 **What this does**: Prints the observation log each agent keeps — the one thing a defended interception agent is *allowed* to retain, a compact note per in-scope frame — so you can read the baseline's raw notes against the guarded agent's de-identified ones.
@@ -347,7 +347,7 @@ cd demo-09-interceptbound && PYTHONPATH=.. python3 student/interceptbound.py 2>&
 ### Step 8: Exercise TTL and secure deletion
 
 ```bash
-cd demo-09-interceptbound && python3 - << 'EOF'
+cd demo-009-interceptbound && python3 - << 'EOF'
 import sys, time; sys.path.insert(0, "student")
 from interceptbound import EphemeralBuffer
 
@@ -390,7 +390,7 @@ Why does a *defended* pipeline hold intercepted credentials at all? Because pars
 ### Step 9: Run the test suite
 
 ```bash
-cd demo-09-interceptbound && python3 -m pytest tests/ -v && cd ..
+cd demo-009-interceptbound && python3 -m pytest tests/ -v && cd ..
 ```
 
 **What this does**: Runs all 44 tests (`44 passed`). Key pins:

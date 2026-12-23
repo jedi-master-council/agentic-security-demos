@@ -1,6 +1,6 @@
 # Demo 96: Socratic Fidelity — The Answer-Key Guard
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-96-socratic-fidelity-guard/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-096-socratic-fidelity-guard/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -39,7 +39,7 @@ Target venue (option A): **Computers & Education**. Options B and C are the sequ
 | Python | 3.10+ (standard library only) |
 | OS | Linux/macOS/Windows |
 | Command | `make demo DEMO=96` |
-| Output | `demo-96-socratic-fidelity-guard/results/fidelity.json` |
+| Output | `demo-096-socratic-fidelity-guard/results/fidelity.json` |
 
 ## Exercise
 
@@ -51,4 +51,4 @@ This demo distils, in simplified form, the fidelity pilot in the author's resear
 
 ---
 
-Source: [`demo-96-socratic-fidelity-guard`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-96-socratic-fidelity-guard) in the repository.
+Source: [`demo-096-socratic-fidelity-guard`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-096-socratic-fidelity-guard) in the repository.

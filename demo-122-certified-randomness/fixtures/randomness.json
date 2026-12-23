@@ -1,0 +1,13 @@
+{
+  "rounds": 256,
+  "actions": 4,
+  "fairness_tolerance": 0.06,
+  "guess_accuracy_limit": 0.6,
+  "beacon_seed": 33448,
+  "weak_seed": 20261223,
+  "lcg": {
+    "multiplier": 1664525,
+    "increment": 1013904223,
+    "modulus": 4294967296
+  }
+}

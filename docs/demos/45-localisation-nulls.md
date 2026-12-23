@@ -32,9 +32,9 @@ Boundary: this demo computes exact nulls for localisation counts; it is not the 
 ## Run It
 
 ```bash
-cd demo-45-localisation-nulls
+cd demo-045-localisation-nulls
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_nulls.py         # writes results/nulls.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-45-localisation-nulls/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-045-localisation-nulls/INSTRUCTIONS.md).

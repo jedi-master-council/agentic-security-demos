@@ -23,9 +23,9 @@ Boundary: this demo codes accountability TERMS; Demo 38 codes assurance claims a
 ## Run It
 
 ```bash
-cd demo-43-terms-coding
+cd demo-043-terms-coding
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_terms.py         # writes results/terms.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-43-terms-coding/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-043-terms-coding/INSTRUCTIONS.md).

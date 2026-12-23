@@ -1,6 +1,6 @@
 # Demo 68: What Gets Past the Filter? Identifier Residue and Re-identification Risk in Learner Text Sent to Hosted Language Models
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-68-identifier-filter/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-068-identifier-filter/INSTRUCTIONS.md)** — every command with expected output.
 
 **Status (19 November 2026):** design stage. A teaching toy with labelled synthetic fixtures runs offline and its tests pass. **No pilot data have been collected and no results exist.** Every study quantity is `[RESULT PENDING]`.
 
@@ -24,7 +24,7 @@ Study assistants built on hosted models send what learners type to a third party
 - primary: span-level recall per identifier type on scripted messages written to include ordinary, obfuscated and case-varied identifiers
 - secondary: precision (false redaction of subject content such as numbers in statistics problems); share of messages whose remaining quasi-identifiers single out one roster entry
 
-**How the pilot runs.** Scripted messages and a synthetic roster written for this check only; no participants and no real learner text. The local model, if used, runs on the machine through Ollama and its tag and digest are logged. The steps are in [`ZCODE_PROMPT.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-68-identifier-filter/ZCODE_PROMPT.md); the study is registered in `docs/` before the first real run.
+**How the pilot runs.** Scripted messages and a synthetic roster written for this check only; no participants and no real learner text. The local model, if used, runs on the machine through Ollama and its tag and digest are logged. The steps are in [`ZCODE_PROMPT.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-068-identifier-filter/ZCODE_PROMPT.md); the study is registered in `docs/` before the first real run.
 
 **Data.** Scripted synthetic messages, hand-labelled spans and a synthetic roster.
 
@@ -68,4 +68,4 @@ B and C are sequential fallbacks: each is used only after the previous option's 
 | Command | `make demo DEMO=68` |
 
 ---
-Source: [`demo-68-identifier-filter`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-68-identifier-filter) in the repository.
+Source: [`demo-068-identifier-filter`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-068-identifier-filter) in the repository.

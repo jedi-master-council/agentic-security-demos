@@ -4,7 +4,8 @@
 For every demo folder this script:
   * runs the demo's pytest suite and reads the number of passed tests;
   * compares that with the largest `<N> passed` figure stated in INSTRUCTIONS.md;
-  * checks that every `python3 student/*.py` command in INSTRUCTIONS.md exists.
+  * checks that every `python3 student/*.py` command in INSTRUCTIONS.md exists;
+  * checks that the folder name uses a three-digit number.
 
 Run from the repository root:
     python3 tools/check_instructions.py
@@ -15,6 +16,7 @@ from __future__ import annotations
 import re
 import subprocess
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -54,14 +56,27 @@ def main() -> int:
         for demo in demos
         if (match := re.match(r"demo-(\d+)-", demo.name))
     )
-    missing_numbers = [n for n in range(1, 117) if n not in numbers]
+    # Demos 120 and 121 do not exist; 122 follows 119.
+    expected_numbers = [*range(1, 120), 122]
+    missing_numbers = [n for n in expected_numbers if n not in numbers]
     if missing_numbers:
         failures.append(
             "demo folders missing for numbers: "
-            + ", ".join(f"{n:02d}" for n in missing_numbers)
+            + ", ".join(f"{n:03d}" for n in missing_numbers)
         )
-    if len(demos) != 116:
-        failures.append(f"expected 116 demo folders, found {len(demos)}")
+    if len(demos) != len(expected_numbers):
+        failures.append(
+            f"expected {len(expected_numbers)} demo folders, found {len(demos)}"
+        )
+    failures.extend(
+        f"{demo.name}: folder number must have three digits"
+        for demo in demos
+        if not re.match(r"demo-\d{3}-", demo.name)
+    )
+
+    # The suites are independent, so run a few at a time.
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        suites = dict(zip(demos, pool.map(actual_passed, demos)))
 
     for demo in demos:
         instructions = demo / "INSTRUCTIONS.md"
@@ -84,7 +99,7 @@ def main() -> int:
             continue
 
         checked += 1
-        actual, code = actual_passed(demo)
+        actual, code = suites[demo]
         if actual is None:
             failures.append(
                 f"{demo.name}: could not read a pytest summary (exit {code})"

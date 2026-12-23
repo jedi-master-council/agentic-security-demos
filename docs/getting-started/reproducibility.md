@@ -6,7 +6,7 @@ Every demo run produces a JSON result with these fields:
 
 ```json
 {
-  "demo": "demo-01-blind-verification",
+  "demo": "demo-001-blind-verification",
   "experiment": "comparison",
   "seed": 42,
   "commit": "abc1234",
@@ -24,7 +24,7 @@ Every demo run produces a JSON result with these fields:
 
 | Field | Description | Example |
 |-------|-------------|---------|
-| `demo` | Demo identifier | `demo-01-blind-verification` |
+| `demo` | Demo identifier | `demo-001-blind-verification` |
 | `experiment` | Experiment name | `comparison`, `drift_detection` |
 | `seed` | Random seed for determinism | `42` |
 | `commit` | Git SHA or `local` | `abc1234` |
@@ -53,7 +53,7 @@ The `shared/result_schema.py` module provides:
 from shared.result_schema import write_result
 
 write_result(
-    demo="demo-01-blind-verification",
+    demo="demo-001-blind-verification",
     experiment="my_experiment",
     seed=42,
     result="pass",
@@ -108,7 +108,7 @@ The `shared/reproducibility.py` module captures:
 
 | Field | Value |
 |-------|-------|
-| Demo | `demo-01-blind-verification` |
+| Demo | `demo-001-blind-verification` |
 | Experiment | `blind_commitment_comparison` |
 | Seed | `42` |
 | Commit | `a1b2c3d4` |

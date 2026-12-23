@@ -32,9 +32,9 @@ Boundary: this toy demonstrates agreement-gate mechanics with two deterministic 
 ## Run It
 
 ```bash
-cd demo-13-typed-commitments
+cd demo-013-typed-commitments
 python3 -m pytest tests/ -v          # 6 tests, <1 min
 python3 student/agreement_gate.py    # writes results/toy_eval.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-13-typed-commitments/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-013-typed-commitments/INSTRUCTIONS.md).

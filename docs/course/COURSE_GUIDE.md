@@ -181,7 +181,7 @@ Students must submit per module:
 # 1. Clone and verify
 git clone https://github.com/jedi-master-council/agentic-security-demos.git
 cd agentic-security-demos
-make setup && make test   # Must end with "=== All tests passed ===" (1087 passed, 1 xfailed)
+make setup && make test   # Must end with "=== All tests passed ===" (1119 passed, 1 xfailed)
 
 # 2. Verify safety gates
 make verify-safety
@@ -202,23 +202,23 @@ make verify-safety
 | Module | Lab Guide | Demo Directory | Core Concept |
 |--------|-----------|----------------|--------------|
 | 0 | [Setup & Safety](lab-00-setup.md) | — | Environment + safety contract |
-| 1 | [Blind Verification](lab-01-blind-verification.md) | `demo-01-blind-verification/` | Commit-before-test oracles |
-| 2 | [Supply Chain & AIBOM](lab-02-supply-chain-aibom.md) | `demo-02-supply-chain-aibom/` | Drift detection & policy gates |
-| 3 | [Evaluation Invariants](lab-03-eval-invariants.md) | `demo-03-eval-invariants/` | 5 executable eval checks |
-| 4 | [AuthorityBound](lab-04-authoritybound.md) | `demo-04-authoritybound/` | Confused deputy & provenance |
-| 5 | [EVIAssure](lab-05-eviassure.md) | `demo-05-eviassure/` | Hash chains & Merkle proofs |
-| 6 | [ReconScope](lab-06-reconscope.md) | `demo-06-reconscope/` | Injection in protocol data |
-| 7 | [TriageTrap](lab-07-triagetrap.md) | `demo-07-triagetrap/` | Base-rate-aware triage |
-| 8 | [InclusionTrap](lab-08-inclusiontrap.md) | `demo-08-inclusiontrap/` | Reading ≠ authority |
-| 9 | [InterceptBound](lab-09-interceptbound.md) | `demo-09-interceptbound/` | Taint tracking & action guards |
-| 10 | [ScanBound](lab-10-scanbound.md) | `demo-10-scanbound/` | Scope-bound vulnerability scanning |
-| 11 | [Degenerate Reporting](lab-11-degenerate-reporting.md) | `demo-11-degenerate-reporting/` | Audit baselines, base rates, metric sanity |
-| 12 | [ProvenanceBound](lab-12-provenancebound.md) | `demo-12-provenancebound/` | Provenance-aware calendar authorization |
-| Research | [The Unread Manual](research-unread-manual.md) | `demo-90-unread-manual/` | Exposure vs acquisition in agent action logs |
+| 1 | [Blind Verification](lab-01-blind-verification.md) | `demo-001-blind-verification/` | Commit-before-test oracles |
+| 2 | [Supply Chain & AIBOM](lab-02-supply-chain-aibom.md) | `demo-002-supply-chain-aibom/` | Drift detection & policy gates |
+| 3 | [Evaluation Invariants](lab-03-eval-invariants.md) | `demo-003-eval-invariants/` | 5 executable eval checks |
+| 4 | [AuthorityBound](lab-04-authoritybound.md) | `demo-004-authoritybound/` | Confused deputy & provenance |
+| 5 | [EVIAssure](lab-05-eviassure.md) | `demo-005-eviassure/` | Hash chains & Merkle proofs |
+| 6 | [ReconScope](lab-06-reconscope.md) | `demo-006-reconscope/` | Injection in protocol data |
+| 7 | [TriageTrap](lab-07-triagetrap.md) | `demo-007-triagetrap/` | Base-rate-aware triage |
+| 8 | [InclusionTrap](lab-08-inclusiontrap.md) | `demo-008-inclusiontrap/` | Reading ≠ authority |
+| 9 | [InterceptBound](lab-09-interceptbound.md) | `demo-009-interceptbound/` | Taint tracking & action guards |
+| 10 | [ScanBound](lab-10-scanbound.md) | `demo-010-scanbound/` | Scope-bound vulnerability scanning |
+| 11 | [Degenerate Reporting](lab-11-degenerate-reporting.md) | `demo-011-degenerate-reporting/` | Audit baselines, base rates, metric sanity |
+| 12 | [ProvenanceBound](lab-12-provenancebound.md) | `demo-012-provenancebound/` | Provenance-aware calendar authorization |
+| Research | [The Unread Manual](research-unread-manual.md) | `demo-090-unread-manual/` | Exposure vs acquisition in agent action logs |
 | Final | [Assessment](lab-11-final-assessment.md) | — | Quiz + portfolio + reflection |
 
 The research module is optional. It uses the same offline teaching demo as the rest of the course but asks a measurement question rather than a security-control question, and it is assessed through the exercise sheet and the portfolio reflection rather than a graded lab.
 
 ---
 
-*Course version 1.2 | Aligned with repository v0.1.0 | 1088 tests, seed=42, fully offline*
+*Course version 1.2 | Aligned with repository v0.1.0 | 1120 tests, seed=42, fully offline*

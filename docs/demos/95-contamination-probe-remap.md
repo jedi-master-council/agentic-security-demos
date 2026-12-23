@@ -1,6 +1,6 @@
 # Demo 95: Contamination Probe — A Keyed Remap
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-95-contamination-probe-remap/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-095-contamination-probe-remap/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -38,7 +38,7 @@ Target venue (option A): **Journal of Machine Learning Research**. Options B and
 | Python | 3.10+ (standard library only) |
 | OS | Linux/macOS/Windows |
 | Command | `make demo DEMO=95` |
-| Output | `demo-95-contamination-probe-remap/results/probe.json` |
+| Output | `demo-095-contamination-probe-remap/results/probe.json` |
 
 ## Exercise
 
@@ -50,4 +50,4 @@ This demo distils, in simplified form, the contamination probe pilot (P2) of SAF
 
 ---
 
-Source: [`demo-95-contamination-probe-remap`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-95-contamination-probe-remap) in the repository.
+Source: [`demo-095-contamination-probe-remap`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-095-contamination-probe-remap) in the repository.

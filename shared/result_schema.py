@@ -119,15 +119,15 @@ def capture_environment() -> str:
 
 
 def demo_number(demo: str) -> str:
-    """Return the two-digit demo number for a demo name or number.
+    """Return the three-digit demo number for a demo name or number.
 
-    Accepts "demo-05-eviassure", "05" or 5 and returns "05" — the form the
-    root Makefile's ``make demo DEMO=05`` expects.
+    Accepts "demo-005-eviassure", "05" or 5 and returns "005" — the form
+    used in the folder names.  The root Makefile accepts 5, 05 and 005.
     """
     text = str(demo)
     if text.startswith("demo-"):
         text = text.split("-")[1]
-    return text.zfill(2)
+    return text.zfill(3)
 
 
 def format_command(demo: str, experiment: str = "default") -> str:

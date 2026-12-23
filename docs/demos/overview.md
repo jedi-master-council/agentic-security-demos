@@ -1,6 +1,6 @@
 # Demos Overview
 
-The catalogue covers **116 public demos in this repository**: 12 course-format modules (01–12, with full labs), 81 short-format teaching toys (13–93, ~30 min each), five public pilot extracts (94–98, ~15 min each) and 18 public teaching extracts (99–116, ~15 min each). Demos 91–93 are simplified, synthetic teaching versions of journal-first studies; 94–98 are teaching extracts of research pilots, each with a journal venue ladder; 99–116 are teaching extracts of further studies in the research programme, each with a journal venue ladder. The path diagram below shows the core progression through the 12 course modules; the Quick Comparison table lists every demo in this repository.
+The catalogue covers **120 public demos in this repository**: 12 course-format modules (01–12, with full labs), 81 short-format teaching toys (13–93, ~30 min each), five public pilot extracts (94–98, ~15 min each) and 22 public teaching extracts (99–119 and 122, ~15 min each; 120 and 121 do not exist). Demos 91–93 are simplified, synthetic teaching versions of journal-first studies; 94–98 are teaching extracts of research pilots, each with a journal venue ladder; 99–119 and 122 are teaching extracts of further studies in the research programme; some venue rows are still open. The path diagram below shows the core progression through the 12 course modules; the Quick Comparison table lists every demo in this repository.
 
 ## Learning Path (core modules 01–12)
 
@@ -146,6 +146,10 @@ graph TD
 | **114** | Rogue Machines | Windowed drift trades recall for precision | 15 min |
 | **115** | Bitcoin and Quantum | Exposure is concentrated in p2pk and tied to key-break shares | 15 min |
 | **116** | Cross-Chain Quantum | Decay limits reach, but one bridge and one chain are single points | 15 min |
+| **117** | Precertified Circuits | Picking the lowest bound erodes its coverage | 15 min |
+| **118** | Learned Quantum Checking | Checking without assumptions can cost more than relearning | 15 min |
+| **119** | PQ Delegation Chains | The size cap breaks before the verification budget | 15 min |
+| **122** | Certified Randomness | Even counts do not make a source unpredictable | 15 min |
 
 ## Common Themes
 
@@ -157,7 +161,7 @@ graph TD
 | **Scope Enforcement** | 02, 04, 06, 08, 10, 12, 24, 26, 31, 48, 49, 50 | Explicit allowlists only |
 | **Taint Tracking** | 09, 10, 44 | Track data source through pipeline |
 | **Oracle Separation** | 01, 11, 12, 17, 59 | Labels never drive attempts; claims checked against logs |
-| **Cryptographic Evidence** | 05, 29, 47 | Hash chains, Merkle trees, pre-reveal seals |
+| **Cryptographic Evidence** | 05, 29, 47, 119, 122 | Hash chains, Merkle trees, pre-reveal seals, signature size |
 | **Supply Chain Safety** | 02, 21, 25, 27, 30, 31, 40, 42, 46 | Registries, attestations, pins, defaults |
 | **Agent Memory** | 22, 28 | Leakage (privacy) is not poisoning (integrity) |
 | **Human & Societal Measurement** | 51, 53, 56, 57, 58, 59 | Measured claims need samples, codebooks and predeclared rules |
@@ -167,7 +171,7 @@ graph TD
 | **Fidelity, Testimony & Reliability** | 91, 92, 93 | Measure agreement, deference and hazard, not fluency |
 | **Pilot Methods** | 94, 95, 96, 97, 98 | Pre-commit the rule, compare with a floor, and report agreement or disagreement |
 | **Governance, Agency and Trust** | 99, 100, 104, 105, 113, 114 | Safeguards, triggers, goal-directed action, shadow use, trust gates and rogue detection |
-| **Measurement, Attribution and Resilience** | 101, 102, 103, 106, 107, 108, 109, 110, 111, 112, 115, 116 | Change points, attribution, robustness bounds, cascades, games and quantum exposure |
+| **Measurement, Attribution and Resilience** | 101, 102, 103, 106, 107, 108, 109, 110, 111, 112, 115, 116, 117, 118 | Change points, attribution, robustness bounds, cascades, games and quantum exposure |
 
 ## Prerequisites by Demo
 
@@ -289,6 +293,10 @@ graph TD
 | 114 | Sliding windows, metrics | Rogue machines, purpose drift |
 | 115 | Shares, scenarios | UTXO exposure, quantum scenarios |
 | 116 | Graphs, BFS, articulation | Cross-chain exposure, shared risk |
+| 117 | Ridge fit, quantiles | Conformal bounds, selection pressure |
+| 118 | Norms, sample sizes | Independent checking, assumptions |
+| 119 | Integer arithmetic | Post-quantum signature size, budgets |
+| 122 | Hashing, modular arithmetic | Commit-reveal, predictable generators |
 
 ## Recommended Order
 
@@ -310,7 +318,7 @@ graph TD
 11. **11** Degenerate Reporting — Audit any evaluation, including your own
 12. **12** ProvenanceBound — Provenance-aware authorization for untrusted content
 
-### Short-Format Toys and Pilot Extracts (13–116)
+### Short-Format Toys and Pilot Extracts (13–122)
 Each is one teaching toy or teaching extract (~15–30 min, standard library only): run the tests, run the script, read the table.
 1. **13–21** — Pipeline and intelligence toys: agreement gates, conformal gating, probes, spread, claims-vs-logs, lineage, cross-lingual transfer, censuses
 2. **22–34** — Capability, memory, supply-chain and documentation toys: injection channels, leakage, faults, delegation, attestations, sandboxes, defaults, coding exercises
@@ -322,7 +330,7 @@ Each is one teaching toy or teaching extract (~15–30 min, standard library onl
 8. **70–79** — Journal-track method toys: separation of duty, feature-erasure search, control mapping, open-set rejection, Lipschitz bounds, advisory linkage, patrol search, Horn repair, sequential covering, contrast sets
 9. **80–93** — Systematisation, benchmark, census and journal-first methods: injection-defence SoK, frozen benchmark, score transfer, MCP census, drift, enforcement matrix, PII census, skill supply chain, detection benchmark, schema divergence, unread manual, tutor fidelity, adversarial testimony, pipeline reliability
 10. **94–98** — Pilot extracts: non-LLM baselines under leave-one-presentation-out, a contamination probe with a keyed remap, an answer-key guard for Socratic fidelity, delegated-action coding in published rules, and a pre-commitment check against negotiation-manipulation attacks
-11. **99–116** — Teaching extracts: safeguard removal, trigger probes, corpus change points, agency attribution, stored programmes, threat classification, shadow AI, autonomous malware, disinformation, misalignment atlas, causal attribution, certified robustness, graph cascade awareness, MARL escalation, navigation trust, rogue-machine detection, Bitcoin quantum exposure and cross-chain propagation
+11. **99–119 and 122** — Teaching extracts: safeguard removal, trigger probes, corpus change points, agency attribution, stored programmes, threat classification, shadow AI, autonomous malware, disinformation, misalignment atlas, causal attribution, certified robustness, graph cascade awareness, MARL escalation, navigation trust, rogue-machine detection, Bitcoin quantum exposure and cross-chain propagation
 
 ## Cross-Demo Exercises
 
@@ -449,6 +457,10 @@ Suggested cross-demo integration exercises:
 | 114 | When does a window raise precision? | Change the window and threshold |
 | 115 | Which UTXO category is most concentrated? | Move value between categories |
 | 116 | Which bridge is a single point of failure? | Remove the C1-C4 bridge |
+| 117 | Why does coverage fall as the pool grows? | Set alpha to 0.05 and add K = 32 |
+| 118 | When is relearning cheaper than checking? | Shrink the dimension to 8 |
+| 119 | Which limit binds first? | Set public keys to 0 bytes per hop |
+| 122 | Which check catches the balanced generator? | Raise the guess limit to 1.0 |
 
 ## Assessment Rubric
 

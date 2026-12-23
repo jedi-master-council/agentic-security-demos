@@ -1,6 +1,6 @@
 # Demo 78: Sequential Covering Decision Lists for Lexical URL Features
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-78-sequential-covering/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-078-sequential-covering/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -45,4 +45,4 @@ a venue result, or a measured effect size.
 
 ---
 
-Source: [`demo-78-sequential-covering`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-78-sequential-covering) in the repository.
+Source: [`demo-078-sequential-covering`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-078-sequential-covering) in the repository.

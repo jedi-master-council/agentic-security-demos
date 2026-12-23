@@ -1,6 +1,6 @@
 # Demo 90: The Unread Manual — Exposure and Acquisition of Repository Guidance
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-90-unread-manual/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-090-unread-manual/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -33,7 +33,7 @@ Target venue (option A): **Empirical Software Engineering (EMSE)**, rolling subm
 | Python | 3.10+ (standard library only) |
 | OS | Linux/macOS/Windows |
 | Command | `make demo DEMO=90` |
-| Output | `demo-90-unread-manual/results/context_acquisition.json` |
+| Output | `demo-090-unread-manual/results/context_acquisition.json` |
 
 ## Exercise
 
@@ -45,4 +45,4 @@ This demo distils, in simplified form, the procedure of a study in the author's 
 
 ---
 
-Source: [`demo-90-unread-manual`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-90-unread-manual) in the repository.
+Source: [`demo-090-unread-manual`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-090-unread-manual) in the repository.

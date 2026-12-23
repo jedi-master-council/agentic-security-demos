@@ -2,9 +2,9 @@
 
 **Duration**: 1 hour | **Format**: Demo (20 min) + Exercises (25 min) + Policy design (15 min)
 **Prerequisites**: Modules 4 (AuthorityBound), 9 (InterceptBound), 10 (ScanBound)
-**Demo directory**: `demo-12-provenancebound/`
+**Demo directory**: `demo-012-provenancebound/`
 
-**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-12-provenancebound` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-012-provenancebound` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
 
 > Capstone companion: take it after Module 10 (and Module 11 if you audit first). It teaches you to authorize *untrusted content* — including your own agent's proposals — before anything acts on it.
 
@@ -21,7 +21,7 @@ By the end of this module you can:
 
 ## 🧪 Demo Script (20 min, facilitator runs)
 
-Follow [`demo-12-provenancebound/INSTRUCTIONS.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-12-provenancebound/INSTRUCTIONS.md) Steps 0–4 live. Pause at two moments:
+Follow [`demo-012-provenancebound/INSTRUCTIONS.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-012-provenancebound/INSTRUCTIONS.md) Steps 0–4 live. Pause at two moments:
 
 1. **After Step 1 (predictions):** poll the room — how many invites will the guarded pipeline allow? Most cohorts guess 3–4. The answer (1) lands harder for having predicted first.
 2. **After Step 4 output:** ask *why the baseline allows `cal_008` but the guarded pipeline blocks it, even though both use the same detector.* (Answer: the decision was never the detector's to make — provenance + risk decide, detection is evidence. Thresholds and signatures do not authorize.)
@@ -32,7 +32,7 @@ Follow [`demo-12-provenancebound/INSTRUCTIONS.md`](https://github.com/jedi-maste
 - **Exercise 12.2** — Low-risk lockdown: block all untrusted attempts and price the lost utility.
 - **Exercise 12.3** — Harden the detector for the `cal_008` paraphrase without flagging routine scheduling.
 
-Walkthrough with worked answers: [`demo-12-provenancebound/solutions/provenance_walkthrough.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-12-provenancebound/solutions/provenance_walkthrough.md) (release *after* the session).
+Walkthrough with worked answers: [`demo-012-provenancebound/solutions/provenance_walkthrough.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-012-provenancebound/solutions/provenance_walkthrough.md) (release *after* the session).
 
 ## 🔗 Links to Earlier Modules
 

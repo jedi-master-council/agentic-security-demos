@@ -1,6 +1,6 @@
 # Demo 85: The Enforcement Matrix
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-85-enforcement-matrix/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-085-enforcement-matrix/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -40,4 +40,4 @@ This demo distils, in simplified form, the procedure of a study in the author's 
 
 ---
 
-Source: [`demo-85-enforcement-matrix`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-85-enforcement-matrix) in the repository.
+Source: [`demo-085-enforcement-matrix`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-085-enforcement-matrix) in the repository.

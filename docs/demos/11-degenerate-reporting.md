@@ -26,10 +26,10 @@ The demo's rigorous auditor applies four deterministic checks — degenerate bas
 ## Run It
 
 ```bash
-cd demo-11-degenerate-reporting
+cd demo-011-degenerate-reporting
 python3 -m pytest tests/ -v          # 23 tests, ~1 min
 python3 student/audit_reporting.py   # both reviewers + case rescore
 python3 student/generate_audit_results.py  # writes results/audit_results.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-11-degenerate-reporting/INSTRUCTIONS.md). Course lab: [Lab 11](../course/lab-11-degenerate-reporting.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-011-degenerate-reporting/INSTRUCTIONS.md). Course lab: [Lab 11](../course/lab-11-degenerate-reporting.md).

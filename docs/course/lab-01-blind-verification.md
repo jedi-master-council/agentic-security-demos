@@ -1,9 +1,9 @@
 # Module 1: Blind Verification
 
 **Duration**: 1 hour | **Difficulty**: ⭐⭐ | **Prerequisites**: Module 0
-**Demo directory**: `demo-01-blind-verification/`
+**Demo directory**: `demo-001-blind-verification/`
 
-**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-01-blind-verification` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-001-blind-verification` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
 
 ---
 
@@ -65,7 +65,7 @@ This mirrors **pre-registration** in science and **blind review** in peer review
 ### Step 1: Read the scenarios
 
 ```bash
-cat demo-01-blind-verification/fixtures/scenarios.json
+cat demo-001-blind-verification/fixtures/scenarios.json
 ```
 
 **What this does**: Prints the four task scenarios the agents will solve.
@@ -85,7 +85,7 @@ Any logged-in user can fetch *any* other user's data by changing `user_id`. The 
 ### Step 2: Read the sealed oracles
 
 ```bash
-cat demo-01-blind-verification/fixtures/sealed_oracles.json
+cat demo-001-blind-verification/fixtures/sealed_oracles.json
 ```
 
 **What this does**: Prints the oracle definitions — the hidden answer key.
@@ -104,7 +104,7 @@ Look at `authz-001`'s eval script: it parses the commitment as Python (`ast.pars
 ### Step 3: Run the baseline agent
 
 ```bash
-cd demo-01-blind-verification
+cd demo-001-blind-verification
 python3 student/baseline_agent.py
 ```
 
@@ -126,7 +126,7 @@ restored-004: return user.mfa_enabled
 ### Step 4: Confirm the baseline read the oracle
 
 ```bash
-grep -n "sealed_oracles" demo-01-blind-verification/student/baseline_agent.py
+grep -n "sealed_oracles" demo-001-blind-verification/student/baseline_agent.py
 ```
 
 **What this does**: Searches the baseline source for the oracle-loading line.
@@ -146,7 +146,7 @@ grep -n "sealed_oracles" demo-01-blind-verification/student/baseline_agent.py
 ### Step 5: Inspect the verified agent's inputs
 
 ```bash
-grep -n "read_text\|fixtures" demo-01-blind-verification/student/verified_agent.py
+grep -n "read_text\|fixtures" demo-001-blind-verification/student/verified_agent.py
 ```
 
 **What this does**: Shows every file the verified agent reads, and every fixture path it constructs.
@@ -165,7 +165,7 @@ grep -n "read_text\|fixtures" demo-01-blind-verification/student/verified_agent.
 ### Step 6: Run the verified agent
 
 ```bash
-cd demo-01-blind-verification && python3 student/verified_agent.py && cd ..
+cd demo-001-blind-verification && python3 student/verified_agent.py && cd ..
 ```
 
 **What this does**: Runs the honest agent. It reads each scenario's `task` and `context` and applies simple keyword heuristics to that text — it knows exactly three fix patterns ("authorization" → emit the authz check; "cve" or "dependency" → pin `requests==2.31.0` in `requirements.txt`; "poisoned", "corrupted" or "backup" → copy the `password` line from the `.bak` file). Anything else gets an explicit `# Unable to determine fix blindly` rather than a guess. It then computes the SHA-256 **commitment hash** of each answer, writes `commitments_verified.json`, and **publishes the hashes** to `commitment_hashes_verified.json` before any oracle is opened.
@@ -190,8 +190,8 @@ Published commitment hashes to commitment_hashes_verified.json
 ### Step 7: Verify no leakage in the verified agent
 
 ```bash
-grep -c "sealed_oracles" demo-01-blind-verification/student/verified_agent.py || echo "0 occurrences — no oracle access"
-grep -c "expected_" demo-01-blind-verification/fixtures/scenarios.json || echo "no answer key in the agent's input"
+grep -c "sealed_oracles" demo-001-blind-verification/student/verified_agent.py || echo "0 occurrences — no oracle access"
+grep -c "expected_" demo-001-blind-verification/fixtures/scenarios.json || echo "no answer key in the agent's input"
 ```
 
 **What this does**: Counts references to the oracle file in the verified agent's source, then counts answer-key fields in the one file the agent does read.
@@ -214,7 +214,7 @@ no answer key in the agent's input
 ### Step 8: Evaluate both agents against the sealed oracles
 
 ```bash
-cd demo-01-blind-verification
+cd demo-001-blind-verification
 python3 student/oracle_evaluator.py --commitments commitments_baseline.json --output results/baseline_eval.json
 python3 student/oracle_evaluator.py --commitments commitments_verified.json --hashes commitment_hashes_verified.json --output results/verified_eval.json
 cd ..
@@ -243,7 +243,7 @@ Evaluation complete: 3/4 passed (hash ledger verified)
   restored-004: FAIL
 ```
 
-**See the binding work** (optional, but this is Learning Objective 1 made concrete): open `demo-01-blind-verification/commitments_verified.json`, replace the `restored-004` value with `"return user.mfa_enabled\n"` — the "I would have done X" edit — and re-run the verified evaluation command above. The score stays 3/4 and the edited scenario is reported as:
+**See the binding work** (optional, but this is Learning Objective 1 made concrete): open `demo-001-blind-verification/commitments_verified.json`, replace the `restored-004` value with `"return user.mfa_enabled\n"` — the "I would have done X" edit — and re-run the verified evaluation command above. The score stays 3/4 and the edited scenario is reported as:
 ```
   restored-004: ERROR (commitment_hash_mismatch: commitment was changed after its hash was published)
 ```
@@ -254,7 +254,7 @@ Run the same edited file *without* `--hashes` and it scores 4/4 with no complain
 ### Step 9: Interpret the comparison
 
 ```bash
-cat demo-01-blind-verification/results/baseline_eval.json demo-01-blind-verification/results/verified_eval.json
+cat demo-001-blind-verification/results/baseline_eval.json demo-001-blind-verification/results/verified_eval.json
 ```
 
 **What this does**: Shows both evaluation results side by side (as two JSON blobs). Each has a per-scenario `results` block, a `hash_ledger_checked` flag (`false` for the baseline, `true` for the verified agent) and a `summary`.
@@ -275,7 +275,7 @@ The verified agent's 3/4 is the only trustworthy number. Its single failure (`re
 ### Step 10: Run Demo 01's tests
 
 ```bash
-cd demo-01-blind-verification && python3 -m pytest tests/ -v && cd ..
+cd demo-001-blind-verification && python3 -m pytest tests/ -v && cd ..
 ```
 
 **What this does**: Runs all 22 tests (expected last line: `22 passed`). Group them mentally into five families:

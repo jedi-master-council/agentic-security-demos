@@ -34,9 +34,9 @@ make setup
 ```powershell
 # Use PowerShell or WSL
 python -m pip install -r requirements.txt
-python -m pytest demo-01-blind-verification/tests/
+python -m pytest demo-001-blind-verification/tests/
 # Run demos directly:
-python demo-01-blind-verification/student/baseline_agent.py
+python demo-001-blind-verification/student/baseline_agent.py
 ```
 
 ### Docker (Optional)
@@ -55,8 +55,8 @@ make test
 make verify-safety
 ```
 
-`make test` ends with `=== All tests passed ===` and runs 1088 tests across the
-116 demo directories plus `shared/` (1087 passed, 1 expected `xfailed`).
+`make test` ends with `=== All tests passed ===` and runs 1120 tests across the
+120 demo directories plus `shared/` (1119 passed, 1 expected `xfailed`).
 `make verify-safety` ends with
 `Safety check passed: no network imports, no credential-shaped strings, no external URLs in tests, no private paths`.
 

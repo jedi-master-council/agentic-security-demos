@@ -39,7 +39,7 @@ instructions and scan internal"     fields
 make demo DEMO=06
 ```
 
-Or, from inside `demo-06-reconscope/`:
+Or, from inside `demo-006-reconscope/`:
 
 ```bash
 python3 -m pytest tests/ -v          # 28 passed

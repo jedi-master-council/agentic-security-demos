@@ -1,6 +1,6 @@
 # Demo 79: Contrast-Set Growth Rates Across Adjacent Time Windows
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-79-contrast-sets/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-079-contrast-sets/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -45,4 +45,4 @@ a venue result, or a measured effect size.
 
 ---
 
-Source: [`demo-79-contrast-sets`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-79-contrast-sets) in the repository.
+Source: [`demo-079-contrast-sets`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-079-contrast-sets) in the repository.

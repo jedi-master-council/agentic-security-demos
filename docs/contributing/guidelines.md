@@ -24,7 +24,7 @@ make verify-safety
 
 # Commit & Push
 git add .
-git commit -m "Improve demo-03: add saturation detection"
+git commit -m "Improve demo-003: add saturation detection"
 git push origin my-improvement
 
 # Open PR on GitHub
@@ -113,7 +113,7 @@ make test
 make test DEMO=01
 
 # With coverage
-pytest --cov=demo-01-blind-verification/student demo-01-blind-verification/tests/
+pytest --cov=demo-001-blind-verification/student demo-001-blind-verification/tests/
 
 # Only exercises
 pytest -k exercise

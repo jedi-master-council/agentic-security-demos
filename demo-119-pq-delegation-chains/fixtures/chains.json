@@ -1,0 +1,14 @@
+{
+  "base_bytes": 256,
+  "metadata_bytes_per_hop": 128,
+  "size_cap_bytes": 16384,
+  "verify_budget_ms": 2.0,
+  "target_hops": 6,
+  "size_table_hops": [1, 2, 4, 5, 6],
+  "schemes": [
+    {"name": "classical", "signature_bytes": 64, "public_key_bytes": 32, "verify_ms_per_hop": 0.06},
+    {"name": "pq_lattice", "signature_bytes": 2420, "public_key_bytes": 1312, "verify_ms_per_hop": 0.12},
+    {"name": "pq_hash", "signature_bytes": 7856, "public_key_bytes": 32, "verify_ms_per_hop": 0.90},
+    {"name": "hybrid", "signature_bytes": 2484, "public_key_bytes": 1344, "verify_ms_per_hop": 0.18}
+  ]
+}

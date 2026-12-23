@@ -1,6 +1,6 @@
 # Demo 76: Anytime Search for Minimum-Uncovered Patrol Allocations
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-76-patrol-search/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-076-patrol-search/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -45,4 +45,4 @@ a venue result, or a measured effect size.
 
 ---
 
-Source: [`demo-76-patrol-search`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-76-patrol-search) in the repository.
+Source: [`demo-076-patrol-search`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-076-patrol-search) in the repository.

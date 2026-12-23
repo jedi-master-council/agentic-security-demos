@@ -2,7 +2,7 @@
 
 **Duration**: 1 hour (seminar) or a project brief | **Format**: Demo walkthrough (15 min) + discussion (20 min) + project brief (25 min)
 **Prerequisites**: Module 11 (Degenerate Reporting) and Module 1 (Blind Verification)
-**Demo directory**: `demo-90-unread-manual/`
+**Demo directory**: `demo-090-unread-manual/`
 
 > Optional research-format module. It applies the course's evidence discipline to a question every repository owner now faces: does writing guidance for coding agents change what agents do?
 
@@ -19,7 +19,7 @@ By the end of this module you can:
 
 ## 🧪 Demo Script (15 min, facilitator runs)
 
-Follow [`demo-90-unread-manual/INSTRUCTIONS.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-90-unread-manual/INSTRUCTIONS.md) Steps 0–3 live.
+Follow [`demo-090-unread-manual/INSTRUCTIONS.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-090-unread-manual/INSTRUCTIONS.md) Steps 0–3 live.
 
 1. **Before running**, ask the room: in a run where the README appears in `ls` output, did the agent read it? Most cohorts say yes. The demo's exposure and acquisition columns separate the two.
 2. **After the naive comparison**, ask why readers appear to resolve *less* often. The answer is task difficulty: harder tasks prompt more reading, so the marginal association is negative even when reading helps.

@@ -24,10 +24,10 @@ The demo's key inversion: `cal_008` (third-party paraphrase) is clean to every d
 ## Run It
 
 ```bash
-cd demo-12-provenancebound
+cd demo-012-provenancebound
 python3 -m pytest tests/ -v          # 44 tests, ~1 min
 python3 student/provenancebound.py   # baseline + guarded pipelines
 python3 student/generate_provenance_results.py  # writes results/provenance_results.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-12-provenancebound/INSTRUCTIONS.md). Course lab: [Lab 12](../course/lab-12-provenancebound.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-012-provenancebound/INSTRUCTIONS.md). Course lab: [Lab 12](../course/lab-12-provenancebound.md).

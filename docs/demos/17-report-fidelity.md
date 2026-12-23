@@ -34,9 +34,9 @@ Boundary: this toy audits claims against logs on hand-built trajectories; it is 
 ## Run It
 
 ```bash
-cd demo-17-report-fidelity
+cd demo-017-report-fidelity
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_audit.py         # writes results/fidelity.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-17-report-fidelity/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-017-report-fidelity/INSTRUCTIONS.md).

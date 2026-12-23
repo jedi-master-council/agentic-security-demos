@@ -1,0 +1,11 @@
+demo: 118
+slug: learned-quantum-checking
+title: "Learned Quantum Checking"
+option_a:
+  venue: "Quantum (rolling, to verify)"
+option_b:
+  venue: "Physical Review A (rolling, to verify)"
+  constraint: "Use only after option A's official notification."
+option_c:
+  markdown: "Open / to be decided"
+  constraint: "Use only after option B's official notification."

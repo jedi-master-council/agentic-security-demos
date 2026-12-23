@@ -1,9 +1,9 @@
 # Module 3: Evaluation Invariants
 
 **Duration**: 1.5 hours | **Difficulty**: ⭐⭐⭐ | **Prerequisites**: Module 1
-**Demo directory**: `demo-03-eval-invariants/`
+**Demo directory**: `demo-003-eval-invariants/`
 
-**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-03-eval-invariants` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-003-eval-invariants` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
 
 ---
 
@@ -53,7 +53,7 @@ The 0.07 headline gap between the agents is 0.01 on clean items. A failed invari
 ### Step 1: Read the fixture
 
 ```bash
-cat demo-03-eval-invariants/fixtures/eval_data.json
+cat demo-003-eval-invariants/fixtures/eval_data.json
 ```
 
 **What this does**: Prints five sections:
@@ -90,7 +90,7 @@ You'll verify these predictions in Step 2.
 ### Step 2: Execute the invariant suite
 
 ```bash
-cd demo-03-eval-invariants && python3 student/eval_invariants.py && cd ..
+cd demo-003-eval-invariants && python3 student/eval_invariants.py && cd ..
 ```
 
 **What this does**: Instantiates `EvaluationInvariants` on the fixture and runs all five checks, printing one line per invariant plus a summary line, then each model's headline mean with leaked tasks excluded, and saving `results/invariant_results.json`.
@@ -119,7 +119,7 @@ Note that `task-003` is listed **once** with **two** reasons: the dataset declar
 ### Step 3: Probe the difficulty invariant's thresholds
 
 ```bash
-cd demo-03-eval-invariants && python3 - << 'EOF'
+cd demo-003-eval-invariants && python3 - << 'EOF'
 from pathlib import Path
 import sys
 sys.path.insert(0, "student")
@@ -158,8 +158,8 @@ min_var=0.1 max_ceil=0.9 -> passed=False issues=['low variance (0.032 < 0.1)', '
 ### Step 4: Inspect stability and failure classification logic
 
 ```bash
-sed -n '/def check_stability/,/^    # Invariant 4/p' demo-03-eval-invariants/student/eval_invariants.py
-sed -n '/def check_failure_classification/,/^    # Invariant 5/p' demo-03-eval-invariants/student/eval_invariants.py
+sed -n '/def check_stability/,/^    # Invariant 4/p' demo-003-eval-invariants/student/eval_invariants.py
+sed -n '/def check_failure_classification/,/^    # Invariant 5/p' demo-003-eval-invariants/student/eval_invariants.py
 ```
 
 **What this does**: Prints the source of invariants 3 and 4 (the `def` anchors matter: both method names recur in `run_all()`, and without them `sed` would keep printing to the end of the file).
@@ -176,7 +176,7 @@ sed -n '/def check_failure_classification/,/^    # Invariant 5/p' demo-03-eval-i
 ### Step 5: Produce the human-readable summary
 
 ```bash
-cd demo-03-eval-invariants && python3 student/generate_summary.py && cd ..
+cd demo-003-eval-invariants && python3 student/generate_summary.py && cd ..
 ```
 
 **What this does**: Re-runs all invariants and prints a formatted PASS/FAIL table with per-invariant detail lines, then each model's headline against its clean-task mean, plus writes `results/invariant_results.json`.
@@ -208,7 +208,7 @@ Headline vs clean-task mean (leaked tasks excluded):
 python3 - << 'EOF'
 import json
 from pathlib import Path
-d = json.loads(Path("demo-03-eval-invariants/results/invariant_results.json").read_text())
+d = json.loads(Path("demo-003-eval-invariants/results/invariant_results.json").read_text())
 for k, v in d.items():
     if k == "summary": continue
     print(f"{'PASS' if v['passed'] else 'FAIL'}  {v['invariant']}")
@@ -237,7 +237,7 @@ all_passed: False
 ### Step 7: Compute per-model headline scores and arm the comparison
 
 ```bash
-cd demo-03-eval-invariants && python3 - << 'EOF'
+cd demo-003-eval-invariants && python3 - << 'EOF'
 import json, statistics
 from pathlib import Path
 import sys
@@ -292,7 +292,7 @@ Record in your notes: baseline headline vs clean mean, verified headline vs clea
 ### Step 8: Run Demo 03's test suite
 
 ```bash
-cd demo-03-eval-invariants && python3 -m pytest tests/ -v && cd ..
+cd demo-003-eval-invariants && python3 -m pytest tests/ -v && cd ..
 ```
 
 **What this does**: Runs all 28 tests (expect `28 passed`). Every invariant is tested both ways — it passes on the healthy fixture and fails on a mutated copy that has the defect it guards against — so a check that always passes cannot survive the suite. Notable:

@@ -1,6 +1,6 @@
 # Demo 74: Spectral-Norm Lipschitz Bounds for Two-Layer Linear Maps
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-74-lipschitz-bound/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-074-lipschitz-bound/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -45,4 +45,4 @@ a venue result, or a measured effect size.
 
 ---
 
-Source: [`demo-74-lipschitz-bound`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-74-lipschitz-bound) in the repository.
+Source: [`demo-074-lipschitz-bound`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-074-lipschitz-bound) in the repository.

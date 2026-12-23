@@ -35,12 +35,12 @@ two numbers is the lesson.
 ## Run It
 
 ```bash
-cd demo-57-he-governance-corpus
+cd demo-057-he-governance-corpus
 python3 -m pytest tests/ -v          # 3 tests, <1 min
 python3 student/run_coding.py        # writes results/coding.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-57-he-governance-corpus/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-057-he-governance-corpus/INSTRUCTIONS.md).
 
 ## Relationship to Demos 43 and 58
 

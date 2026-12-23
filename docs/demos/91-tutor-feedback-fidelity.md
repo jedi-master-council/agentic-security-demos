@@ -1,6 +1,6 @@
 # Demo 91: Tutor Feedback Fidelity — Moves, Scaffolds and Leakage
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-91-tutor-feedback-fidelity/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-091-tutor-feedback-fidelity/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -41,7 +41,7 @@ Target venue (option A): **Computers & Education**. Options B and C are the sequ
 | Python | 3.10+ (standard library only) |
 | OS | Linux/macOS/Windows |
 | Command | `make demo DEMO=91` |
-| Output | `demo-91-tutor-feedback-fidelity/results/fidelity.json` |
+| Output | `demo-091-tutor-feedback-fidelity/results/fidelity.json` |
 
 ## Exercise
 
@@ -53,4 +53,4 @@ This demo distils, in simplified form, the procedure of a study in the author's 
 
 ---
 
-Source: [`demo-91-tutor-feedback-fidelity`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-91-tutor-feedback-fidelity) in the repository.
+Source: [`demo-091-tutor-feedback-fidelity`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-091-tutor-feedback-fidelity) in the repository.

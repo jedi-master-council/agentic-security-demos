@@ -34,9 +34,9 @@ Boundary: this demo is a mapping exercise over fixed protocol elements; it is no
 ## Run It
 
 ```bash
-cd demo-33-protocol-coverage
+cd demo-033-protocol-coverage
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_coverage.py      # writes results/coverage.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-33-protocol-coverage/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-033-protocol-coverage/INSTRUCTIONS.md).

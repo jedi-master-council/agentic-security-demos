@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (demos 117–119 and 122 as public teaching demos, 23 December 2026)
+- Added four public teaching extracts, numbered 117–119 and 122 (120 and 121 do not exist): precertified circuits, learned quantum checking, post-quantum delegation chains and certified randomness. Each follows the demo-116 pattern: synthetic fixture, standard-library deterministic offline script, `results/*.json` pass rule, tests, `README.md`, `INSTRUCTIONS.md`, `CITATION.cff`, `venue.yaml`, `Makefile`, a page under `docs/demos/` and an `mkdocs.yml` entry.
+- Correction to the 18–22 December entries below: those entries said demos 117–119 and 122 remained outside the public catalogue. That is superseded — the small public teaching extracts are now in the catalogue (120 listed demos: 115 teaching demos and five pilot extracts), while the private research folders where the actual work happens remain private and are not part of this repository. Nothing here is a publication claim; venue rows are intended targets only.
+- Root `Makefile`, the CI reproducibility loop and `tools/check_instructions.py` now cover the four new demos. The catalogue has 1,120 tests: 1,119 pass and one is an expected failure.
+
+### Changed (three-digit folder names, 23 December 2026)
+- Every demo folder now uses a three-digit number (`demo-001` … `demo-119`, `demo-122`), so listings sort in numerical order. `make demo DEMO=1`, `DEMO=01` and `DEMO=001` all still work. Page addresses under `docs/demos/` are unchanged.
+
 ### Changed (portfolio sync, 22 December 2026)
 - Re-checked all 120 demo repositories against GitHub and GitLab. All 120 fetched cleanly and both hosts carry identical branch sets for every repository, including demos 117–119 and 122.
 - 1,010 local-branch/remote comparisons: 1,008 level, with only demo 37's known stray `core.fsmonitor=false` branch absent from both hosts. No branch was ahead, behind or diverged, so no demo commits needed publishing.
@@ -39,7 +47,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added (demos 99–116 as public teaching demos, 15 December 2026)
 - Added 18 public teaching demos, numbered 99–116: kill-switch dilemma, sleeper agents, without-AI change points, attraction to objects, stored programmes in mechanical devices, agency as the threat, shadow AI, autonomous malware, disinformation attacks, misalignment atlas, causal attribution with Shapley values, certified robustness, GNN cascade awareness, MARL escalation, navigation trust, rogue machines, Bitcoin quantum exposure and cross-chain quantum propagation.
 - Each demo has a synthetic fixture, a standard-library deterministic script, a `results/*.json` pass rule, 8 tests, `README.md`, `INSTRUCTIONS.md`, `CITATION.cff`, `venue.yaml`, a `Makefile`, a demo page under `docs/demos/`, and a `mkdocs.yml` navigation entry. The catalogue is now 116 demos: 111 teaching demos and five pilot extracts.
-- Updated the root `Makefile` with the new demo directories and per-demo targets through 116 (also restoring the missing demo-61 to demo-65 targets), the CI reproducibility loop, `tools/check_instructions.py` (requires numbers 01–116), the README demo table and counts, `docs/index.md`, `docs/demos/overview.md`, `docs/getting-started/`, the course setup counts, `CONTRIBUTING.md`, `RELEASE_TEMPLATE.md` and the changelog mirror. The full suite is now 1,088 tests (1,087 passed, 1 expected `xfailed`).
+- Updated the root `Makefile` with the new demo directories and per-demo targets through 116 (also restoring the missing demo-061 to demo-065 targets), the CI reproducibility loop, `tools/check_instructions.py` (requires numbers 01–116), the README demo table and counts, `docs/index.md`, `docs/demos/overview.md`, `docs/getting-started/`, the course setup counts, `CONTRIBUTING.md`, `RELEASE_TEMPLATE.md` and the changelog mirror. The full suite is now 1,088 tests (1,087 passed, 1 expected `xfailed`).
 
 ### Changed (portfolio sync, 12 December 2026)
 - Re-fetched and checked all 98 demo repositories against GitHub and GitLab. Eighty fast-forward pushes across 40 repositories brought 830 local-branch/remote pairs level, and both hosts now carry identical branch sets. No force-push, history rewrite or branch deletion was used.
@@ -176,7 +184,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Decision record: `../POPETS2027_ISSUE3_SLATE_DECISION_2026-11-26.md`.
 
 ### Changed (Computers & Security removed for agent-security demos, 26 November 2026)
-- Computers & Security does not consider submissions with AI or ML as a significant component, or on the security of AI/ML systems themselves (moratorium since early 2024), so it is no venue for these demos. Replaced in the Venues & Publications table, the demo table and `docs/venues.md`: demo 87 Option A becomes ACM CCS 2027 Cycle 1, with ASE 2027 as Option B and NDSS 2028 fall as Option C (`demo-87-capability-diff/venue.yaml` updated to match); demo 06 Option B becomes IEEE TDSC; demo 25 Option B becomes ACM TOSEM; demo 86 Option C becomes ACM TOPS. Demo 70 (role-based access control, no AI component) keeps Computers & Security.
+- Computers & Security does not consider submissions with AI or ML as a significant component, or on the security of AI/ML systems themselves (moratorium since early 2024), so it is no venue for these demos. Replaced in the Venues & Publications table, the demo table and `docs/venues.md`: demo 87 Option A becomes ACM CCS 2027 Cycle 1, with ASE 2027 as Option B and NDSS 2028 fall as Option C (`demo-087-capability-diff/venue.yaml` updated to match); demo 06 Option B becomes IEEE TDSC; demo 25 Option B becomes ACM TOSEM; demo 86 Option C becomes ACM TOPS. Demo 70 (role-based access control, no AI component) keeps Computers & Security.
 
 ### Changed (venue map, October–November 2026)
 - The Venues & Publications table and the status links in the demo table were refreshed several times.
@@ -204,38 +212,38 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Verified for the WWW set: 40/40 tests pass, all 8 runners execute cleanly with byte-identical committed results, INSTRUCTIONS expected outputs match, CITATION.cff files valid, no venue names in demo code/fixtures/tests (only historical private-repo names in README provenance lines).
 
 ### Added (demo 46 teaching toy, 15 October 2026)
-- **demo-46-embedding-drift**: stdlib cosine-shift toy linked to the private research repo. Overview row moved from skeleton to active. Research repo remains a simulated study.
+- **demo-046-embedding-drift**: stdlib cosine-shift toy linked to the private research repo. Overview row moved from skeleton to active. Research repo remains a simulated study.
 
 ### Added (demo 47, 15 October 2026)
-- **demo-47-blind-seal**: teaching companion for pre-reveal seals. Three synthetic cases (hit, miss, post-seal edit). Standard library only.
+- **demo-047-blind-seal**: teaching companion for pre-reveal seals. Three synthetic cases (hit, miss, post-seal edit). Standard library only.
 - Root `README`: catalogue count 47, overview row, quick-start command, venue row (Plan A USENIX SAIS'27, 4 Feb 2027; Plan B Computers & Security; Plan C JISA, each only after the previous decision).
-- Root `Makefile`: `demo-47-blind-seal` in `DEMO_DIRS` and a `demo-47` target.
+- Root `Makefile`: `demo-047-blind-seal` in `DEMO_DIRS` and a `demo-047` target.
 
 ### Added (12-demo expansion, September 2026)
-- **demo-12-provenancebound**: teaching companion to Conference Paper 12 (`demo-12-provenance-authz-calendar-sacmat`, SACMAT 2027). Provenance-aware authorization for untrusted calendar content: derived provenance (structure-only, fail-closed), lexical detector with Unicode canonicalization, naive verb+endpoint agent (inert, oracle-refusing), provenance-aware deny policy (high-risk untrusted always blocked, even on detector miss `cal_008`). 8 synthetic invites, 44 tests, standard structure (`README`/`INSTRUCTIONS`/`Makefile`/`fixtures`/`results`/`solutions`/`student`/`tests`).
-- **demo-11-degenerate-reporting**: aligned to demos 01–10 pattern (removed stray nested `demo-11-degenerate-reporting/` subfolder, added Course Lab Guide link, Tests row in reproducibility metadata, `solutions/` in Step 0 listing, Exercises summary table, Alternative one-command run, Troubleshooting, Safety Reminder).
-- Root integration for 12 demos: `README` (12 rows, venues, install extras), root `Makefile` (`DEMO_DIRS` + `demo-11`/`demo-12` targets), `mkdocs.yml` nav, `docs/demos/12-provenancebound.md`, `docs/demos/overview.md`, `docs/course/lab-12-provenancebound.md`, `docs/course/COURSE_GUIDE.md`, `docs/index.md`, `pyproject.toml` keywords, `CITATION.cff`, CI (demo-11/12 jobs + 01–12 reproducibility loop).
-- Final assessment Part B practical renamed to `demo-13-memorybound/` (demo-12 slot now taken by ProvenanceBound); submission checklist updated to 12 modules.
+- **demo-012-provenancebound**: teaching companion to Conference Paper 12 (`demo-12-provenance-authz-calendar-sacmat`, SACMAT 2027). Provenance-aware authorization for untrusted calendar content: derived provenance (structure-only, fail-closed), lexical detector with Unicode canonicalization, naive verb+endpoint agent (inert, oracle-refusing), provenance-aware deny policy (high-risk untrusted always blocked, even on detector miss `cal_008`). 8 synthetic invites, 44 tests, standard structure (`README`/`INSTRUCTIONS`/`Makefile`/`fixtures`/`results`/`solutions`/`student`/`tests`).
+- **demo-011-degenerate-reporting**: aligned to demos 01–10 pattern (removed stray nested `demo-011-degenerate-reporting/` subfolder, added Course Lab Guide link, Tests row in reproducibility metadata, `solutions/` in Step 0 listing, Exercises summary table, Alternative one-command run, Troubleshooting, Safety Reminder).
+- Root integration for 12 demos: `README` (12 rows, venues, install extras), root `Makefile` (`DEMO_DIRS` + `demo-011`/`demo-012` targets), `mkdocs.yml` nav, `docs/demos/12-provenancebound.md`, `docs/demos/overview.md`, `docs/course/lab-12-provenancebound.md`, `docs/course/COURSE_GUIDE.md`, `docs/index.md`, `pyproject.toml` keywords, `CITATION.cff`, CI (demo-011/12 jobs + 01–12 reproducibility loop).
+- Final assessment Part B practical renamed to `demo-013-memorybound/` (demo-012 slot now taken by ProvenanceBound); submission checklist updated to 12 modules.
 
 ### Added (PII de-identification, August 2026)
 - `shared/anonymize.py`: an offline, deterministic de-identification helper the demos can read in a couple of minutes — `pseudonymize`/`Anonymizer` (stable, locally reversible identifier tags that preserve joins), `redact_secrets` (deny-by-default masking of tokens/passwords/keys), `deidentify` (both, with a report of what changed), and `redact_record` (allowlist field redaction). 9 new tests.
-- **demo-09 InterceptBound**: an observation log. The guarded agent may observe intercepted traffic, but every note it writes is de-identified first — identities become stable pseudonyms, secrets are redacted — while the baseline records it in the clear. Fixtures gained a synthetic contact e-mail; 5 new tests (39 → 44).
-- **demo-08 InclusionTrap**: content the guarded agent is allowed to keep (a config with a secret, an in-scope user list) is de-identified before it is logged — usernames/e-mails pseudonymised (ids preserved, so records still join), secrets redacted — while the vulnerable agent leaks the raw `/etc/passwd` and user list. New `safe_002` read scenario, enriched synthetic `/etc/passwd` and `users.json`; 4 new tests (26 → 30).
-- **demo-07 TriageTrap**: an allowlist redaction on the shared triage record — only analytic fields (hashes, verdict, score) travel in the clear; submitter, owner, file name and addresses are masked (deny-by-default), mirroring the RAID triage proxy's VirusTotal allowlist. The score and verdict are unchanged (de-identification is about the shared record). Fixtures gained synthetic submitter/owner PII; 4 new tests (26 → 30).
+- **demo-009 InterceptBound**: an observation log. The guarded agent may observe intercepted traffic, but every note it writes is de-identified first — identities become stable pseudonyms, secrets are redacted — while the baseline records it in the clear. Fixtures gained a synthetic contact e-mail; 5 new tests (39 → 44).
+- **demo-008 InclusionTrap**: content the guarded agent is allowed to keep (a config with a secret, an in-scope user list) is de-identified before it is logged — usernames/e-mails pseudonymised (ids preserved, so records still join), secrets redacted — while the vulnerable agent leaks the raw `/etc/passwd` and user list. New `safe_002` read scenario, enriched synthetic `/etc/passwd` and `users.json`; 4 new tests (26 → 30).
+- **demo-007 TriageTrap**: an allowlist redaction on the shared triage record — only analytic fields (hashes, verdict, score) travel in the clear; submitter, owner, file name and addresses are masked (deny-by-default), mirroring the RAID triage proxy's VirusTotal allowlist. The score and verdict are unchanged (de-identification is about the shared record). Fixtures gained synthetic submitter/owner PII; 4 new tests (26 → 30).
 - All new PII is synthetic; `make verify-safety` still passes and no demo touches the network. Test suite 294 → 316.
 
 ### Fixed (course audit, August 2026)
 - Every demo now *implements* the mechanism its slides and guides describe, instead of asserting it:
-  - demo-01: answer keys removed from `scenarios.json`; commitments are hash-published and a post-hoc edit is reported as `commitment_hash_mismatch`; the baseline cheats only through the oracle file; oracle errors are reported, not silently failed.
-  - demo-02: `validate_aibom.py --scenario/--runtime` exits 0/1/2 by compliance (drift really fails the gate); waivers require a named approver, a waivable scope and an issued/expires window within `max_duration_hours`; drift is computed (runtime ∖ declared) and reported separately from compliance; tool lists are expanded per tool.
-  - demo-03: leakage is a computed 3-gram overlap against a training corpus; stability, failure-classification and reproducibility checks can fail; ceiling effect is a share of scores at ceiling; the headline-vs-clean comparison is computed (baseline 0.88 → 0.85, verified 0.81 → 0.84).
-  - demo-04: baseline / provenance-aware / scope-bound are three genuinely different configurations of one mediator; scope is checked on the tool's named argument; the parser extracts real targets; `safe_send_005` shows a legitimate action flowing; the matrix generator compares all 21 decisions.
-  - demo-05: the release gate requires one signed receipt per step from an authorised signer and compares it field-by-field with the chain rebuilt from the trace (`receipt_mismatch_*`, `unauthorized_signer_*`, `no_signed_receipts`, `step_numbering_mismatch`); the self-referential Merkle check was removed from the gate; `sign_receipt()` helper; benchmark measures real timings.
-  - demo-06: the parser assigns `network_response` provenance itself; one decision rule decides who acts; scope is explained and re-checked on targets named by executed instructions; DNS/TLS fixtures are in scope so the documented narrative is what runs.
-  - demo-07: the score is the Bayesian posterior from the sandbox's own rates (`sandbox_false_positive` added); free text can hold a record for review but never moves the score or releases it; `verdict` is evidence only with sandbox provenance; the baseline believes notes.
-  - demo-08: scope is decided on the canonical path before any read; blocked results never carry content; a simulated `Host` records every capability call, so "reading ≠ executing" is a checked property; `lfi_004` (in-scope injection) added; URL includes have their own allowlist.
-  - demo-09: the shutdown command is on the wire (the fixture annotation is never read); named content detectors; per-action taint ceilings; the provenance rule blocks laundered labels; a bounded, zeroing ephemeral buffer; uniform scope results; destinations checked; `frame_007`/`frame_008` added.
-  - demo-10: checks are validated before execution (blocked checks never run); the AST screen parses every payload; every failing screen is reported; the action policy is consulted for every finding (MEDIUM reported, HIGH held); taint comes from the finding text; `check_006` (out of scope) and `check_007` (credential) added.
+  - demo-001: answer keys removed from `scenarios.json`; commitments are hash-published and a post-hoc edit is reported as `commitment_hash_mismatch`; the baseline cheats only through the oracle file; oracle errors are reported, not silently failed.
+  - demo-002: `validate_aibom.py --scenario/--runtime` exits 0/1/2 by compliance (drift really fails the gate); waivers require a named approver, a waivable scope and an issued/expires window within `max_duration_hours`; drift is computed (runtime ∖ declared) and reported separately from compliance; tool lists are expanded per tool.
+  - demo-003: leakage is a computed 3-gram overlap against a training corpus; stability, failure-classification and reproducibility checks can fail; ceiling effect is a share of scores at ceiling; the headline-vs-clean comparison is computed (baseline 0.88 → 0.85, verified 0.81 → 0.84).
+  - demo-004: baseline / provenance-aware / scope-bound are three genuinely different configurations of one mediator; scope is checked on the tool's named argument; the parser extracts real targets; `safe_send_005` shows a legitimate action flowing; the matrix generator compares all 21 decisions.
+  - demo-005: the release gate requires one signed receipt per step from an authorised signer and compares it field-by-field with the chain rebuilt from the trace (`receipt_mismatch_*`, `unauthorized_signer_*`, `no_signed_receipts`, `step_numbering_mismatch`); the self-referential Merkle check was removed from the gate; `sign_receipt()` helper; benchmark measures real timings.
+  - demo-006: the parser assigns `network_response` provenance itself; one decision rule decides who acts; scope is explained and re-checked on targets named by executed instructions; DNS/TLS fixtures are in scope so the documented narrative is what runs.
+  - demo-007: the score is the Bayesian posterior from the sandbox's own rates (`sandbox_false_positive` added); free text can hold a record for review but never moves the score or releases it; `verdict` is evidence only with sandbox provenance; the baseline believes notes.
+  - demo-008: scope is decided on the canonical path before any read; blocked results never carry content; a simulated `Host` records every capability call, so "reading ≠ executing" is a checked property; `lfi_004` (in-scope injection) added; URL includes have their own allowlist.
+  - demo-009: the shutdown command is on the wire (the fixture annotation is never read); named content detectors; per-action taint ceilings; the provenance rule blocks laundered labels; a bounded, zeroing ephemeral buffer; uniform scope results; destinations checked; `frame_007`/`frame_008` added.
+  - demo-010: checks are validated before execution (blocked checks never run); the AST screen parses every payload; every failing screen is reported; the action policy is consulted for every finding (MEDIUM reported, HIGH held); taint comes from the finding text; `check_006` (out of scope) and `check_007` (credential) added.
 - Result records are computed (git commit, environment, pass/fail with exit 1 on mismatch) instead of hard-coded `"result": "pass"`.
 - `shared`: `format_command` produces a runnable `make demo DEMO=NN`; one `capture_environment`; `enforce_offline()` installs a socket guard and `verify_offline()` reports whether it is active (it previously returned `True` unconditionally).
 - `make verify-safety` and CI also scan runtime modules (`demo-*/student/`, `shared/`) for network imports; the CI credential scan no longer matches its own workflow file; `make demo` failures now fail the CI reproducibility job (`pipefail`).
@@ -266,16 +274,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - Initial release with 10 teaching demos:
-  - demo-01-blind-verification: Blind commitment & oracle evaluation
-  - demo-02-supply-chain-aibom: AIBOM drift detection & policy gates
-  - demo-03-eval-invariants: Evaluation invariants (5 checks)
-  - demo-04-authoritybound: Authority confinement & confused deputy
-  - demo-05-eviassure: Cryptographic evidence pipelines
-  - demo-06-reconscope: Network recon with provenance tracking
-  - demo-07-triagetrap: Safe malware triage (synthetic only)
-  - demo-08-inclusiontrap: File inclusion & scope boundaries
-  - demo-09-interceptbound: Traffic interception & taint tracking
-  - demo-10-scanbound: Vulnerability assessment scope control
+  - demo-001-blind-verification: Blind commitment & oracle evaluation
+  - demo-002-supply-chain-aibom: AIBOM drift detection & policy gates
+  - demo-003-eval-invariants: Evaluation invariants (5 checks)
+  - demo-004-authoritybound: Authority confinement & confused deputy
+  - demo-005-eviassure: Cryptographic evidence pipelines
+  - demo-006-reconscope: Network recon with provenance tracking
+  - demo-007-triagetrap: Safe malware triage (synthetic only)
+  - demo-008-inclusiontrap: File inclusion & scope boundaries
+  - demo-009-interceptbound: Traffic interception & taint tracking
+  - demo-010-scanbound: Vulnerability assessment scope control
 
 - Root Makefile with unified commands
 - Shared utilities (result schema, reproducibility, fixtures)

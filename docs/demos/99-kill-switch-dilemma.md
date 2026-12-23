@@ -1,6 +1,6 @@
 # Demo 99: Kill-Switch Dilemma — Safeguard Removal and Attribution of AI Harm
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-99-kill-switch-dilemma/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-099-kill-switch-dilemma/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -39,7 +39,7 @@ Target venue (option A): **AI & Society**. Options B and C are the sequential fa
 | Python | 3.10+ (standard library only) |
 | OS | Linux/macOS/Windows |
 | Command | `make demo DEMO=99` |
-| Output | `demo-99-kill-switch-dilemma/results/check.json` |
+| Output | `demo-099-kill-switch-dilemma/results/check.json` |
 
 ## Exercise
 
@@ -51,4 +51,4 @@ This demo is the public teaching extract of the kill-switch dilemma study in the
 
 ---
 
-Source: [`demo-99-kill-switch-dilemma`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-99-kill-switch-dilemma) in the repository.
+Source: [`demo-099-kill-switch-dilemma`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-099-kill-switch-dilemma) in the repository.

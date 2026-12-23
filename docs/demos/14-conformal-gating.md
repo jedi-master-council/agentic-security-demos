@@ -33,9 +33,9 @@ Boundary: this toy shows a calibration mechanism on fixed episodes; it is not de
 ## Run It
 
 ```bash
-cd demo-14-conformal-gating
+cd demo-014-conformal-gating
 python3 -m pytest tests/ -v          # 6 tests, <1 min
 python3 student/run_gate.py          # writes results/gating_eval.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-14-conformal-gating/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-014-conformal-gating/INSTRUCTIONS.md).

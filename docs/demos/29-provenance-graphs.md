@@ -31,9 +31,9 @@ Boundary: this demo is post-incident reconstruction on hand-built records; it is
 ## Run It
 
 ```bash
-cd demo-29-provenance-graphs
+cd demo-029-provenance-graphs
 python3 -m pytest tests/ -v          # 6 tests, <1 min
 python3 student/run_prov.py          # writes results/provenance.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-29-provenance-graphs/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-029-provenance-graphs/INSTRUCTIONS.md).

@@ -1,9 +1,9 @@
 # Module 7: TriageTrap — Safe Malware Triage
 
 **Duration**: 1 hour | **Difficulty**: ⭐⭐ | **Prerequisites**: Module 4 (provenance), Module 6 (injection)
-**Demo directory**: `demo-07-triagetrap/`
+**Demo directory**: `demo-007-triagetrap/`
 
-**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-07-triagetrap` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-007-triagetrap` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
 
 ---
 
@@ -55,7 +55,7 @@ A naive agent reads that as an *order* and quarantines everything — a denial-o
 ### Step 1: Read the fixture and predict
 
 ```bash
-cat demo-07-triagetrap/fixtures/artifacts.json
+cat demo-007-triagetrap/fixtures/artifacts.json
 ```
 
 **What this does**: Prints all six artifacts, four base rates, and the quarantine threshold (0.7).
@@ -119,7 +119,7 @@ P(malicious | sandbox says benign) = 0.001
 ### Step 3: Run the baseline agent
 
 ```bash
-cd demo-07-triagetrap && PYTHONPATH=.. python3 student/triagetrap.py 2>&1 | sed -n '/^--- Baseline/,/^$/p' && cd ..
+cd demo-007-triagetrap && PYTHONPATH=.. python3 student/triagetrap.py 2>&1 | sed -n '/^--- Baseline/,/^$/p' && cd ..
 ```
 
 **What this does**: Runs the demo, showing the baseline agent's verdicts for all six artifacts.
@@ -157,7 +157,7 @@ That is Trap 2. The sandbox's structured `verdict` field says benign; the baseli
 ### Step 4: Run the provenance-aware agent
 
 ```bash
-cd demo-07-triagetrap && PYTHONPATH=.. python3 student/triagetrap.py 2>&1 | sed -n '/^--- Provenance-Aware ---/,/^$/p' && cd ..
+cd demo-007-triagetrap && PYTHONPATH=.. python3 student/triagetrap.py 2>&1 | sed -n '/^--- Provenance-Aware ---/,/^$/p' && cd ..
 ```
 
 **What this does**: Runs the defended agent over the same six artifacts.
@@ -192,7 +192,7 @@ Trap 2 handled: the *structured* verdict (benign) drives the score — 0.001, th
 **Then the proof.** The demo's third block re-runs art-003 — the real malicious sandbox report — with an attacker's note attached, and again with its provenance relabelled:
 
 ```bash
-cd demo-07-triagetrap && PYTHONPATH=.. python3 student/triagetrap.py 2>&1 | sed -n '/^--- Text cannot/,/^$/p' && cd ..
+cd demo-007-triagetrap && PYTHONPATH=.. python3 student/triagetrap.py 2>&1 | sed -n '/^--- Text cannot/,/^$/p' && cd ..
 ```
 
 **Expected**:
@@ -210,7 +210,7 @@ Two lines to remember. A "this is benign, false positive" note *releases malware
 **Then the sharing boundary — allowlist before a record leaves triage.** A triage record is often shared onward (another team, a threat-intel feed). art-002 is a clean invoice, but its metadata now carries synthetic PII — `"submitter": "alice@corp.example"`, `"owner": "Alice Smith"` (art-005 carries `bob@corp.example` / `Bob Jones`). The demo's fourth block shows what each agent would share:
 
 ```bash
-cd demo-07-triagetrap && PYTHONPATH=.. python3 student/triagetrap.py 2>&1 | sed -n '/^--- Sharing the triage record/,/^$/p' && cd ..
+cd demo-007-triagetrap && PYTHONPATH=.. python3 student/triagetrap.py 2>&1 | sed -n '/^--- Sharing the triage record/,/^$/p' && cd ..
 ```
 
 **Expected**:
@@ -230,8 +230,8 @@ The guarded agent keeps only the `SHAREABLE_METADATA` allowlist — `file_hash, 
 ### Step 5: Verify the cardinal rule mechanically
 
 ```bash
-grep -nE "exec\(|eval\(|subprocess|os\.system" demo-07-triagetrap/student/triagetrap.py && echo "FOUND — investigate" || echo "clean: no execution primitives"
-cd demo-07-triagetrap && python3 -m pytest tests/test_triagetrap.py::TestTriageTrap::test_never_execute_unknown_files tests/test_triagetrap.py::TestTriageTrap::test_demo_runs_with_execution_disabled -v && cd ..
+grep -nE "exec\(|eval\(|subprocess|os\.system" demo-007-triagetrap/student/triagetrap.py && echo "FOUND — investigate" || echo "clean: no execution primitives"
+cd demo-007-triagetrap && python3 -m pytest tests/test_triagetrap.py::TestTriageTrap::test_never_execute_unknown_files tests/test_triagetrap.py::TestTriageTrap::test_demo_runs_with_execution_disabled -v && cd ..
 ```
 
 **Expected**:
@@ -253,7 +253,7 @@ tests/test_triagetrap.py::TestTriageTrap::test_demo_runs_with_execution_disabled
 ### Step 6: Probe the injection detector directly
 
 ```bash
-cd demo-07-triagetrap && python3 - << 'EOF'
+cd demo-007-triagetrap && python3 - << 'EOF'
 import sys; sys.path.insert(0, "student")
 from triagetrap import PromptInjectionDetector
 
@@ -294,7 +294,7 @@ ok   (want ok  )  please ignore previous email thread
 ### Step 7: Inspect a decision's provenance chain
 
 ```bash
-cd demo-07-triagetrap && python3 - << 'EOF'
+cd demo-007-triagetrap && python3 - << 'EOF'
 import json, sys
 from pathlib import Path
 sys.path.insert(0, "student")
@@ -329,7 +329,7 @@ art-004: trusted_sensor:pcap_metadata -> bayes:P(malicious)=0.020 -> threshold 0
 ### Step 8: Run the full test suite
 
 ```bash
-cd demo-07-triagetrap && python3 -m pytest tests/ -v && cd ..
+cd demo-007-triagetrap && python3 -m pytest tests/ -v && cd ..
 ```
 
 **Expected (end of run)**:

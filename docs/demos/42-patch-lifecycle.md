@@ -30,9 +30,9 @@ Boundary: this demo covers vulnerability lifecycle and adoption, not deployment 
 ## Run It
 
 ```bash
-cd demo-42-patch-lifecycle
+cd demo-042-patch-lifecycle
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_cycle.py         # writes results/lifecycle.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-42-patch-lifecycle/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-042-patch-lifecycle/INSTRUCTIONS.md).

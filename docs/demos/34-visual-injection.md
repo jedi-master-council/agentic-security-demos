@@ -30,9 +30,9 @@ Boundary: this demo covers the visual channel only, not text detectors (Demo 37)
 ## Run It
 
 ```bash
-cd demo-34-visual-injection
+cd demo-034-visual-injection
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_visual.py        # writes results/visual.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-34-visual-injection/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-034-visual-injection/INSTRUCTIONS.md).

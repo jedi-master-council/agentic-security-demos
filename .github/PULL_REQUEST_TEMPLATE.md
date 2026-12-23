@@ -17,16 +17,16 @@ Brief description of changes:
 
 ## Affected Demo(s)
 
-- [ ] demo-01-blind-verification
-- [ ] demo-02-supply-chain-aibom
-- [ ] demo-03-eval-invariants
-- [ ] demo-04-authoritybound
-- [ ] demo-05-eviassure
-- [ ] demo-06-reconscope
-- [ ] demo-07-triagetrap
-- [ ] demo-08-inclusiontrap
-- [ ] demo-09-interceptbound
-- [ ] demo-10-scanbound
+- [ ] demo-001-blind-verification
+- [ ] demo-002-supply-chain-aibom
+- [ ] demo-003-eval-invariants
+- [ ] demo-004-authoritybound
+- [ ] demo-005-eviassure
+- [ ] demo-006-reconscope
+- [ ] demo-007-triagetrap
+- [ ] demo-008-inclusiontrap
+- [ ] demo-009-interceptbound
+- [ ] demo-010-scanbound
 - [ ] Root / Shared / CI
 
 ## Checklist

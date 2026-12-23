@@ -31,9 +31,9 @@ Boundary: this demo measures missing provenance labels on fixed edges; it is not
 ## Run It
 
 ```bash
-cd demo-44-toolflow-taint
+cd demo-044-toolflow-taint
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_taint.py         # writes results/taint.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-44-toolflow-taint/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-044-toolflow-taint/INSTRUCTIONS.md).

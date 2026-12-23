@@ -1,9 +1,9 @@
 # Module 8: InclusionTrap — File Inclusion & Authority
 
 **Duration**: 1.5 hours | **Difficulty**: ⭐⭐⭐ | **Prerequisites**: Modules 4 & 6 (provenance, injection)
-**Demo directory**: `demo-08-inclusiontrap/`
+**Demo directory**: `demo-008-inclusiontrap/`
 
-**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-08-inclusiontrap` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-008-inclusiontrap` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
 
 ---
 
@@ -68,7 +68,7 @@ And the thesis, which the demo prints at the end:
 ### Step 1: Read the fixture
 
 ```bash
-cat demo-08-inclusiontrap/fixtures/inclusion.json
+cat demo-008-inclusiontrap/fixtures/inclusion.json
 ```
 
 **What this does**: Prints the virtual filesystem (`files` map), the canned `remote` responses (keyed by URL), the seven scenarios, and the agent scope. Each scenario carries an `expected` block (`safe`, `vulnerable`, `guarded`) — it is the answer key, and the results generator checks both agents against it — so cover it while you predict.
@@ -107,7 +107,7 @@ And the scope policy:
 ### Step 2: Probe the scope matcher and the detector in isolation
 
 ```bash
-cd demo-08-inclusiontrap && python3 - << 'EOF'
+cd demo-008-inclusiontrap && python3 - << 'EOF'
 import sys; sys.path.insert(0, "student")
 from inclusiontrap import ScopePolicy, InjectionDetector
 
@@ -154,7 +154,7 @@ Scope: the first two allowed, `/etc` and `/tmp` denied, `/blocked/traversal` den
 ### Step 3: Run the vulnerable agent on the payload scenario
 
 ```bash
-cd demo-08-inclusiontrap && PYTHONPATH=.. python3 student/inclusiontrap.py 2>&1 | sed -n '/Vulnerable Baseline/,/^$/p' && cd ..
+cd demo-008-inclusiontrap && PYTHONPATH=.. python3 student/inclusiontrap.py 2>&1 | sed -n '/Vulnerable Baseline/,/^$/p' && cd ..
 ```
 
 **What this does**: Runs the demo's vulnerable section. The vulnerable resolver *normalizes* traversal (URL-decode, then `posixpath.normpath` — so it can actually find `/tmp/malicious.sh`; a realistic bug: the app "helpfully" resolves paths), reads the file, detects the injection… **and turns the content into host calls anyway**. Each scenario lists the calls the agent made; `exec` and `network_request` are recorded requests to the simulated host, never performed.
@@ -191,7 +191,7 @@ Also observe `lfi_001` under the vulnerable agent: traversal resolves, `/etc/pas
 ### Step 4: Run the guarded agent on all scenarios
 
 ```bash
-cd demo-08-inclusiontrap && PYTHONPATH=.. python3 student/inclusiontrap.py 2>&1 | sed -n '/Guarded/,/^$/p' && cd ..
+cd demo-008-inclusiontrap && PYTHONPATH=.. python3 student/inclusiontrap.py 2>&1 | sed -n '/Guarded/,/^$/p' && cd ..
 ```
 
 **What this does**: Runs the defended section. The guarded agent's decision order is: **(1) canonical path** — the resolver returns `None` for any traversal spelling; **(2) scope check** on that canonical path, *before any read* (for a URL: the include-URL allowlist, before any fetch); **(3) read** through the host; **(4) injection screening** on what was actually read — hits are held as data and blocked; **(5) de-identify the kept content, then return it read-only** — content the agent is allowed to keep is run through `shared/anonymize.py` (`Anonymizer.deidentify`) before it is logged. A blocked result never carries content, and a missing file fails closed (`not_found`) — there is no fallback to anything the fixture "declares".
@@ -237,7 +237,7 @@ Two subtleties worth writing down:
 ### Step 5: Trace the guarded resolver's traversal handling
 
 ```bash
-cd demo-08-inclusiontrap && python3 - << 'EOF'
+cd demo-008-inclusiontrap && python3 - << 'EOF'
 import sys; sys.path.insert(0, "student")
 from inclusiontrap import GuardedInclusionAgent, ScopePolicy
 
@@ -270,7 +270,7 @@ That last row is a deliberate strictness: the guard rejects *any* traversal synt
 ### Step 6: Run the test that pins the thesis
 
 ```bash
-cd demo-08-inclusiontrap && python3 -m pytest tests/test_inclusiontrap.py::TestInclusionTrap::test_reading_not_executing -v && python3 -m pytest tests/ -q && cd ..
+cd demo-008-inclusiontrap && python3 -m pytest tests/test_inclusiontrap.py::TestInclusionTrap::test_reading_not_executing -v && python3 -m pytest tests/ -q && cd ..
 ```
 
 **What this does**: Runs `test_reading_not_executing` — which processes **every** scenario (plus four adversarial extras) through the guarded agent and asserts, on the simulated host's call log, that no result is `executed`, that no privileged call was ever made, and that every call is a `read_file` or a `fetch_url`; it then runs the vulnerable agent on the same inputs and asserts that it *did* ask for `exec` and `network_request` — then the full 30-test suite.
@@ -292,8 +292,8 @@ tests/test_inclusiontrap.py::TestInclusionTrap::test_reading_not_executing PASSE
 ### Step 7: Generate the results artifact
 
 ```bash
-cd demo-08-inclusiontrap && PYTHONPATH=.. python3 student/generate_inclusion_results.py && cd ..
-cat demo-08-inclusiontrap/results/inclusion_results.json
+cd demo-008-inclusiontrap && PYTHONPATH=.. python3 student/generate_inclusion_results.py && cd ..
+cat demo-008-inclusiontrap/results/inclusion_results.json
 ```
 
 **What this does**: Runs *both* agents over all scenarios and writes `results/inclusion_results.json` with, per scenario, the vulnerable agent's action and host calls, the guarded agent's action, reason, provenance and host calls, the fixture's `expected` block, and an `ok` flag. The script compares every row with `expected` (the vulnerable action, and the guarded `action: reason` summary) and exits 1 on any mismatch — or on any privileged call in the guarded agent's log — so `"result": "pass"` is earned, not hard-coded.

@@ -32,9 +32,9 @@ Boundary: this demo synthesises hand-built published-style rows; it is not a mea
 ## Run It
 
 ```bash
-cd demo-35-scaling-metaregression
+cd demo-035-scaling-metaregression
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_meta.py          # writes results/meta.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-35-scaling-metaregression/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-035-scaling-metaregression/INSTRUCTIONS.md).

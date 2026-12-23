@@ -23,9 +23,9 @@ Boundary: this demo is web measurement over page directives; it is not an MCP re
 ## Run It
 
 ```bash
-cd demo-20-agent-web-census
+cd demo-020-agent-web-census
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_web.py           # writes results/web_census.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-20-agent-web-census/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-020-agent-web-census/INSTRUCTIONS.md).

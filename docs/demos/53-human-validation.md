@@ -34,9 +34,9 @@ outputs" is an anecdote, not a validation.
 ## Run It
 
 ```bash
-cd demo-53-human-validation
+cd demo-053-human-validation
 python3 -m pytest tests/ -v          # 3 tests, <1 min
 python3 student/run_validate.py      # writes results/validation.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-53-human-validation/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-053-human-validation/INSTRUCTIONS.md).

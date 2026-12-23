@@ -32,9 +32,9 @@ The briefing hash makes "consensus about what" checkable after the fact.
 ## Run It
 
 ```bash
-cd demo-59-foresight-delphi
+cd demo-059-foresight-delphi
 python3 -m pytest tests/ -v          # 3 tests, <1 min
 python3 student/run_delphi.py        # writes results/delphi.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-59-foresight-delphi/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-059-foresight-delphi/INSTRUCTIONS.md).

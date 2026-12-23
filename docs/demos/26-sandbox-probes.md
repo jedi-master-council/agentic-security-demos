@@ -33,9 +33,9 @@ Boundary: this toy measures isolation ladders on table entries; it is not fault 
 ## Run It
 
 ```bash
-cd demo-26-sandbox-probes
+cd demo-026-sandbox-probes
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_sandbox.py       # writes results/sandbox.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-26-sandbox-probes/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-026-sandbox-probes/INSTRUCTIONS.md).

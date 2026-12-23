@@ -1,6 +1,6 @@
 # Demo 83: Manifest Census at Registry Scale
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-83-manifest-census/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-083-manifest-census/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -40,4 +40,4 @@ This demo distils, in simplified form, the procedure of a study in the author's 
 
 ---
 
-Source: [`demo-83-manifest-census`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-83-manifest-census) in the repository.
+Source: [`demo-083-manifest-census`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-083-manifest-census) in the repository.

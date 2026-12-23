@@ -24,7 +24,7 @@ make test
 make test DEMO=01
 ```
 
-`make test` runs all 1088 tests (1087 passed, 1 expected `xfailed`).
+`make test` runs all 1120 tests (1119 passed, 1 expected `xfailed`).
 
 ## Running Demos
 
@@ -41,7 +41,7 @@ Each demo produces:
 
 ```json
 {
-  "demo": "demo-01-blind-verification",
+  "demo": "demo-001-blind-verification",
   "experiment": "comparison",
   "seed": 42,
   "commit": "abc1234",

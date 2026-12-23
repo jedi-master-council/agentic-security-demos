@@ -1,6 +1,6 @@
 # Demo 82: Guardrail Score Transfer
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-82-score-transfer/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-082-score-transfer/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -40,4 +40,4 @@ This demo distils, in simplified form, the procedure of a study in the author's 
 
 ---
 
-Source: [`demo-82-score-transfer`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-82-score-transfer) in the repository.
+Source: [`demo-082-score-transfer`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-082-score-transfer) in the repository.

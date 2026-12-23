@@ -33,9 +33,9 @@ Boundary: this toy reads a score column against a fixed threshold; it is not det
 ## Run It
 
 ```bash
-cd demo-15-hijack-probes
+cd demo-015-hijack-probes
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_probe.py         # writes results/probe_eval.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-15-hijack-probes/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-015-hijack-probes/INSTRUCTIONS.md).

@@ -23,9 +23,9 @@ Boundary: this demo covers card disclosure only, not lineage risk (Demo 19).
 ## Run It
 
 ```bash
-cd demo-36-card-debt
+cd demo-036-card-debt
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_cards.py         # writes results/cards.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-36-card-debt/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-036-card-debt/INSTRUCTIONS.md).

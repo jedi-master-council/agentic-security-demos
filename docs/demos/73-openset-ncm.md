@@ -1,6 +1,6 @@
 # Demo 73: Open-Set Nearest-Class-Mean Rejection for Histogram Patterns
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-73-openset-ncm/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-073-openset-ncm/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -45,4 +45,4 @@ a venue result, or a measured effect size.
 
 ---
 
-Source: [`demo-73-openset-ncm`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-73-openset-ncm) in the repository.
+Source: [`demo-073-openset-ncm`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-073-openset-ncm) in the repository.

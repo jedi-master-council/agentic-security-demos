@@ -1,6 +1,6 @@
 # Demo 94: Non-LLM Baselines — Leave One Presentation Out
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-94-nonllm-baselines-lobo/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-094-nonllm-baselines-lobo/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -39,7 +39,7 @@ Target venue (option A): **Computers & Education**. Options B and C are the sequ
 | Python | 3.10+ (standard library only) |
 | OS | Linux/macOS/Windows |
 | Command | `make demo DEMO=94` |
-| Output | `demo-94-nonllm-baselines-lobo/results/baselines.json` |
+| Output | `demo-094-nonllm-baselines-lobo/results/baselines.json` |
 
 ## Exercise
 
@@ -51,4 +51,4 @@ This demo distils, in simplified form, the procedure of the SAFE-ED-AGENT non-LL
 
 ---
 
-Source: [`demo-94-nonllm-baselines-lobo`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-94-nonllm-baselines-lobo) in the repository.
+Source: [`demo-094-nonllm-baselines-lobo`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-094-nonllm-baselines-lobo) in the repository.

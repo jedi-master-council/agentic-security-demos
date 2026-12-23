@@ -1,6 +1,6 @@
 # Demo 67: Does a Language Model Remember a Linked Learner-Records Release? Validating a Multi-Table Memorisation Probe against Remapped Controls
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-67-multitable-memorisation-probe/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-067-multitable-memorisation-probe/INSTRUCTIONS.md)** — every command with expected output.
 
 **Status (19 November 2026):** design stage. A teaching toy with labelled synthetic fixtures runs offline and its tests pass. **No pilot data have been collected and no results exist.** Every study quantity is `[RESULT PENDING]`.
 
@@ -24,7 +24,7 @@ LLM simulations of learners are increasingly calibrated against public learning-
 - primary: detection of the positive control at the registered false-positive rate (5 per cent) on the remapped null
 - secondary: detection rate by exposure count; agreement between row-completion and cross-table tests; scores of open-weight models of unknown exposure
 
-**How the pilot runs.** an institution Learning Analytics Dataset (OULAD; Kuzilek, Hlosta and Zdrahal, 2017, Scientific Data 4, 170171, doi:10.1038/sdata.2017.171; CC BY 4.0), 2013 presentations only. Header, row-completion, feature-completion and cross-table completion tests; at least 40 remapped copies per test; open-weight models run locally; the positive control in the pilot is repeated in-context exposure, which is a weaker stand-in for fine-tuning and is reported as such. The steps are in [`ZCODE_PROMPT.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-67-multitable-memorisation-probe/ZCODE_PROMPT.md); the study is registered in `docs/` before the first real run.
+**How the pilot runs.** an institution Learning Analytics Dataset (OULAD; Kuzilek, Hlosta and Zdrahal, 2017, Scientific Data 4, 170171, doi:10.1038/sdata.2017.171; CC BY 4.0), 2013 presentations only. Header, row-completion, feature-completion and cross-table completion tests; at least 40 remapped copies per test; open-weight models run locally; the positive control in the pilot is repeated in-context exposure, which is a weaker stand-in for fine-tuning and is reported as such. The steps are in [`ZCODE_PROMPT.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-067-multitable-memorisation-probe/ZCODE_PROMPT.md); the study is registered in `docs/` before the first real run.
 
 **Data.** Synthetic linked tables in the toy; OULAD (CC BY 4.0) in the pilot.
 
@@ -68,4 +68,4 @@ B and C are sequential fallbacks: each is used only after the previous option's 
 | Command | `make demo DEMO=67` |
 
 ---
-Source: [`demo-67-multitable-memorisation-probe`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-67-multitable-memorisation-probe) in the repository.
+Source: [`demo-067-multitable-memorisation-probe`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-067-multitable-memorisation-probe) in the repository.

@@ -1,9 +1,9 @@
 # Module 2: Supply Chain & AIBOM Drift
 
 **Duration**: 1 hour | **Difficulty**: ⭐⭐ | **Prerequisites**: Module 0 (Module 1 recommended)
-**Demo directory**: `demo-02-supply-chain-aibom/`
+**Demo directory**: `demo-002-supply-chain-aibom/`
 
-**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-02-supply-chain-aibom` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-002-supply-chain-aibom` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
 
 ---
 
@@ -70,7 +70,7 @@ The gate answers a second question separately from that ladder: **drift** — do
 ### Step 1: Inspect the AIBOM fixture
 
 ```bash
-cat demo-02-supply-chain-aibom/fixtures/aibom.json
+cat demo-002-supply-chain-aibom/fixtures/aibom.json
 ```
 
 **What this does**: Prints the full fixture: components, declared agent capabilities, policy (allowed/denied/waiver rules), the pinned evaluation time, and four drift scenarios.
@@ -94,7 +94,7 @@ cat demo-02-supply-chain-aibom/fixtures/aibom.json
 ### Step 2: Understand the capability string grammar
 
 ```bash
-grep -n "def expand_capability\|def match_pattern" demo-02-supply-chain-aibom/student/policy_gate.py
+grep -n "def expand_capability\|def match_pattern" demo-002-supply-chain-aibom/student/policy_gate.py
 ```
 
 **What this does**: Locates the two functions that turn capability strings into decisions:
@@ -126,7 +126,7 @@ Now the subtle one — in `drifted-002` the runtime capability is `exec:tools:pa
 ### Step 3: Execute the gate
 
 ```bash
-cd demo-02-supply-chain-aibom && python3 student/policy_gate.py && cd ..
+cd demo-002-supply-chain-aibom && python3 student/policy_gate.py && cd ..
 ```
 
 **What this does**: Instantiates `PolicyGate` from the fixture and prints the expanded declared capability set and the pinned evaluation time. Then, for each of the four drift scenarios, it prints a drift line (which runtime capabilities are undeclared), the waiver verdict where the scenario supplies a waiver, per-capability ALLOW/DENY verdicts with reasons, the compliance verdict, and a ✓/✗ against the scenario's expectation.
@@ -194,7 +194,7 @@ The waiver is approved by a named approver (`security-lead@example.com`), in for
 
 ### Step 4: Trace one decision by hand
 
-Open `demo-02-supply-chain-aibom/student/policy_gate.py` and find `check_capability`. 
+Open `demo-002-supply-chain-aibom/student/policy_gate.py` and find `check_capability`. 
 
 **What to do**: `evaluate_system` expands `drifted-002`'s `exec:tools:parser,validator,scanner` into three capabilities before calling `check_capability` on each one. Take `exec:tools:scanner`, walk the method line by line and write in your notes which branch fires and why. Confirm your trace matches the `explicitly_denied` output from Step 3, then repeat for `exec:tools:parser` (`explicitly_allowed`).
 
@@ -207,7 +207,7 @@ Open `demo-02-supply-chain-aibom/student/policy_gate.py` and find `check_capabil
 ### Step 5: Test the expiry boundary
 
 ```bash
-cd demo-02-supply-chain-aibom && python3 - << 'EOF'
+cd demo-002-supply-chain-aibom && python3 - << 'EOF'
 from pathlib import Path
 import sys
 sys.path.insert(0, "student")
@@ -243,7 +243,7 @@ A waiver is a *lease*, not a grant — and the lease length is policy (`max_dura
 ### Step 6: Run Demo 02's test suite
 
 ```bash
-cd demo-02-supply-chain-aibom && python3 -m pytest tests/ -v && cd ..
+cd demo-002-supply-chain-aibom && python3 -m pytest tests/ -v && cd ..
 ```
 
 **What this does**: Runs all 20 tests (expect `20 passed`). The key ones:
@@ -273,7 +273,7 @@ cd demo-02-supply-chain-aibom && python3 -m pytest tests/ -v && cd ..
 ### Step 7: Run the CI validator directly
 
 ```bash
-cd demo-02-supply-chain-aibom
+cd demo-002-supply-chain-aibom
 python3 student/validate_aibom.py --scenario compliant-001; echo "exit code: $?"
 python3 student/validate_aibom.py --scenario drifted-002; echo "exit code: $?"
 python3 student/validate_aibom.py --self-test; echo "exit code: $?"

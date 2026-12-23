@@ -1,6 +1,6 @@
 # Demo 97: Delegated Action — What Published Rules Say an AI System May Do
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-97-delegated-action-rule-presence/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-097-delegated-action-rule-presence/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -37,7 +37,7 @@ Target venue (option A): **Higher Education**. Options B and C are the sequentia
 | Python | 3.10+ (standard library only) |
 | OS | Linux/macOS/Windows |
 | Command | `make demo DEMO=97` |
-| Output | `demo-97-delegated-action-rule-presence/results/rules.json` |
+| Output | `demo-097-delegated-action-rule-presence/results/rules.json` |
 
 ## Exercise
 
@@ -49,4 +49,4 @@ This demo distils, in simplified form, the document-availability and AI-rule pil
 
 ---
 
-Source: [`demo-97-delegated-action-rule-presence`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-97-delegated-action-rule-presence) in the repository.
+Source: [`demo-097-delegated-action-rule-presence`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-097-delegated-action-rule-presence) in the repository.

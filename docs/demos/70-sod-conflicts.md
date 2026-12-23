@@ -1,6 +1,6 @@
 # Demo 70: Separation-of-duty Conflicts in Role-Based Access Control
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-70-sod-conflicts/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-070-sod-conflicts/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -45,4 +45,4 @@ a venue result, or a measured effect size.
 
 ---
 
-Source: [`demo-70-sod-conflicts`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-70-sod-conflicts) in the repository.
+Source: [`demo-070-sod-conflicts`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-070-sod-conflicts) in the repository.

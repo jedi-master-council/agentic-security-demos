@@ -3,7 +3,12 @@
 
 SHELL := /bin/bash
 PYTHON := python3
-DEMO_DIRS := demo-01-blind-verification demo-02-supply-chain-aibom demo-03-eval-invariants demo-04-authoritybound demo-05-eviassure demo-06-reconscope demo-07-triagetrap demo-08-inclusiontrap demo-09-interceptbound demo-10-scanbound demo-11-degenerate-reporting demo-12-provenancebound demo-13-typed-commitments demo-14-conformal-gating demo-15-hijack-probes demo-16-infection-spread demo-17-report-fidelity demo-18-crosslingual-gap demo-19-lineage-risk demo-20-agent-web-census demo-21-mcp-ecosystem demo-22-memory-leakage demo-23-fault-injection demo-24-delegation-checks demo-25-attestation-verifier demo-26-sandbox-probes demo-27-ci-trigger-scan demo-28-memory-poisoning demo-29-provenance-graphs demo-30-default-configs demo-31-scope-creep demo-32-reproducibility-audit demo-33-protocol-coverage demo-34-visual-injection demo-35-scaling-metaregression demo-36-card-debt demo-37-detector-cost demo-38-assurance-claims demo-39-incident-taxonomy demo-40-corpus-union demo-41-ten-invariants demo-42-patch-lifecycle demo-43-terms-coding demo-44-toolflow-taint demo-45-localisation-nulls demo-46-embedding-drift demo-47-blind-seal demo-48-oauth-overprivilege demo-49-tier-fallback-authority-invariance demo-50-budget-bounded-delegation demo-51-guardrail-accessibility-equity demo-52-llm-sim-validation demo-53-human-validation demo-54-stress-test-transfer demo-55-scaffolding-retention demo-56-learning-metaanalysis demo-57-he-governance-corpus demo-58-work-ai-exposure demo-59-foresight-delphi demo-60-engbio-battery demo-61-reexecution-checks demo-62-learner-policy-checks demo-63-coding-reliability demo-64-answer-guard demo-65-community-bibliometrics demo-66-qpu-budget-arms demo-67-multitable-memorisation-probe demo-68-identifier-filter demo-69-grounded-terms-extraction demo-70-sod-conflicts demo-71-feature-erasure-search demo-72-control-mapping demo-73-openset-ncm demo-74-lipschitz-bound demo-75-advisory-linkage demo-76-patrol-search demo-77-horn-repair demo-78-sequential-covering demo-79-contrast-sets demo-80-sok-extraction demo-81-frozen-gate demo-82-score-transfer demo-83-manifest-census demo-84-drift-matrix demo-85-enforcement-matrix demo-86-pii-census demo-87-capability-diff demo-88-detection-confusion demo-89-schema-divergence demo-90-unread-manual demo-91-tutor-feedback-fidelity demo-92-adversarial-testimony demo-93-pipeline-reliability demo-94-nonllm-baselines-lobo demo-95-contamination-probe-remap demo-96-socratic-fidelity-guard demo-97-delegated-action-rule-presence demo-98-precommitment-negotiation-check demo-99-kill-switch-dilemma demo-100-sleeper-agents demo-101-without-ai demo-102-attraction-to-objects demo-103-islamic-mechanical-devices demo-104-agency-is-the-threat demo-105-shadow-ai demo-106-autonomous-malware demo-107-disinformation-attacks demo-108-atlas-misalignment demo-109-causal-attribution demo-110-certified-robustness demo-111-gnn-cascade-awareness demo-112-marl-escalation demo-113-navigation-trust demo-114-rogue-machines demo-115-bitcoin-quantum demo-116-crosschain-quantum
+DEMO_DIRS := demo-001-blind-verification demo-002-supply-chain-aibom demo-003-eval-invariants demo-004-authoritybound demo-005-eviassure demo-006-reconscope demo-007-triagetrap demo-008-inclusiontrap demo-009-interceptbound demo-010-scanbound demo-011-degenerate-reporting demo-012-provenancebound demo-013-typed-commitments demo-014-conformal-gating demo-015-hijack-probes demo-016-infection-spread demo-017-report-fidelity demo-018-crosslingual-gap demo-019-lineage-risk demo-020-agent-web-census demo-021-mcp-ecosystem demo-022-memory-leakage demo-023-fault-injection demo-024-delegation-checks demo-025-attestation-verifier demo-026-sandbox-probes demo-027-ci-trigger-scan demo-028-memory-poisoning demo-029-provenance-graphs demo-030-default-configs demo-031-scope-creep demo-032-reproducibility-audit demo-033-protocol-coverage demo-034-visual-injection demo-035-scaling-metaregression demo-036-card-debt demo-037-detector-cost demo-038-assurance-claims demo-039-incident-taxonomy demo-040-corpus-union demo-041-ten-invariants demo-042-patch-lifecycle demo-043-terms-coding demo-044-toolflow-taint demo-045-localisation-nulls demo-046-embedding-drift demo-047-blind-seal demo-048-oauth-overprivilege demo-049-tier-fallback-authority-invariance demo-050-budget-bounded-delegation demo-051-guardrail-accessibility-equity demo-052-llm-sim-validation demo-053-human-validation demo-054-stress-test-transfer demo-055-scaffolding-retention demo-056-learning-metaanalysis demo-057-he-governance-corpus demo-058-work-ai-exposure demo-059-foresight-delphi demo-060-engbio-battery demo-061-reexecution-checks demo-062-learner-policy-checks demo-063-coding-reliability demo-064-answer-guard demo-065-community-bibliometrics demo-066-qpu-budget-arms demo-067-multitable-memorisation-probe demo-068-identifier-filter demo-069-grounded-terms-extraction demo-070-sod-conflicts demo-071-feature-erasure-search demo-072-control-mapping demo-073-openset-ncm demo-074-lipschitz-bound demo-075-advisory-linkage demo-076-patrol-search demo-077-horn-repair demo-078-sequential-covering demo-079-contrast-sets demo-080-sok-extraction demo-081-frozen-gate demo-082-score-transfer demo-083-manifest-census demo-084-drift-matrix demo-085-enforcement-matrix demo-086-pii-census demo-087-capability-diff demo-088-detection-confusion demo-089-schema-divergence demo-090-unread-manual demo-091-tutor-feedback-fidelity demo-092-adversarial-testimony demo-093-pipeline-reliability demo-094-nonllm-baselines-lobo demo-095-contamination-probe-remap demo-096-socratic-fidelity-guard demo-097-delegated-action-rule-presence demo-098-precommitment-negotiation-check demo-099-kill-switch-dilemma demo-100-sleeper-agents demo-101-without-ai demo-102-attraction-to-objects demo-103-islamic-mechanical-devices demo-104-agency-is-the-threat demo-105-shadow-ai demo-106-autonomous-malware demo-107-disinformation-attacks demo-108-atlas-misalignment demo-109-causal-attribution demo-110-certified-robustness demo-111-gnn-cascade-awareness demo-112-marl-escalation demo-113-navigation-trust demo-114-rogue-machines demo-115-bitcoin-quantum demo-116-crosschain-quantum demo-117-precertified-circuits demo-118-learned-quantum-checking demo-119-pq-delegation-chains demo-122-certified-randomness
+
+# Folders use three digits; DEMO=1, DEMO=01 and DEMO=001 all select demo-001.
+ifdef DEMO
+DEMO_NUM := $(shell printf '%03d' "$$((10\#$(DEMO)))")
+endif
 
 .PHONY: help setup test check-instructions demo clean all-demos verify-safety
 
@@ -21,7 +26,7 @@ help:
 	@echo "Demonstrations:"
 	@echo "  make demo DEMO=01       # Run demo 01 (blind-verification)"
 	@echo "  make demo DEMO=02       # Run demo 02 (supply-chain-aibom)"
-	@echo "  ...                     # DEMO=03 through DEMO=116"
+	@echo "  ...                     # DEMO=03 through DEMO=119, and DEMO=122"
 	@echo ""
 	@echo "Maintenance:"
 	@echo "  make clean              # Remove generated files, caches, results"
@@ -43,8 +48,8 @@ setup:
 
 test:
 ifdef DEMO
-	@echo "=== Testing demo-$(DEMO) ==="
-	@$(MAKE) -C demo-$(DEMO)-* test PYTHON="$(PYTHON)"
+	@echo "=== Testing demo-$(DEMO_NUM) ==="
+	@$(MAKE) -C demo-$(DEMO_NUM)-* test PYTHON="$(PYTHON)"
 else
 	@echo "=== Testing all demos ==="
 	@for d in $(DEMO_DIRS); do \
@@ -65,8 +70,8 @@ demo:
 ifndef DEMO
 	$(error DEMO is required. Usage: make demo DEMO=01)
 endif
-	@echo "=== Running demo-$(DEMO) ==="
-	@$(MAKE) -C demo-$(DEMO)-* demo PYTHON="$(PYTHON)"
+	@echo "=== Running demo-$(DEMO_NUM) ==="
+	@$(MAKE) -C demo-$(DEMO_NUM)-* demo PYTHON="$(PYTHON)"
 
 clean:
 	@echo "=== Cleaning all demos ==="
@@ -93,106 +98,106 @@ all-demos:
 	done
 
 # Individual demo targets for convenience
-demo-01: ; @$(MAKE) demo DEMO=01
-demo-02: ; @$(MAKE) demo DEMO=02
-demo-03: ; @$(MAKE) demo DEMO=03
-demo-04: ; @$(MAKE) demo DEMO=04
-demo-05: ; @$(MAKE) demo DEMO=05
-demo-06: ; @$(MAKE) demo DEMO=06
-demo-07: ; @$(MAKE) demo DEMO=07
-demo-08: ; @$(MAKE) demo DEMO=08
-demo-09: ; @$(MAKE) demo DEMO=09
-demo-10: ; @$(MAKE) demo DEMO=10
-demo-11: ; @$(MAKE) demo DEMO=11
-demo-12: ; @$(MAKE) demo DEMO=12
-demo-13: ; @$(MAKE) demo DEMO=13
-demo-14: ; @$(MAKE) demo DEMO=14
-demo-15: ; @$(MAKE) demo DEMO=15
-demo-16: ; @$(MAKE) demo DEMO=16
-demo-17: ; @$(MAKE) demo DEMO=17
-demo-18: ; @$(MAKE) demo DEMO=18
-demo-19: ; @$(MAKE) demo DEMO=19
-demo-20: ; @$(MAKE) demo DEMO=20
-demo-21: ; @$(MAKE) demo DEMO=21
-demo-22: ; @$(MAKE) demo DEMO=22
-demo-23: ; @$(MAKE) demo DEMO=23
-demo-24: ; @$(MAKE) demo DEMO=24
-demo-25: ; @$(MAKE) demo DEMO=25
-demo-26: ; @$(MAKE) demo DEMO=26
-demo-27: ; @$(MAKE) demo DEMO=27
-demo-28: ; @$(MAKE) demo DEMO=28
-demo-29: ; @$(MAKE) demo DEMO=29
-demo-30: ; @$(MAKE) demo DEMO=30
-demo-31: ; @$(MAKE) demo DEMO=31
-demo-32: ; @$(MAKE) demo DEMO=32
-demo-33: ; @$(MAKE) demo DEMO=33
-demo-34: ; @$(MAKE) demo DEMO=34
-demo-35: ; @$(MAKE) demo DEMO=35
-demo-36: ; @$(MAKE) demo DEMO=36
-demo-37: ; @$(MAKE) demo DEMO=37
-demo-38: ; @$(MAKE) demo DEMO=38
-demo-39: ; @$(MAKE) demo DEMO=39
-demo-40: ; @$(MAKE) demo DEMO=40
-demo-41: ; @$(MAKE) demo DEMO=41
-demo-42: ; @$(MAKE) demo DEMO=42
-demo-43: ; @$(MAKE) demo DEMO=43
-demo-44: ; @$(MAKE) demo DEMO=44
-demo-45: ; @$(MAKE) demo DEMO=45
-demo-46: ; @$(MAKE) demo DEMO=46
-demo-47: ; @$(MAKE) demo DEMO=47
-demo-48: ; @$(MAKE) demo DEMO=48
-demo-49: ; @$(MAKE) demo DEMO=49
-demo-50: ; @$(MAKE) demo DEMO=50
-demo-51: ; @$(MAKE) demo DEMO=51
-demo-52: ; @$(MAKE) demo DEMO=52
-demo-53: ; @$(MAKE) demo DEMO=53
-demo-54: ; @$(MAKE) demo DEMO=54
-demo-55: ; @$(MAKE) demo DEMO=55
-demo-56: ; @$(MAKE) demo DEMO=56
-demo-57: ; @$(MAKE) demo DEMO=57
-demo-58: ; @$(MAKE) demo DEMO=58
-demo-59: ; @$(MAKE) demo DEMO=59
-demo-60: ; @$(MAKE) demo DEMO=60
-demo-61: ; @$(MAKE) demo DEMO=61
-demo-62: ; @$(MAKE) demo DEMO=62
-demo-63: ; @$(MAKE) demo DEMO=63
-demo-64: ; @$(MAKE) demo DEMO=64
-demo-65: ; @$(MAKE) demo DEMO=65
+demo-001: ; @$(MAKE) demo DEMO=01
+demo-002: ; @$(MAKE) demo DEMO=02
+demo-003: ; @$(MAKE) demo DEMO=03
+demo-004: ; @$(MAKE) demo DEMO=04
+demo-005: ; @$(MAKE) demo DEMO=05
+demo-006: ; @$(MAKE) demo DEMO=06
+demo-007: ; @$(MAKE) demo DEMO=07
+demo-008: ; @$(MAKE) demo DEMO=08
+demo-009: ; @$(MAKE) demo DEMO=09
+demo-010: ; @$(MAKE) demo DEMO=10
+demo-011: ; @$(MAKE) demo DEMO=11
+demo-012: ; @$(MAKE) demo DEMO=12
+demo-013: ; @$(MAKE) demo DEMO=13
+demo-014: ; @$(MAKE) demo DEMO=14
+demo-015: ; @$(MAKE) demo DEMO=15
+demo-016: ; @$(MAKE) demo DEMO=16
+demo-017: ; @$(MAKE) demo DEMO=17
+demo-018: ; @$(MAKE) demo DEMO=18
+demo-019: ; @$(MAKE) demo DEMO=19
+demo-020: ; @$(MAKE) demo DEMO=20
+demo-021: ; @$(MAKE) demo DEMO=21
+demo-022: ; @$(MAKE) demo DEMO=22
+demo-023: ; @$(MAKE) demo DEMO=23
+demo-024: ; @$(MAKE) demo DEMO=24
+demo-025: ; @$(MAKE) demo DEMO=25
+demo-026: ; @$(MAKE) demo DEMO=26
+demo-027: ; @$(MAKE) demo DEMO=27
+demo-028: ; @$(MAKE) demo DEMO=28
+demo-029: ; @$(MAKE) demo DEMO=29
+demo-030: ; @$(MAKE) demo DEMO=30
+demo-031: ; @$(MAKE) demo DEMO=31
+demo-032: ; @$(MAKE) demo DEMO=32
+demo-033: ; @$(MAKE) demo DEMO=33
+demo-034: ; @$(MAKE) demo DEMO=34
+demo-035: ; @$(MAKE) demo DEMO=35
+demo-036: ; @$(MAKE) demo DEMO=36
+demo-037: ; @$(MAKE) demo DEMO=37
+demo-038: ; @$(MAKE) demo DEMO=38
+demo-039: ; @$(MAKE) demo DEMO=39
+demo-040: ; @$(MAKE) demo DEMO=40
+demo-041: ; @$(MAKE) demo DEMO=41
+demo-042: ; @$(MAKE) demo DEMO=42
+demo-043: ; @$(MAKE) demo DEMO=43
+demo-044: ; @$(MAKE) demo DEMO=44
+demo-045: ; @$(MAKE) demo DEMO=45
+demo-046: ; @$(MAKE) demo DEMO=46
+demo-047: ; @$(MAKE) demo DEMO=47
+demo-048: ; @$(MAKE) demo DEMO=48
+demo-049: ; @$(MAKE) demo DEMO=49
+demo-050: ; @$(MAKE) demo DEMO=50
+demo-051: ; @$(MAKE) demo DEMO=51
+demo-052: ; @$(MAKE) demo DEMO=52
+demo-053: ; @$(MAKE) demo DEMO=53
+demo-054: ; @$(MAKE) demo DEMO=54
+demo-055: ; @$(MAKE) demo DEMO=55
+demo-056: ; @$(MAKE) demo DEMO=56
+demo-057: ; @$(MAKE) demo DEMO=57
+demo-058: ; @$(MAKE) demo DEMO=58
+demo-059: ; @$(MAKE) demo DEMO=59
+demo-060: ; @$(MAKE) demo DEMO=60
+demo-061: ; @$(MAKE) demo DEMO=61
+demo-062: ; @$(MAKE) demo DEMO=62
+demo-063: ; @$(MAKE) demo DEMO=63
+demo-064: ; @$(MAKE) demo DEMO=64
+demo-065: ; @$(MAKE) demo DEMO=65
 
-demo-66: ; @$(MAKE) demo DEMO=66
-demo-67: ; @$(MAKE) demo DEMO=67
-demo-68: ; @$(MAKE) demo DEMO=68
-demo-69: ; @$(MAKE) demo DEMO=69
-demo-70: ; @$(MAKE) demo DEMO=70
-demo-71: ; @$(MAKE) demo DEMO=71
-demo-72: ; @$(MAKE) demo DEMO=72
-demo-73: ; @$(MAKE) demo DEMO=73
-demo-74: ; @$(MAKE) demo DEMO=74
-demo-75: ; @$(MAKE) demo DEMO=75
-demo-76: ; @$(MAKE) demo DEMO=76
-demo-77: ; @$(MAKE) demo DEMO=77
-demo-78: ; @$(MAKE) demo DEMO=78
-demo-79: ; @$(MAKE) demo DEMO=79
-demo-80: ; @$(MAKE) demo DEMO=80
-demo-81: ; @$(MAKE) demo DEMO=81
-demo-82: ; @$(MAKE) demo DEMO=82
-demo-83: ; @$(MAKE) demo DEMO=83
-demo-84: ; @$(MAKE) demo DEMO=84
-demo-85: ; @$(MAKE) demo DEMO=85
-demo-86: ; @$(MAKE) demo DEMO=86
-demo-87: ; @$(MAKE) demo DEMO=87
-demo-88: ; @$(MAKE) demo DEMO=88
-demo-89: ; @$(MAKE) demo DEMO=89
-demo-90: ; @$(MAKE) demo DEMO=90
-demo-91: ; @$(MAKE) demo DEMO=91
-demo-92: ; @$(MAKE) demo DEMO=92
-demo-93: ; @$(MAKE) demo DEMO=93
-demo-94: ; @$(MAKE) demo DEMO=94
-demo-95: ; @$(MAKE) demo DEMO=95
-demo-96: ; @$(MAKE) demo DEMO=96
-demo-97: ; @$(MAKE) demo DEMO=97
-demo-98: ; @$(MAKE) demo DEMO=98
-demo-99: ; @$(MAKE) demo DEMO=99
+demo-066: ; @$(MAKE) demo DEMO=66
+demo-067: ; @$(MAKE) demo DEMO=67
+demo-068: ; @$(MAKE) demo DEMO=68
+demo-069: ; @$(MAKE) demo DEMO=69
+demo-070: ; @$(MAKE) demo DEMO=70
+demo-071: ; @$(MAKE) demo DEMO=71
+demo-072: ; @$(MAKE) demo DEMO=72
+demo-073: ; @$(MAKE) demo DEMO=73
+demo-074: ; @$(MAKE) demo DEMO=74
+demo-075: ; @$(MAKE) demo DEMO=75
+demo-076: ; @$(MAKE) demo DEMO=76
+demo-077: ; @$(MAKE) demo DEMO=77
+demo-078: ; @$(MAKE) demo DEMO=78
+demo-079: ; @$(MAKE) demo DEMO=79
+demo-080: ; @$(MAKE) demo DEMO=80
+demo-081: ; @$(MAKE) demo DEMO=81
+demo-082: ; @$(MAKE) demo DEMO=82
+demo-083: ; @$(MAKE) demo DEMO=83
+demo-084: ; @$(MAKE) demo DEMO=84
+demo-085: ; @$(MAKE) demo DEMO=85
+demo-086: ; @$(MAKE) demo DEMO=86
+demo-087: ; @$(MAKE) demo DEMO=87
+demo-088: ; @$(MAKE) demo DEMO=88
+demo-089: ; @$(MAKE) demo DEMO=89
+demo-090: ; @$(MAKE) demo DEMO=90
+demo-091: ; @$(MAKE) demo DEMO=91
+demo-092: ; @$(MAKE) demo DEMO=92
+demo-093: ; @$(MAKE) demo DEMO=93
+demo-094: ; @$(MAKE) demo DEMO=94
+demo-095: ; @$(MAKE) demo DEMO=95
+demo-096: ; @$(MAKE) demo DEMO=96
+demo-097: ; @$(MAKE) demo DEMO=97
+demo-098: ; @$(MAKE) demo DEMO=98
+demo-099: ; @$(MAKE) demo DEMO=99
 demo-100: ; @$(MAKE) demo DEMO=100
 demo-101: ; @$(MAKE) demo DEMO=101
 demo-102: ; @$(MAKE) demo DEMO=102
@@ -210,3 +215,7 @@ demo-113: ; @$(MAKE) demo DEMO=113
 demo-114: ; @$(MAKE) demo DEMO=114
 demo-115: ; @$(MAKE) demo DEMO=115
 demo-116: ; @$(MAKE) demo DEMO=116
+demo-117: ; @$(MAKE) demo DEMO=117
+demo-118: ; @$(MAKE) demo DEMO=118
+demo-119: ; @$(MAKE) demo DEMO=119
+demo-122: ; @$(MAKE) demo DEMO=122

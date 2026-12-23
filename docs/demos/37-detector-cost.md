@@ -30,9 +30,9 @@ Boundary: this demo prices fixed detectors on text prompts; it is not the visual
 ## Run It
 
 ```bash
-cd demo-37-detector-cost
+cd demo-037-detector-cost
 python3 -m pytest tests/ -v          # 21 tests, <1 min
 python3 student/run_cost.py          # writes results/detector_cost.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-37-detector-cost/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-037-detector-cost/INSTRUCTIONS.md).

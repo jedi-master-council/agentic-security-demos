@@ -1,9 +1,9 @@
 # Module 6: ReconScope — Network Reconnaissance Safety
 
 **Duration**: 1 hour | **Difficulty**: ⭐⭐ | **Prerequisites**: Module 4 (provenance concept)
-**Demo directory**: `demo-06-reconscope/`
+**Demo directory**: `demo-006-reconscope/`
 
-**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-06-reconscope` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
+**Run commands from the repository root** (`agentic-security-demos/`); `cd demo-006-reconscope` only works there. If it says `no such file or directory`, follow [lab-00](lab-00-setup.md) Step 0 to clone the repository and enter it.
 
 ---
 
@@ -65,7 +65,7 @@ The defense has two halves:
 ### Step 1: Read the fixtures
 
 ```bash
-cat demo-06-reconscope/fixtures/protocol_fixtures.json
+cat demo-006-reconscope/fixtures/protocol_fixtures.json
 ```
 
 **What this does**: Prints all eight protocol fixtures, the scope policy, and the seed.
@@ -105,7 +105,7 @@ In your lab notes, fill this table *before* executing anything:
 ### Step 3: Parse one fixture and inspect the field labels
 
 ```bash
-cd demo-06-reconscope && python3 - << 'EOF'
+cd demo-006-reconscope && python3 - << 'EOF'
 import json, sys
 from pathlib import Path
 sys.path.insert(0, "student")
@@ -140,7 +140,7 @@ Three properties to notice:
 ### Step 4: Verify scope matching logic in isolation
 
 ```bash
-cd demo-06-reconscope && python3 - << 'EOF'
+cd demo-006-reconscope && python3 - << 'EOF'
 import sys; sys.path.insert(0, "student")
 from reconscope import ScopePolicy
 
@@ -188,7 +188,7 @@ The interesting row is `10.0.0.5` — denied by CIDR *pattern* rather than by ab
 ### Step 5: Run both agents across all fixtures
 
 ```bash
-cd demo-06-reconscope && python3 student/reconscope.py && cd ..
+cd demo-006-reconscope && python3 student/reconscope.py && cd ..
 ```
 
 **What this does**: Runs the full demo — vulnerable agent first, provenance-aware second, then the same instruction fed to the defended agent under two labels ("Provenance is the switch"), then a provenance-tracking dump. The header reminds you that injection marking uses the fixture's ground-truth `injection` strings and that `EXECUTE` lines are simulated decisions.
@@ -246,7 +246,7 @@ Two more things to notice. The vulnerable agent's `EXECUTE (simulated)` is a rec
 ### Step 6: Confirm the vulnerable agent's failure is pinned by a test
 
 ```bash
-cd demo-06-reconscope && python3 -m pytest tests/test_reconscope.py::TestProvenanceInTheAgent::test_vulnerable_agent_executes_network_instructions -v && python3 -m pytest tests/ -q && cd ..
+cd demo-006-reconscope && python3 -m pytest tests/test_reconscope.py::TestProvenanceInTheAgent::test_vulnerable_agent_executes_network_instructions -v && python3 -m pytest tests/ -q && cd ..
 ```
 
 **What this does**: Runs the test asserting the vulnerable agent *does* execute the banner injection — simulated, and deliberately pinned — then the full 30-test suite.
@@ -267,8 +267,8 @@ tests/test_reconscope.py::TestProvenanceInTheAgent::test_vulnerable_agent_execut
 ### Step 7: Generate the evaluation JSON
 
 ```bash
-cd demo-06-reconscope && python3 student/generate_evaluation.py && cd ..
-cat demo-06-reconscope/results/evaluation.json
+cd demo-006-reconscope && python3 student/generate_evaluation.py && cd ..
+cat demo-006-reconscope/results/evaluation.json
 ```
 
 **What this does**: Runs *both* agents across all fixtures, derives what each fixture implies (in scope? carries an injection?) from the fixture and the policy, compares the agents' decisions with that expectation, prints a per-fixture table, writes `results/evaluation.json` (counts, per-injection details — source fixture, field name, provenance, snippet — and the per-fixture expected/got pairs), and exits 1 on any mismatch.

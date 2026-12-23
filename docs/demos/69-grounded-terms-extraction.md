@@ -1,6 +1,6 @@
 # Demo 69: Is Every Extracted Clause in the Source? Grounding Checks for Model-Assisted Extraction of AI Service Access Terms
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-69-grounded-terms-extraction/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-069-grounded-terms-extraction/INSTRUCTIONS.md)** — every command with expected output.
 
 **Status (19 November 2026):** design stage. A teaching toy with labelled synthetic fixtures runs offline and its tests pass. **No pilot data have been collected and no results exist.** Every study quantity is `[RESULT PENDING]`.
 
@@ -24,7 +24,7 @@ Registers of the terms on which institutions obtain AI services are increasingly
 - primary: share of extracted fields that are grounded and consistent
 - secondary: fabricated-quote rate; accuracy against gold labels; share of model errors the mechanical check catches
 
-**How the pilot runs.** Public terms pages of AI services offered to education, captured with dated Internet Archive snapshots; extraction by a free or local open-weight model; gold labels for a sample written by the author before the model output is seen. No documents obtained under information-access requests and no personal data. The steps are in [`ZCODE_PROMPT.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-69-grounded-terms-extraction/ZCODE_PROMPT.md); the study is registered in `docs/` before the first real run.
+**How the pilot runs.** Public terms pages of AI services offered to education, captured with dated Internet Archive snapshots; extraction by a free or local open-weight model; gold labels for a sample written by the author before the model output is seen. No documents obtained under information-access requests and no personal data. The steps are in [`ZCODE_PROMPT.md`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-069-grounded-terms-extraction/ZCODE_PROMPT.md); the study is registered in `docs/` before the first real run.
 
 **Data.** Synthetic terms documents in the toy; public terms pages and their archive captures in the pilot.
 
@@ -68,4 +68,4 @@ B and C are sequential fallbacks: each is used only after the previous option's 
 | Command | `make demo DEMO=69` |
 
 ---
-Source: [`demo-69-grounded-terms-extraction`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-69-grounded-terms-extraction) in the repository.
+Source: [`demo-069-grounded-terms-extraction`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-069-grounded-terms-extraction) in the repository.

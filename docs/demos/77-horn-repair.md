@@ -1,6 +1,6 @@
 # Demo 77: Minimum Horn-Clause Deletion to Restore Consistency
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-77-horn-repair/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-077-horn-repair/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -45,4 +45,4 @@ a venue result, or a measured effect size.
 
 ---
 
-Source: [`demo-77-horn-repair`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-77-horn-repair) in the repository.
+Source: [`demo-077-horn-repair`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-077-horn-repair) in the repository.

@@ -33,9 +33,9 @@ would have hidden which tasks drive each mean.
 ## Run It
 
 ```bash
-cd demo-58-work-ai-exposure
+cd demo-058-work-ai-exposure
 python3 -m pytest tests/ -v          # 3 tests, <1 min
 python3 student/run_exposure.py      # writes results/exposure.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-58-work-ai-exposure/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-058-work-ai-exposure/INSTRUCTIONS.md).

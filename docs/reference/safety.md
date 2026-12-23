@@ -87,7 +87,7 @@ import httpx
 
 # Synthetic fixtures only
 "fixtures/scenarios.json"
-"demo-01-blind-verification/fixtures/sealed_oracles.json"
+"demo-001-blind-verification/fixtures/sealed_oracles.json"
 ```
 
 ## Reporting Safety Issues

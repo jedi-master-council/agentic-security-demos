@@ -161,10 +161,10 @@ prev_hash = chain.genesis if i == 0 else chain.receipts[-1].compute_hash()
 ## Commit Messages
 
 ```
-feat(demo-03): add saturation detection invariant
-fix(demo-07): handle label contamination in sandbox verdict
-docs(demo-04): clarify provenance label semantics
-test(demo-01): add false positive exercise
+feat(demo-003): add saturation detection invariant
+fix(demo-007): handle label contamination in sandbox verdict
+docs(demo-004): clarify provenance label semantics
+test(demo-001): add false positive exercise
 refactor(shared): extract result schema to module
 ```
 

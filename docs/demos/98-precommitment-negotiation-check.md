@@ -1,6 +1,6 @@
 # Demo 98: Pre-Commitment Check — Negotiation-Manipulation Attacks
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-98-precommitment-negotiation-check/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-098-precommitment-negotiation-check/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -39,7 +39,7 @@ Target venue (option A): **Journal of Cybersecurity**. Options B and C are the s
 | Python | 3.10+ (standard library only) |
 | OS | Linux/macOS/Windows |
 | Command | `make demo DEMO=98` |
-| Output | `demo-98-precommitment-negotiation-check/results/check.json` |
+| Output | `demo-098-precommitment-negotiation-check/results/check.json` |
 
 ## Exercise
 
@@ -51,4 +51,4 @@ This demo is the public teaching extract of the pre-commitment pilot (COUNTERSIG
 
 ---
 
-Source: [`demo-98-precommitment-negotiation-check`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-98-precommitment-negotiation-check) in the repository.
+Source: [`demo-098-precommitment-negotiation-check`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-098-precommitment-negotiation-check) in the repository.

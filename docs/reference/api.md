@@ -9,7 +9,7 @@ from shared.result_schema import ResultRecord, write_result, read_results
 
 # Create and save result
 record = write_result(
-    demo="demo-01-blind-verification",
+    demo="demo-001-blind-verification",
     experiment="my_experiment",
     seed=42,
     result="pass",
@@ -20,7 +20,7 @@ record = write_result(
 )
 
 # Load results
-records = read_results("demo-01-blind-verification", "results/")
+records = read_results("demo-001-blind-verification", "results/")
 ```
 
 ### `shared.reproducibility`
@@ -49,7 +49,7 @@ env = capture_environment()  # "Python 3.11, Linux 5.15.0"
 
 # Format command
 cmd = format_command("01", "comparison")  # "make demo DEMO=01 EXPERIMENT=comparison"
-cmd = format_command("demo-05-eviassure", "benchmark")  # "make demo DEMO=05 EXPERIMENT=benchmark"
+cmd = format_command("demo-005-eviassure", "benchmark")  # "make demo DEMO=05 EXPERIMENT=benchmark"
 ```
 
 ### `shared.fixtures`

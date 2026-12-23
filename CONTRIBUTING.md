@@ -1,6 +1,6 @@
 # Contributing to agentic-security-demos
 
-This repository holds **116 demos** (folders `demo-01` … `demo-116`): 111 teaching demos and five public pilot extracts. Demos 91–93 are simplified, synthetic teaching versions of journal-first studies listed for the venue plan; demos 94–98 are teaching extracts of research pilots, each with a journal venue ladder; demos 99–116 are public teaching extracts of further studies in the research programme. It maintains high standards for reproducibility, scientific rigor and venue alignment.
+This repository holds **120 demos** (folders `demo-001` … `demo-119` and `demo-122`): 115 teaching demos and five public pilot extracts. Demos 91–93 are simplified, synthetic teaching versions of journal-first studies listed for the venue plan; demos 94–98 are teaching extracts of research pilots, each with a journal venue ladder; demos 99–116 are public teaching extracts of further studies in the research programme. It maintains high standards for reproducibility, scientific rigor and venue alignment.
 
 ## 📋 Table of Contents
 - [Code of Conduct](#code-of-conduct)

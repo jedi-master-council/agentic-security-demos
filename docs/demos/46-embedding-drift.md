@@ -29,9 +29,9 @@ Boundary: this toy teaches the shift formula on two hand-built vectors; the froz
 ## Run It
 
 ```bash
-cd demo-46-embedding-drift
+cd demo-046-embedding-drift
 python3 -m pytest tests/ -v          # 4 tests, <1 min
 python3 student/run_drift.py         # writes results/drift.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-46-embedding-drift/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-046-embedding-drift/INSTRUCTIONS.md).

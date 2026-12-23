@@ -95,7 +95,7 @@ Answer in `FINAL_QUIZ_ANSWERS.md`. Closed-book except: you may consult *your own
 
 ## 🛠️ Part B: Integration Practical
 
-**Task**: Build **`demo-13-memorybound/`** — a minimal module defending agent *memory* against poisoning, reusing at least three patterns from the course.
+**Task**: Build **`demo-013-memorybound/`** — a minimal module defending agent *memory* against poisoning, reusing at least three patterns from the course.
 
 ### Requirements
 
@@ -155,7 +155,7 @@ Write 2 pages (`REFLECTION.md`) addressing:
 ## 📦 Submission Checklist
 
 - [ ] `FINAL_QUIZ_ANSWERS.md` — 28 answers
-- [ ] `demo-13-memorybound/` — complete module per spec
+- [ ] `demo-013-memorybound/` — complete module per spec
 - [ ] `REFLECTION.md` — 2 pages
 - [ ] `LAB_NOTES.md` — all 12 module blocks complete with reproducibility fields
 - [ ] All demo `results/` directories populated (Modules 1–12)

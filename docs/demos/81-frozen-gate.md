@@ -1,6 +1,6 @@
 # Demo 81: The Frozen Gate Benchmark
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-81-frozen-gate/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-081-frozen-gate/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -40,4 +40,4 @@ This demo distils, in simplified form, the procedure of a study in the author's 
 
 ---
 
-Source: [`demo-81-frozen-gate`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-81-frozen-gate) in the repository.
+Source: [`demo-081-frozen-gate`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-081-frozen-gate) in the repository.

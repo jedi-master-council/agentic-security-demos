@@ -33,9 +33,9 @@ Boundary: this demo checks delegation properties on fixed chains; it is not OAut
 ## Run It
 
 ```bash
-cd demo-24-delegation-checks
+cd demo-024-delegation-checks
 python3 -m pytest tests/ -v          # 5 tests, <1 min
 python3 student/run_authz.py         # writes results/authz.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-24-delegation-checks/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-024-delegation-checks/INSTRUCTIONS.md).

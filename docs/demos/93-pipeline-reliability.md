@@ -1,6 +1,6 @@
 # Demo 93: Pipeline Reliability — Hazards, Fault Trees and Levers
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-93-pipeline-reliability/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-093-pipeline-reliability/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -38,7 +38,7 @@ Target venue (option A): **Reliability Engineering & System Safety**. Options B 
 | Python | 3.10+ (standard library only) |
 | OS | Linux/macOS/Windows |
 | Command | `make demo DEMO=93` |
-| Output | `demo-93-pipeline-reliability/results/reliability.json` |
+| Output | `demo-093-pipeline-reliability/results/reliability.json` |
 
 ## Exercise
 
@@ -50,4 +50,4 @@ This demo distils, in simplified form, the procedure of a study in the author's 
 
 ---
 
-Source: [`demo-93-pipeline-reliability`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-93-pipeline-reliability) in the repository.
+Source: [`demo-093-pipeline-reliability`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-093-pipeline-reliability) in the repository.

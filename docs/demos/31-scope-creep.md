@@ -45,9 +45,9 @@ Different question, data, and claims.
 ## Run It
 
 ```bash
-cd demo-31-scope-creep
+cd demo-031-scope-creep
 python3 -m pytest tests/ -v          # 21 tests, <1 min
 python3 student/run_declarations.py  # writes results/declarations.json
 ```
 
-Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-31-scope-creep/INSTRUCTIONS.md).
+Full step-by-step: [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-031-scope-creep/INSTRUCTIONS.md).

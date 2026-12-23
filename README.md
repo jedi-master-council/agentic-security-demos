@@ -4,7 +4,7 @@
 
 <h1 align="center">Agentic AI Security Demos</h1>
 <p align="center">
-  <strong>116 listed demos for agentic AI security — 111 teaching demos and five pilot extracts. Learn by running small, offline experiments on prompt injection, tool authority, supply chains, memory, provenance and evaluation. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
+  <strong>120 listed demos for agentic AI security — 115 teaching demos and five pilot extracts. Learn by running small, offline experiments on prompt injection, tool authority, supply chains, memory, provenance and evaluation. All scenarios, numbers and verdicts are synthetic coursework — not publications.</strong>
 </p>
 
 > **Teaching demos, not publications.** A demo may later become a paper; none is a publication claim. Venue names are intended targets only. Fixtures are synthetic and run offline.
@@ -90,15 +90,15 @@ Each teaching demo is a small, self-contained experiment. Start with the title a
 | 34 | **Visual Injection** | Typographic injection against vision-language agents | 🟢 <a href="https://cvpr.thecvf.com/Conferences/2027/CallForPapers" target="_blank" rel="noopener noreferrer">CVPR</a> |
 | 35 | **Scaling Meta-regression** | Agent misbehaviour versus scale across benchmarks | 🔵 <a href="https://jmlr.org/tmlr/" target="_blank" rel="noopener noreferrer">TMLR</a> |
 | 36 | **Card Debt** | Documentation debt across open model cards | 🟢 <a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">WWW</a> |
-| 37 | **Detector Cost** | Injection-detector comparison with false-positive cost | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
-| 38 | **Assurance Claims** | System-card assurance claims versus obligations | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
-| 39 | **Incident Taxonomy** | Agentic-AI threat taxonomy for practitioners | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
+| 37 | **Detector Cost** | Injection-detector comparison with false-positive cost | 🔵 <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a><br>🔵 rolling |
+| 38 | **Assurance Claims** | System-card assurance claims versus obligations | 🔵 <a href="https://onlinelibrary.wiley.com/journal/19442866" target="_blank" rel="noopener noreferrer">Policy &amp; Internet</a><br>🔵 rolling |
+| 39 | **Incident Taxonomy** | Agentic-AI threat taxonomy for practitioners | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">J. Cybersecurity</a><br>🔵 rolling |
 | 40 | **Corpus Union** | License-audited unified agentic-security corpus | 🔵 <a href="https://link.springer.com/journal/10579" target="_blank" rel="noopener noreferrer">Language Resources &amp; Evaluation</a> |
 | 41 | **Ten Invariants** | Security invariants checklist synthesis | 🔵 <a href="https://cacm.acm.org/" target="_blank" rel="noopener noreferrer">CACM Research &amp; Advances</a> |
 | 42 | **Patch Lifecycle** | Vulnerability lifecycle and patch adoption lag | 🔵 <a href="https://www.sigsac.org/ccs/CCS2027/" target="_blank" rel="noopener noreferrer">CCS 2027 C2</a> |
 | 43 | **Terms Coding** | Accountability in platform terms; confirmation steps missing from state-altering tool schemas | 🟢 <a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">WWW</a> |
 | 44 | **Toolflow Taint** | Cross-tool dataflow integrity tracking | 🟢 <a href="https://eurosp2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">EuroS&P</a> |
-| 45 | **Exact Nulls** | Exact nulls for localisation claims | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
+| 45 | **Exact Nulls** | Exact nulls for localisation claims | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
 | 46 | **Embedding Shift** | `1 − cosine` shift against the frozen mean 0.1222 | 🔵 <a href="https://www.sciencedirect.com/journal/information-and-software-technology" target="_blank" rel="noopener noreferrer">IST</a> |
 | 47 | **Pre-reveal Seal** | Pre-reveal hash of a localisation commitment | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a> |
 | 48 | **OAuth Over-privilege** | OAuth scope over-privilege and scope creep | 🔵 <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> |
@@ -170,10 +170,14 @@ Each teaching demo is a small, self-contained experiment. Start with the title a
 | 114 | **Rogue Machines** | Out-of-purpose actions versus windowed purpose drift | 🔵 <a href="https://www.sciencedirect.com/journal/artificial-intelligence" target="_blank" rel="noopener noreferrer">Artificial Intelligence</a> |
 | 115 | **Bitcoin and Quantum** | UTXO category exposure and a hypothetical qubit/time scenario table | 🔵 <a href="https://www.sciencedirect.com/journal/journal-of-financial-stability" target="_blank" rel="noopener noreferrer">Journal of Financial Stability</a> |
 | 116 | **Cross-Chain Quantum** | Propagation, shared exposure and single points of failure in a bridge graph | 🔵 <a href="https://www.sciencedirect.com/journal/journal-of-information-security-and-applications" target="_blank" rel="noopener noreferrer">Journal of Information Security and Applications</a> |
+| 117 | **Precertified Circuits** | Pre-run error certificates and whether selecting by bound keeps coverage | 🟠 NQCC SparQ<br>🟠 31 Dec 2026 |
+| 118 | **Learned Quantum Checking** | Checking a learned-model claim within epsilon, and when relearning is cheaper | 🔵 Quantum (rolling, to verify) |
+| 119 | **PQ Delegation Chains** | Post-quantum signature size and verification cost across delegation hops | 🔵 Open (author to choose) |
+| 122 | **Certified Randomness** | Commitment, recomputation and prediction checks, and why balanced output is not certification | 🔵 Open (author to choose) |
 
 Use the **Focus** column as a learning prompt: it names the security question each demo lets you test, not just the topic it covers. Titles stay descriptive so learners and instructors can find the right exercise quickly; the venue table below is kept separate and generic.
 
-Each demo is self-contained and reproducible. Teaching demos 01–93 open with a **How it works** section: a procedure figure, a step-by-step list mapped to files, and a worked example from the demo's own output. Figures rebuild with `python3 tools/figures/build.py` (see `tools/figures/README.md`). Teaching extracts 99–116 open with a **How it works** section mapped to the demo's script and write a pass rule and lesson to `results/`. The five pilot extracts (94–98) use the same offline test pattern and write their evidence as JSON, without a procedure figure. Every demo has:
+Each demo is self-contained and reproducible. Teaching demos 01–93 open with a **How it works** section: a procedure figure, a step-by-step list mapped to files, and a worked example from the demo's own output. Figures rebuild with `python3 tools/figures/build.py` (see `tools/figures/README.md`). Teaching extracts 99–119 and 122 open with a **How it works** section mapped to the demo's script and write a pass rule and lesson to `results/`. The five pilot extracts (94–98) use the same offline test pattern and write their evidence as JSON, without a procedure figure. Every demo has:
 
 - 📦 Frozen dependencies and environment specs
 - 📊 Pre-computed evidence (JSON)
@@ -197,7 +201,7 @@ pip install -e ".[dev]"
 # Run every demo's test suite
 make test
 
-# Run one demo's suite (folders demo-01 … demo-116)
+# Run one demo's suite (folders demo-001 … demo-119, demo-122)
 make test DEMO=01
 ```
 
@@ -214,8 +218,8 @@ cd agentic-security-demos
 ```
 
 Check that you are in the right place: `pwd` ends with `agentic-security-demos`
-and `ls` shows `demo-01-blind-verification` … `demo-116-crosschain-quantum`.
-`cd demo-01-blind-verification` only works **after** the `cd` above; from your
+and `ls` shows `demo-001-blind-verification` … `demo-122-certified-randomness`.
+`cd demo-001-blind-verification` only works **after** the `cd` above; from your
 home folder it fails with `no such file or directory`.
 
 All demos run offline from the repository root — no API keys, no network.
@@ -241,7 +245,7 @@ make verify-safety
 ```
 
 Demo 01 is Blind Verification, 04 Prompt Injection & Tool Authority, 07 Malware
-Triage and 90 The Unread Manual. Replace `DEMO=01` with any folder number from 01 to 116.
+Triage and 90 The Unread Manual. Replace `DEMO=01` with any folder number from 01 to 119, or 122 (120 and 121 do not exist).
 
 Lines beginning with `#` elsewhere in this repository are comments. An
 interactive zsh does **not** treat `#` as a comment, so pasting a comment line
@@ -250,11 +254,11 @@ add it to `~/.zshrc`) if you want to paste blocks with comments, or paste only
 the command lines.
 
 Demos 91–93 are journal-first studies, 94–98 are public teaching extracts of research
-pilots, and 99–116 are public teaching extracts of further studies in the research
+pilots, and 99–119 and 122 are public teaching extracts of further studies in the research
 programme; the teaching versions here are simplified, synthetic extracts of the research
 procedure.
 
-To work inside one demo instead, `cd demo-06-reconscope` and follow its
+To work inside one demo instead, `cd demo-006-reconscope` and follow its
 `INSTRUCTIONS.md`. Every such file opens with a "Where to run this" note and a
 recovery step for the `no such file or directory` error.
 
@@ -334,15 +338,15 @@ All demos follow the **Agentic Security Reproducibility Standard**:
 | 34 | 🟢 <a href="https://cvpr.thecvf.com/Conferences/2027/CallForPapers" target="_blank" rel="noopener noreferrer">CVPR</a> | 🔵 <a href="https://link.springer.com/journal/11263" target="_blank" rel="noopener noreferrer">IJCV</a> | 🔵 <a href="https://iccv.thecvf.com/" target="_blank" rel="noopener noreferrer">ICCV 2027 (call unpublished)</a> |
 | 35 | 🔵 <a href="https://jmlr.org/tmlr/" target="_blank" rel="noopener noreferrer">TMLR</a><br>🔵 rolling | 🔵 <a href="https://jmlr.org/" target="_blank" rel="noopener noreferrer">JMLR</a> | 🔵 <a href="https://icml.cc/" target="_blank" rel="noopener noreferrer">ICML 2028 (call unpublished)</a> |
 | 36 | 🟢 <a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">WWW</a> | 🔵 <a href="https://www.nature.com/natmachintell/" target="_blank" rel="noopener noreferrer">Nature MI</a> | 🔵 <a href="https://dl.acm.org/journal/jrc" target="_blank" rel="noopener noreferrer">ACM JRC</a> |
-| 37 | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> | 🔵 <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> | 🔵 <a href="https://satml.org/" target="_blank" rel="noopener noreferrer">SaTML 2028 (call unpublished)</a> |
-| 38 | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">J. Cybersecurity</a> | 🔵 <a href="https://dl.acm.org/journal/jrc" target="_blank" rel="noopener noreferrer">ACM JRC</a> |
-| 39 | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">J. Cybersecurity</a> | 🔵 <a href="https://cacm.acm.org/" target="_blank" rel="noopener noreferrer">CACM Practice</a> |
+| 37 | 🔵 <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a><br>🔵 rolling | 🔵 <a href="https://satml.org/" target="_blank" rel="noopener noreferrer">SaTML 2028 (call unpublished)</a> | 🔵 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT 2028 (call unpublished)</a> |
+| 38 | 🔵 <a href="https://onlinelibrary.wiley.com/journal/19442866" target="_blank" rel="noopener noreferrer">Policy &amp; Internet</a><br>🔵 rolling | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">J. Cybersecurity</a> | 🔵 <a href="https://dl.acm.org/journal/jrc" target="_blank" rel="noopener noreferrer">ACM JRC</a> |
+| 39 | 🔵 <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">J. Cybersecurity</a><br>🔵 rolling | 🔵 <a href="https://cacm.acm.org/" target="_blank" rel="noopener noreferrer">CACM Practice</a> | 🔵 <a href="https://www.computer.org/csdl/magazine/sp" target="_blank" rel="noopener noreferrer">IEEE S&amp;P Magazine</a> |
 | 40 | 🔵 <a href="https://link.springer.com/journal/10579" target="_blank" rel="noopener noreferrer">Language Resources &amp; Evaluation</a><br>🔵 rolling | 🔵 <a href="https://neurips.cc/" target="_blank" rel="noopener noreferrer">NeurIPS 2027 D&B (call unpublished)</a> | 🔵 <a href="https://data.mlr.press/" target="_blank" rel="noopener noreferrer">DMLR</a> |
 | 41 | 🔵 <a href="https://cacm.acm.org/" target="_blank" rel="noopener noreferrer">CACM Research &amp; Advances</a><br>🔵 rolling | 🔵 <a href="https://www.sigsac.org/ccs/CCS2027/" target="_blank" rel="noopener noreferrer">ACM CCS 2027 (dates TBD)</a> | 🔵 <a href="https://queue.acm.org/" target="_blank" rel="noopener noreferrer">ACM Queue</a> |
 | 42 | 🔵 <a href="https://www.sigsac.org/ccs/CCS2027/" target="_blank" rel="noopener noreferrer">CCS 2027 C2 (call unpublished)</a> | 🔵 <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> | 🔵 <a href="https://link.springer.com/journal/10664" target="_blank" rel="noopener noreferrer">EMSE</a> |
 | 43 | 🟢 <a href="https://www2027.thewebconf.org/" target="_blank" rel="noopener noreferrer">WWW</a> | 🔵 <a href="https://www.aies-conference.com/" target="_blank" rel="noopener noreferrer">AIES</a> | 🔵 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> |
 | 44 | 🟢 <a href="https://eurosp2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">EuroS&P</a> | 🔵 <a href="https://www.ndss-symposium.org/" target="_blank" rel="noopener noreferrer">NDSS (next cycle)</a> | 🔵 <a href="https://dl.acm.org/journal/tosem" target="_blank" rel="noopener noreferrer">ACM TOSEM</a> |
-| 45 | 🟢 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT</a> | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a><br>🟡 <a href="https://www.usenix.org/conference/usenixsecurity27/call-for-papers" target="_blank" rel="noopener noreferrer">papers 26 Jan (reg 19 Jan)</a> | 🔵 <a href="https://link.springer.com/journal/10664" target="_blank" rel="noopener noreferrer">EMSE</a> |
+| 45 | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a><br>🟡 <a href="https://www.usenix.org/conference/usenixsecurity27/call-for-papers" target="_blank" rel="noopener noreferrer">papers 26 Jan (reg 19 Jan)</a> | 🔵 <a href="https://link.springer.com/journal/10664" target="_blank" rel="noopener noreferrer">EMSE</a> | 🔵 <a href="https://facctconference.org/" target="_blank" rel="noopener noreferrer">FAccT 2028 (call unpublished)</a> |
 | 46 | 🔵 <a href="https://www.sciencedirect.com/journal/information-and-software-technology" target="_blank" rel="noopener noreferrer">IST</a><br>🔵 rolling | 🔵 <a href="https://www.dsn.org/" target="_blank" rel="noopener noreferrer">DSN 2028 (call unpublished)</a> | 🔵 <a href="https://dl.acm.org/journal/dtrap" target="_blank" rel="noopener noreferrer">ACM DTRAP</a> |
 | 47 | 🟡 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec C2</a><br>🟡 <a href="https://www.usenix.org/conference/usenixsecurity27/call-for-papers" target="_blank" rel="noopener noreferrer">papers 26 Jan (reg 19 Jan)</a> | 🔵 <a href="https://csf2027.ieee-security.org/" target="_blank" rel="noopener noreferrer">CSF 2028 (call unpublished)</a> | 🔵 <a href="https://asiaccs2027.cityu.edu.mo/" target="_blank" rel="noopener noreferrer">AsiaCCS 2028 (call unpublished)</a> |
 | 48 | 🔵 <a href="https://www.usenix.org/conference/usenixsecurity27" target="_blank" rel="noopener noreferrer">USENIX Sec</a> | 🔵 <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> | 🔵 <a href="https://petsymposium.org/" target="_blank" rel="noopener noreferrer">PoPETs 2028 (call unpublished)</a> |
@@ -414,6 +418,10 @@ All demos follow the **Agentic Security Reproducibility Standard**:
 | 114 | 🔵 <a href="https://www.sciencedirect.com/journal/artificial-intelligence" target="_blank" rel="noopener noreferrer">Artificial Intelligence</a><br>🔵 rolling | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-security" target="_blank" rel="noopener noreferrer">Computers &amp; Security</a> | 🔵 <a href="https://link.springer.com/journal/10676" target="_blank" rel="noopener noreferrer">Ethics and Information Technology</a> |
 | 115 | 🔵 <a href="https://www.sciencedirect.com/journal/journal-of-financial-stability" target="_blank" rel="noopener noreferrer">Journal of Financial Stability</a><br>🔵 rolling | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-security" target="_blank" rel="noopener noreferrer">Computers &amp; Security</a> | 🔵 <a href="https://www.sciencedirect.com/journal/journal-of-information-security-and-applications" target="_blank" rel="noopener noreferrer">Journal of Information Security and Applications</a> |
 | 116 | 🔵 <a href="https://www.sciencedirect.com/journal/journal-of-information-security-and-applications" target="_blank" rel="noopener noreferrer">Journal of Information Security and Applications</a><br>🔵 rolling | 🔵 <a href="https://link.springer.com/journal/10207" target="_blank" rel="noopener noreferrer">International Journal of Information Security</a> | 🔵 <a href="https://www.sciencedirect.com/journal/computers-and-security" target="_blank" rel="noopener noreferrer">Computers &amp; Security</a> |
+| 117 | 🟠 NQCC SparQ<br>🟠 31 Dec 2026 | 🔵 Open (author to choose) | 🔵 Open (author to choose) |
+| 118 | 🔵 Quantum<br>🔵 rolling, to verify | 🔵 Physical Review A<br>🔵 rolling, to verify | 🔵 Open (author to choose) |
+| 119 | 🔵 Open (author to choose) | 🔵 Open (author to choose) | 🔵 Open (author to choose) |
+| 122 | 🔵 Open (author to choose; scope decision pending) | 🔵 Open (author to choose) | 🔵 Open (author to choose) |
 ---
 
 ## 📖 Citation

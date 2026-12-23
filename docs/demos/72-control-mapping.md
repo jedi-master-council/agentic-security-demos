@@ -1,6 +1,6 @@
 # Demo 72: Knowledge-Base Alignment of Adversary Techniques to Compensating Controls
 
-> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-72-control-mapping/INSTRUCTIONS.md)** — every command with expected output.
+> **▶️ New here? Follow the step-by-step [Execution Instructions](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-072-control-mapping/INSTRUCTIONS.md)** — every command with expected output.
 
 ## Learning Objectives
 
@@ -45,4 +45,4 @@ a venue result, or a measured effect size.
 
 ---
 
-Source: [`demo-72-control-mapping`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-72-control-mapping) in the repository.
+Source: [`demo-072-control-mapping`](https://github.com/jedi-master-council/agentic-security-demos/blob/main/demo-072-control-mapping) in the repository.
