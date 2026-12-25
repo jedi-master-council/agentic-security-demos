@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed (25 December 2026)
+- Root `Makefile`: `DEMO=1`, `DEMO=01` and `DEMO=001` now select the matching three-digit demo folder on GNU Make 4.4, so the Reproducibility Verification workflow can run every demo.
+
 ### Changed (venue and review-status lines removed, 25 December 2026)
 - Removed target-venue names and review-status wording from the README demo table, demo pages, documentation navigation, syllabus files and templates. Each demo is described by its topic only.
 - Simplified the README demo table, the demo pages and the documentation navigation.

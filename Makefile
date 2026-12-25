@@ -7,7 +7,7 @@ DEMO_DIRS := demo-001-blind-verification demo-002-supply-chain-aibom demo-003-ev
 
 # Folders use three digits; DEMO=1, DEMO=01 and DEMO=001 all select demo-001.
 ifdef DEMO
-DEMO_NUM := $(shell printf '%03d' "$$((10\#$(DEMO)))")
+DEMO_NUM := $(shell printf '%s' '$(DEMO)' | awk '{printf "%03d", $$1 + 0}')
 endif
 
 .PHONY: help setup test check-instructions demo clean all-demos verify-safety
