@@ -23,6 +23,7 @@
   <a href="#-installation">Installation</a> •
   <a href="#-quick-start">Quick Start</a> •
   <a href="#-reproducibility">Reproducibility</a> •
+  <a href="#️-venues--publications">Venues</a> •
   <a href="#-citation">Citation</a> •
   <a href="#-contributing">Contributing</a> •
   <a href="#-license">License</a>
@@ -244,7 +245,7 @@ make verify-safety
 ```
 
 Demo 01 is Blind Verification, 04 Prompt Injection & Tool Authority, 07 Malware
-Triage and 90 The Unread Manual. Replace `DEMO=01` with any folder number from 01 to 119, or 122 (120 and 121 do not exist).
+Triage and 90 The Unread Manual. Replace `DEMO=01` with any folder number from 01 to 119, or 122 (120, 121 and 123 have no teaching folder here).
 
 Lines beginning with `#` elsewhere in this repository are comments. An
 interactive zsh does **not** treat `#` as a comment, so pasting a comment line
@@ -290,6 +291,140 @@ All demos follow the **Agentic Security Reproducibility Standard**:
 - [ ] Use the fixtures and reference outputs in each demo's `results/` (no external download needed)
 - [ ] Run: `agentic-security-demos reproduce --all`
 - [ ] Compare outputs to `results/reference/`
+
+---
+
+## 🏛️ Venues & Publications
+
+> Intended venues, in order of preference. No submission is claimed.
+>
+> "Not listed" means that the venue reviews anonymously, or that its review policy is not confirmed.
+
+| Demo | Option A | Option B | Option C |
+|:---:|---|---|---|
+| 01 | <a href="https://dl.acm.org/journal/tosem" target="_blank" rel="noopener noreferrer">ACM TOSEM</a> | <a href="https://link.springer.com/journal/10664" target="_blank" rel="noopener noreferrer">EMSE</a> | Not listed |
+| 02 | <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=32" target="_blank" rel="noopener noreferrer">IEEE TSE</a> | Not listed | <a href="https://www.sciencedirect.com/journal/information-and-software-technology" target="_blank" rel="noopener noreferrer">IST</a> |
+| 03 | <a href="https://jmlr.org/" target="_blank" rel="noopener noreferrer">JMLR</a> | Not listed | Not listed |
+| 04 | Not listed | Not listed | Not listed |
+| 05 | <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=8858" target="_blank" rel="noopener noreferrer">IEEE TDSC</a> | Not listed | Not listed |
+| 06 | Not listed | Not listed | Not listed |
+| 07 | Not listed | Not listed | Not listed |
+| 08 | Not listed | Not listed | Not listed |
+| 09 | Not listed | Not listed | Not listed |
+| 10 | Not listed | Not listed | Not listed |
+| 11 | Not listed | Not listed | Not listed |
+| 12 | Not listed | Not listed | Not listed |
+| 13 | Not listed | Not listed | Not listed |
+| 14 | Not listed | Not listed | Not listed |
+| 15 | Not listed | Not listed | Not listed |
+| 16 | Not listed | Not listed | Not listed |
+| 17 | Not listed | Not listed | Not listed |
+| 18 | Not listed | Not listed | Not listed |
+| 19 | Not listed | Not listed | Not listed |
+| 20 | Not listed | Not listed | Not listed |
+| 21 | Not listed | Not listed | Not listed |
+| 22 | <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">Journal of Cybersecurity (OUP)</a> | <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> | Not listed |
+| 23 | Not listed | Not listed | Not listed |
+| 24 | Not listed | Not listed | Not listed |
+| 25 | Not listed | Not listed | Not listed |
+| 26 | Not listed | Not listed | Not listed |
+| 27 | Not listed | Not listed | Not listed |
+| 28 | <a href="https://www2027.thewebconf.org/demos/" target="_blank" rel="noopener noreferrer">WWW demo track</a> | <a href="https://www.defcon.org/" target="_blank" rel="noopener noreferrer">DEF CON</a> | <a href="https://www.blackhat.com/" target="_blank" rel="noopener noreferrer">Black Hat Arsenal</a> |
+| 29 | Not listed | Not listed | Not listed |
+| 30 | Not listed | Not listed | Not listed |
+| 31 | Not listed | Not listed | Not listed |
+| 32 | <a href="https://dl.acm.org/journal/tosem" target="_blank" rel="noopener noreferrer">ACM TOSEM</a> | <a href="https://dl.acm.org/journal/csur" target="_blank" rel="noopener noreferrer">ACM CSUR</a> | <a href="https://link.springer.com/journal/10664" target="_blank" rel="noopener noreferrer">EMSE</a> |
+| 33 | Not listed | Not listed | Not listed |
+| 34 | Not listed | Not listed | Not listed |
+| 35 | <a href="https://jmlr.org/" target="_blank" rel="noopener noreferrer">JMLR</a> | Not listed | Not listed |
+| 36 | Not listed | Not listed | Not listed |
+| 37 | <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> | Not listed | Not listed |
+| 38 | Not listed | Not listed | Not listed |
+| 39 | <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">J. Cybersecurity</a> | <a href="https://cacm.acm.org/" target="_blank" rel="noopener noreferrer">CACM Practice</a> | Not listed |
+| 40 | Not listed | Not listed | Not listed |
+| 41 | <a href="https://cacm.acm.org/" target="_blank" rel="noopener noreferrer">CACM Research &amp; Advances</a> | Not listed | Not listed |
+| 42 | Not listed | Not listed | Not listed |
+| 43 | Not listed | Not listed | Not listed |
+| 44 | Not listed | Not listed | Not listed |
+| 45 | Not listed | Not listed | Not listed |
+| 46 | <a href="https://www.sciencedirect.com/journal/information-and-software-technology" target="_blank" rel="noopener noreferrer">IST</a> | Not listed | Not listed |
+| 47 | Not listed | Not listed | Not listed |
+| 48 | Not listed | Not listed | Not listed |
+| 49 | Not listed | Not listed | Not listed |
+| 50 | Not listed | Not listed | Not listed |
+| 51 | Not listed | Not listed | Not listed |
+| 52 | Not listed | Not listed | Not listed |
+| 53 | <a href="https://jmlr.org/" target="_blank" rel="noopener noreferrer">JMLR</a> | Not listed | Not listed |
+| 54 | Not listed | Not listed | Not listed |
+| 55 | Not listed | Not listed | Not listed |
+| 56 | Not listed | Not listed | Not listed |
+| 57 | Not listed | Not listed | Not listed |
+| 58 | Not listed | Not listed | Not listed |
+| 59 | Not listed | Not listed | Not listed |
+| 60 | <a href="https://www.jair.org/" target="_blank" rel="noopener noreferrer">JAIR</a> | Not listed | Not listed |
+| 61 | Not listed | Not listed | Not listed |
+| 62 | Not listed | Not listed | Not listed |
+| 63 | Not listed | Not listed | Not listed |
+| 64 | Not listed | Not listed | Not listed |
+| 65 | <a href="https://issi2027.ntu.edu.tw/submission-guidelines" target="_blank" rel="noopener noreferrer">ISSI 2027</a> | Not listed | Not listed |
+| 66 | Not listed | Not listed | Not listed |
+| 67 | <a href="https://www.jair.org/" target="_blank" rel="noopener noreferrer">JAIR</a> | Not listed | Not listed |
+| 68 | Not listed | Not listed | Not listed |
+| 69 | Not listed | Not listed | Not listed |
+| 70 | Not listed | Not listed | Not listed |
+| 71 | Not listed | Not listed | Not listed |
+| 72 | Not listed | Not listed | Not listed |
+| 73 | Not listed | Not listed | Not listed |
+| 74 | <a href="https://jmlr.org/" target="_blank" rel="noopener noreferrer">JMLR</a> | Not listed | Not listed |
+| 75 | Not listed | Not listed | Not listed |
+| 76 | <a href="https://www.jair.org/" target="_blank" rel="noopener noreferrer">JAIR</a> | Not listed | Not listed |
+| 77 | Not listed | Not listed | Not listed |
+| 78 | Not listed | Not listed | Not listed |
+| 79 | Not listed | Not listed | Not listed |
+| 80 | <a href="https://dl.acm.org/journal/csur" target="_blank" rel="noopener noreferrer">ACM CSUR</a> | Not listed | Not listed |
+| 81 | Not listed | Not listed | Not listed |
+| 82 | Not listed | Not listed | Not listed |
+| 83 | Not listed | Not listed | Not listed |
+| 84 | Not listed | Not listed | Not listed |
+| 85 | Not listed | Not listed | Not listed |
+| 86 | <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> | Not listed | Open (author to choose) |
+| 87 | Not listed | Not listed | Not listed |
+| 88 | Not listed | Not listed | Not listed |
+| 89 | Not listed | Not listed | Not listed |
+| 90 | <a href="https://link.springer.com/journal/10664" target="_blank" rel="noopener noreferrer">EMSE</a> | Not listed | <a href="https://www.sciencedirect.com/journal/information-and-software-technology" target="_blank" rel="noopener noreferrer">IST</a> |
+| 91 | Not listed | Not listed | Not listed |
+| 92 | Not listed | Not listed | Not listed |
+| 93 | Not listed | Not listed | Not listed |
+| 94 | Open (author to choose) | Open (author to choose) | Open (author to choose) |
+| 95 | <a href="https://jmlr.org/" target="_blank" rel="noopener noreferrer">JMLR</a> | Not listed | Not listed |
+| 96 | Not listed | Not listed | Not listed |
+| 97 | Not listed | Not listed | Not listed |
+| 98 | <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">Journal of Cybersecurity</a> | Not listed | Not listed |
+| 99 | Not listed | Not listed | Not listed |
+| 100 | Not listed | Not listed | Not listed |
+| 101 | Not listed | Not listed | Not listed |
+| 102 | Not listed | Not listed | Not listed |
+| 103 | Not listed | Not listed | Not listed |
+| 104 | Not listed | Not listed | Not listed |
+| 105 | Not listed | Not listed | Not listed |
+| 106 | <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> | Not listed | Not listed |
+| 107 | Open (author to choose) | Open (author to choose) | Open (author to choose) |
+| 108 | <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">Journal of Cybersecurity</a> | <a href="https://dl.acm.org/journal/tops" target="_blank" rel="noopener noreferrer">ACM TOPS</a> | Not listed |
+| 109 | <a href="https://academic.oup.com/cybersecurity" target="_blank" rel="noopener noreferrer">Journal of Cybersecurity</a> | Not listed | Not listed |
+| 110 | Not listed | Not listed | Not listed |
+| 111 | Not listed | Not listed | Not listed |
+| 112 | Not listed | Not listed | Not listed |
+| 113 | Not listed | Not listed | Not listed |
+| 114 | Not listed | Not listed | Not listed |
+| 115 | Not listed | Not listed | Not listed |
+| 116 | Not listed | Not listed | Not listed |
+| 117 | Not listed | Not listed | Not listed |
+| 118 | Quantum | Not listed | Open (author to choose) |
+| 119 | Open (author to choose) | Open (author to choose) | Open (author to choose) |
+| 120 | Open (author to choose) | Open (author to choose) | Open (author to choose) |
+| 121 | No demo has this number | — | — |
+| 122 | Open (author to choose) | Open (author to choose) | Open (author to choose) |
+| 123 | Open (author to choose) | Open (author to choose) | Open (author to choose) |
 
 ---
 
