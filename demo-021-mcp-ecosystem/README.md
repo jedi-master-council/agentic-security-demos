@@ -13,7 +13,7 @@
 - Explain what tool poisoning is (a tool description carrying instructions to the model, not the user)
 - Define a rug pull (a version update that silently adds capabilities or rewrites the description)
 - Run a miniature census: poisoning prevalence, version drift, capability bundling, maintainer concentration
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

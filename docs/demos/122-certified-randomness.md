@@ -13,8 +13,6 @@
 
 Agents consume randomness for sampling, tie-breaking and challenge generation, so a predictable source lets an adversary steer them. The demo compares a commit-reveal beacon, a weak generator and a tampered beacon. The weak generator has perfectly even counts and is still fully predictable. Certification is a statement about the process that produced the outputs, not only about the outputs.
 
-Target venue (option A): **open (author to choose; scope decision pending)**. Options B and C are sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

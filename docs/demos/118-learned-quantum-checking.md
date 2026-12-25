@@ -13,8 +13,6 @@
 
 A checker that never sees the training data estimates accuracy from fresh samples and accepts a claim only if the estimate is within epsilon of it. That catches degraded models, but sampling to a tight epsilon is costly: for small models, relearning from scratch can be cheaper than certifying someone else's claim. The honest lesson is to price both routes before choosing.
 
-Target venue (option A): **Quantum** (rolling, to verify). Options B and C are sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

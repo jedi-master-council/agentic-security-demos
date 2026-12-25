@@ -13,8 +13,6 @@
 
 Every delegation hop appends a signature. Post-quantum signatures are far larger than classical ones, so a chain that fits comfortably with classical signatures can breach a message-size cap after a few PQ hops, even when verification stays fast. The exercise is to find the hop where the cap breaks and decide what to drop, compress or re-issue.
 
-Target venue (option A): **open (author to choose)**. Options B and C are sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

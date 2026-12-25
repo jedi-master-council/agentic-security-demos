@@ -21,8 +21,6 @@ The fixture holds eighteen synthetic posts across five claims, with an account, 
 
 Three claims are coordinated: C01 (3 accounts, reach 1200, correction 200), C03 (4 accounts, reach 2000, correction 450) and C05 (3 accounts, reach 1950, no correction). C02 has two accounts in one bucket and C04 has three accounts spread across three buckets, so neither is coordinated. Coordinated reach totals 5150; the shift index falls from 5.150 to 3.165 (reduction 0.385).
 
-Target venue (option A): **Journal of Cybersecurity**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

@@ -21,8 +21,6 @@ The fixture lists twelve synthetic machine sessions with an ordered action seque
 
 The single-action detector catches all six rogue sessions but also flags two benign one-off slips (S02, S08): precision 0.750, recall 1.000. The drift detector flags only S03, S06, S09 and S12: precision 1.000, recall 0.667, missing the two rogue sessions that used a single out-of-purpose action (S05, S10).
 
-Target venue (option A): **Artificial Intelligence**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

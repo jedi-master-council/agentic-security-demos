@@ -1,4 +1,4 @@
-// Open external links in a new tab so the venue map stays open.
+// Open external links in a new tab.
 // Material for MkDocs re-renders pages on instant navigation, hence document$.
 (function () {
   function externalize() {

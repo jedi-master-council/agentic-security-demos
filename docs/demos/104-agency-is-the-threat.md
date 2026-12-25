@@ -21,8 +21,6 @@ The fixture holds twelve synthetic systems with a model scale, a goal-directed f
 
 The agency rule is right on 11 of 12 systems (0.917) with no false positives; the scale rule is right on 5 of 12 (0.417). The agency rule's one miss is S12, a small goal-directed planner with no actuators, which the reference label calls high. The scale rule mislabels every large passive model as high and every small acting agent as low.
 
-Target venue (option A): **AI & Society**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

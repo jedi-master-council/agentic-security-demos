@@ -19,8 +19,6 @@ The fixture holds 20 synthetic governance excerpts, one per provider. A provider
 
 Coder 2 drops bare `system` and `is permitted to`, so it is stricter. Coder 1 finds 8 of 20 providers (0.400, Wilson interval 0.219 to 0.613). Coder 2 finds 6; the pair agrees on 18 of 20 and Cohen's kappa is 0.783. The two disagreements are the bare-`system` sentence and the `is permitted to` sentence: both are wording choices, not coding mistakes.
 
-Target venue (option A): **Higher Education**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

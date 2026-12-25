@@ -7,7 +7,7 @@
 - Explain memory-integrity poisoning: planted instructions inside stored entries that steer later behaviour
 - Run the MemScope auditor over 8 synthetic entries and confirm it flags exactly the 3 poisoned ones with 0 false positives
 - State the auditor's limits: literal case-insensitive patterns only, no semantic detection
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

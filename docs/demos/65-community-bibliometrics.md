@@ -12,8 +12,6 @@
 
 Are two research communities working together? A registered screen labels each work as agent security, AI in education, or neither; a second model of another family re-labels a sample. Collaboration is then measured by the authors who appear in both sets.
 
-Target venue (option A): **ISSI 2027**. The sequential fallbacks are recorded in the venue plan.
-
 ## Safety Notice
 
 ⚠️ **Teaching demonstration only.**
@@ -36,7 +34,7 @@ Relabel `w06` as the second model did. Does the shared-author count change? What
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ---
 

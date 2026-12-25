@@ -114,7 +114,7 @@
     "fit_seconds": 7.53
   },
   "malware_families_catalog": {
-    "path": "/workspace/demo-7-agentic-malware-triage-raid/artifacts/external_data/malware-families-catalog/malware_families.parquet",
+    "path": "/workspace/demo-7-agentic-malware-triage/artifacts/external_data/malware-families-catalog/malware_families.parquet",
     "bytes": 2815324,
     "n_rows": 2903,
     "columns_sample": [

@@ -7,7 +7,7 @@
 - Explain the two delegation properties: audience binding (one audience per chain) and no scope amplification (scope never grows)
 - Check 6 synthetic delegation chains and read which two violate which property
 - Distinguish delegation-property checking from OAuth scope measurement (the topic of Demo 31)
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

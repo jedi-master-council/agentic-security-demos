@@ -67,19 +67,6 @@ The study's data, exact protocol, thresholds and results are not part of this te
 
 <!-- END generated: how-it-works -->
 
-## Venues
-
-| Option | Venue | Dates and rules |
-|---|---|---|
-| A | <a href="https://bera-journals.onlinelibrary.wiley.com/journal/14678535" target="_blank" rel="noopener noreferrer">British Journal of Educational Technology (Wiley)</a> | rolling submission; Wiley hybrid, Jisc deal; Web of Science SSCI. Chosen 11 Dec 2026 after the PoPETs 2027 Issue 3 quick reject (10 Dec); the International Journal of Information Security was dropped because it became fully open access (APC GBP 2,690) on 1 Jan 2026 |
-| B | <a href="https://link.springer.com/journal/40593" target="_blank" rel="noopener noreferrer">International Journal of Artificial Intelligence in Education (Springer)</a> | rolling submission; Web of Science SSCI/SCIE (check). use only after BJET's decision |
-| C | open (author to choose) | every journal must be Web of Science listed and free to publish. use only after option B's decision |
-
-B and C are sequential fallbacks: each is used only after the previous option's official notification, so the same work is never under review in two places. Paste-ready fields are in `submission/option-A/`, `option-B/` and `option-C/` (`REGISTRATION.md`).
-
-**Risks for the venue plan**
-- None recorded beyond the UNVERIFIED items above.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

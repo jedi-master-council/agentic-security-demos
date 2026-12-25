@@ -39,19 +39,6 @@ Free and allocated cloud quantum access is measured in minutes, and a job that f
 - Explain which control or baseline makes the outcome interpretable
 - Distinguish the teaching output from a confirmatory research result
 
-## Venues
-
-| Option | Venue | Dates and rules |
-|---|---|---|
-| A | <a href="https://isc-hpc.com/submissions/research-paper/" target="_blank" rel="noopener noreferrer">ISC High Performance 2027, Research Papers</a> | abstract 14 Dec 2026; full paper 21 Dec 2026 (no extension); rebuttal 1 Mar 2027; notification 15 Mar 2027. up to 10 pages excluding references, IEEE conference template, unlimited appendices that reviewers need not read; double-anonymous; AI-generated content must be described; one author must present in person (all read on the official page, 19 Nov 2026) |
-| B | <a href="https://qce.quantum.ieee.org/" target="_blank" rel="noopener noreferrer">IEEE Quantum Week (QCE) 2027, Technical Papers</a> | call not yet published (UNVERIFIED); QCE26's technical-paper deadline was 27 Apr 2026 and its notification 6 Jul 2026; QCE 2027 is announced for 10 to 15 Oct 2027 in Raleigh, NC. use only after ISC 2027's notification on 15 Mar 2027; record the official call before relying on any date |
-| C | <a href="https://dl.acm.org/journal/tqc" target="_blank" rel="noopener noreferrer">ACM Transactions on Quantum Computing (TQC)</a> | rolling submission. use only after QCE 2027's notification; page limit and fees UNVERIFIED |
-
-B and C are sequential fallbacks: each is used only after the previous option's official notification, so the same work is never under review in two places. Paste-ready fields are in `submission/option-A/`, `option-B/` and `option-C/` (`REGISTRATION.md`).
-
-**Risks for the venue plan**
-- The ISC 2027 deadline of 21 Dec 2026 leaves about four weeks after the simulation pilot; if the pilot is not finished by mid-December, option A should be skipped rather than submitted with placeholders.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

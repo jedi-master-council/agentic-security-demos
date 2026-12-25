@@ -297,9 +297,9 @@ From the **repository root**: `make demo DEMO=09`
 
 ---
 
-## Solution Reference — ESORICS Research Package
+## Solution Reference — Research Package
 
-The `solutions/interceptbound/` directory contains the complete production-quality package published alongside the ESORICS 2026 paper. It implements the same InterceptBound design as the student scaffold but as a proper Python package with six separate modules:
+The `solutions/interceptbound/` directory contains the complete production-quality package. It implements the same InterceptBound design as the student scaffold but as a proper Python package with six separate modules:
 
 | Module | Purpose |
 |--------|---------|

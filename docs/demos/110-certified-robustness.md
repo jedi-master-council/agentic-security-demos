@@ -21,8 +21,6 @@ The fixture gives four synthetic examples with the number of smoothed evaluation
 
 E01 (184/200) has lower bound 0.8810 and radius 0.5901; E02 (78/100) has 0.7010 and radius 0.2636; E04 (126/200) scrapes through with 0.5702 and radius 0.0884. E03 (28/50) has lower bound 0.4343 and abstains. The mean gap of CP minus normal is -0.0080.
 
-Target venue (option A): **Machine Learning**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

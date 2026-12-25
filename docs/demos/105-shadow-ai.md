@@ -21,8 +21,6 @@ The fixture holds fourteen synthetic usage events with a department, tool, chann
 
 Nine of fourteen events are shadow (0.643) and five of those nine handle sensitive data (0.556). The gate blocks those five. Four shadow events on internal or public data are allowed, and every event that is not shadow passes. Legal and HR carry the most exposure, two each.
 
-Target venue (option A): **Computers & Security**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

@@ -5,8 +5,8 @@ Synced exploratory offline packs from the per-demo paper repos into this teachin
 | Umbrella path | Source tip | What landed |
 |---------------|------------|-------------|
 | `demo-004-authoritybound/intel/2026-09-20/` | associated research project (`1e2f6ff`) | AgentDojo banking + Nemotron offline RESULTS, manifests, summarise script |
-| `demo-007-triagetrap/intel/2026-09-20/` | `demo-7-…raid` `9af5f9d` | EMBER slim CPU baseline metrics + SEPARATION + runner script |
-| `demo-011-degenerate-reporting/intel/2026-09-20/` | `demo-11-…raid` `paperloop/autofix` | quality-without-R1 receipts, P3 comparison, R1 blocker, boundary metrics |
+| `demo-007-triagetrap/intel/2026-09-20/` | `demo-7-…` `9af5f9d` | EMBER slim CPU baseline metrics + SEPARATION + runner script |
+| `demo-011-degenerate-reporting/intel/2026-09-20/` | `demo-11-…` `paperloop/autofix` | quality-without-R1 receipts, P3 comparison, R1 blocker, boundary metrics |
 
 **Not synced (by design):** multi-GB Hub shards, full AgentDojo JSON trees, OpenRouter live trials, demo-7 `s21_live_*` contamination.
 

@@ -1,6 +1,5 @@
 # DATA_PACK — associated research project
 
-**Venue:** under submission  
 **Core claim:** Evaluation protocol for tool reference monitors: six diagnostics that explain when a reported ASR=0 is harness-decidable rather than defence-earned (AgentDojo + own harness).  
 **Gap:** Already uses AgentDojo; can add Nemotron IPI + agentic PI boundary pairs for detector/monitor ablations without OpenRouter spend.  
 **Generated:** 2026-09-20 10:30 CEST (Europe/Skopje)  

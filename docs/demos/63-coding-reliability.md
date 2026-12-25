@@ -12,8 +12,6 @@
 
 Two language models of different families code the same institutional AI policies on four dimensions. Agreement is computed per dimension with Krippendorff's alpha, which corrects for agreement expected by chance. Re-coding policies whose text did not change between two archive waves shows whether a model is stable.
 
-Target venue (option A): **Science and Engineering Ethics** (rolling journal). The sequential fallbacks are recorded in the venue plan.
-
 ## Safety Notice
 
 ⚠️ **Teaching demonstration only.**
@@ -36,7 +34,7 @@ Make model B agree with model A on `assessment_rules` for u2 and u3. How far doe
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ---
 

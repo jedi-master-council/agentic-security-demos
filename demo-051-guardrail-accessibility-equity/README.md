@@ -10,7 +10,7 @@
 - Explain why per-variant thresholds are an audit instrument, not a deployable policy
 - Distinguish teaching demonstrations from validated research benchmarks
 
-**Status (26 November 2026):** the research study behind this demo is in progress or under peer review; the demo was created on 6 November 2026. The repository holds offline audit functions,
+The demo was created on 6 November 2026. The repository holds offline audit functions,
 synthetic placeholder scores and tests. It holds no results; every empirical statement in a future
 paper is [RESULT PENDING] until a committed analysis script derives it.
 
@@ -103,10 +103,6 @@ python3 -m pytest tests/ -v
   tests mitigations against a detection floor.
 - Demo 18 (cross-lingual gap) studies language transfer; demo 51 holds the language fixed and
   varies accessibility-related surface style.
-
-## Venue plan
-
-See this demo's row in the [Venue Map](../docs/venues.md).
 
 ## Reproducibility Metadata
 

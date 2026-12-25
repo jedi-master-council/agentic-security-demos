@@ -22,4 +22,4 @@ python3 tools/figures/docs.py                   # refresh the generated README a
 
 ## What the figures deliberately leave out
 
-The demos are simplified from research that is in progress or under peer review. The procedure figures name stages, not corpora, models, thresholds or results, and every number in a worked-example figure comes from the synthetic teaching fixture.
+The demos are simplified from research. The procedure figures name stages, not corpora, models, thresholds or results, and every number in a worked-example figure comes from the synthetic teaching fixture.

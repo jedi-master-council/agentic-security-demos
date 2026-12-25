@@ -13,7 +13,7 @@
 - Explain what a conformal risk gate is (execute an action only when its risk score is below a calibrated threshold)
 - Calibrate a threshold on one episode set to meet a nominal risk budget (alpha 0.30)
 - Show the guarantee holds on same-distribution episodes but breaks under benchmark shift
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

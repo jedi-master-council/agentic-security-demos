@@ -52,5 +52,4 @@ Full step-by-step: [Execution Instructions](https://github.com/jedi-master-counc
 Demo 31 covers the declaration gap (declared versus exercised authority in MCP
 registry integrations). Demo 48 covers scope creep (requested versus used OAuth
 scopes). They share lineage — demo 48 is the spin-out of demo 31's original
-registered but unevaluated plan — but measure different quantities and target
-different venues (FAccT 2027 for demo 31; ACM TOPS for demo 48).
+registered but unevaluated plan — but measure different quantities.

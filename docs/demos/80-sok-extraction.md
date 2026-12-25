@@ -12,8 +12,6 @@
 
 A systematisation of knowledge rests on an extraction protocol: two coders independently record the same fields for every included paper. Chance-corrected agreement (Cohen's kappa) decides whether a field is reliable enough to map; items on which the coders disagree are adjudicated before they enter the systematic map.
 
-Target venue (option A): **ACM Computing Surveys**. The sequential fallbacks are recorded in the venue plan.
-
 ## Safety Notice
 
 ⚠️ **Teaching demonstration only.**
@@ -36,7 +34,7 @@ Resolve the disagreement on `p02` in favour of coder A. Does the adaptive-attack
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ---
 

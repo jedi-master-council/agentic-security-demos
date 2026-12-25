@@ -16,8 +16,6 @@ Each of the 12 synthetic reports carries observable evidence: a provenance chain
 
 `student/testimony.py` compares five policies. Naive acceptance defers to all 12 reports and is wrong six times. Source reputation rejects two corrupted reports but still defers to four. Provenance checking cuts false deference to two at the cost of two false cautions. Vigilance reaches one false deference and three false cautions. Auditing the independence of corroboration removes every false deference in this fixture, but rejects three justified reports. The lesson is not that one policy wins everywhere: reputation is not entitlement, and each check buys safety with a different cost.
 
-Target venue (option A): **Minds and Machines**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**
@@ -42,7 +40,7 @@ The audited policy removes every false deference in this fixture, but it is give
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress. The full study uses frozen run artifacts from agent frameworks, testimonial corruption profiles across frameworks and models, and a visibility limit for outcome-level evidence. Its data, exact protocol, thresholds and results will be linked here once the paper is published open access. Nothing on this page describes a publication, a venue result or a measured effect size.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. The full study uses frozen run artifacts from agent frameworks, testimonial corruption profiles across frameworks and models, and a visibility limit for outcome-level evidence. Its data, exact protocol, thresholds and results will be linked here once the paper is published open access. Nothing on this page describes a publication, a venue result or a measured effect size.
 
 ---
 

@@ -21,8 +21,6 @@ The fixture defines seven synthetic UTXO categories with output counts, BTC valu
 
 p2pk holds 20 of 450 outputs (0.0444) and 1200 of 4200 BTC (0.2857), a risk ratio of 6.4286. Full-break weighted exposure is 1875.0 BTC (0.4464). The four scenarios range from 0 to 1875.0 BTC exposed as `break_share` rises from 0 to 1.
 
-Target venue (option A): **Journal of Financial Stability**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

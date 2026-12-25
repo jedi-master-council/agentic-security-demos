@@ -7,7 +7,7 @@
 - Explain the CI trigger-injection wiring: public trigger plus write permission without required review is vulnerable
 - Scan 8 synthetic repos and confirm exactly 3 are vulnerable (`r1`–`r3`)
 - Show how each guard (private trigger, read-only permission, required review) blocks one vector
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

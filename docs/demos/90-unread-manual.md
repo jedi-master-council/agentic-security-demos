@@ -15,8 +15,6 @@ Repository owners write guidance for coding agents — README, CONTRIBUTING, `AG
 
 The fixture holds 12 synthetic runs. `student/acquisition.py` prints the per-class exposure and acquisition rates, the number of runs that edited before reading any prose guidance, the naive comparison, and the within-task comparison. Every number belongs to the toy fixture.
 
-Target venue (option A): **Empirical Software Engineering (EMSE)**, rolling submission. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**
@@ -41,7 +39,7 @@ Make run `r06` open `README.md` before editing and resolve the task. What happen
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress. The full study measures exposure and acquisition across public trajectory corpora, holds the task fixed with task effects and trajectory-length controls, and compares guidance policies on the same tasks. Its data, exact protocol, thresholds and results will be linked here once the paper is published open access. Nothing on this page describes a publication, a venue result or a measured effect size.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. The full study measures exposure and acquisition across public trajectory corpora, holds the task fixed with task effects and trajectory-length controls, and compares guidance policies on the same tasks. Its data, exact protocol, thresholds and results will be linked here once the paper is published open access. Nothing on this page describes a publication, a venue result or a measured effect size.
 
 ---
 

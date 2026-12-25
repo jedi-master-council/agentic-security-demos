@@ -1,6 +1,6 @@
 ---
 name: Feature Request / New Experiment Proposal
-about: Propose a new experiment, venue, or research capability
+about: Propose a new experiment or research capability
 title: "[FEAT] "
 labels: enhancement, needs-triage
 assignees: ''
@@ -9,12 +9,6 @@ assignees: ''
 ## 💡 Proposal Summary
 Clear description of the proposed feature or new experiment.
 
-## 🎯 Target Venue (if applicable)
-- **Venue**: [e.g., S&P 2027, CCS 2027, ICML 2027]
-- **Submission Deadline**: [YYYY-MM-DD]
-- **Page Limit**: [e.g., 10 pages + references]
-- **Artifact Evaluation**: [Yes/No]
-
 ## 🔬 Research Contribution
 What novel security property or mechanism does this address?
 
@@ -22,7 +16,7 @@ What novel security property or mechanism does this address?
 - [ ] New experiment/module with full pipeline
 - [ ] Frozen evidence package (Zenodo)
 - [ ] Statistical analysis plan (pre-registered)
-- [ ] Venue-aligned documentation
+- [ ] Documentation
 - [ ] Test suite (≥90% coverage)
 - [ ] Reproduction scripts
 
@@ -44,7 +38,6 @@ What novel security property or mechanism does this address?
 
 ## ✅ Checklist
 - [ ] Aligns with agentic AI security scope
-- [ ] Venue target is top-tier (CCS, S&P, NeurIPS, etc.)
 - [ ] Feasible within resource constraints
 - [ ] Willing to lead implementation
 - [ ] Evidence package commitment

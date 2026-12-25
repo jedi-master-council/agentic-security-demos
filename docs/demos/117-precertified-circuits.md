@@ -13,8 +13,6 @@
 
 Each synthetic candidate compilation carries a certified error bound and a realised error. A selector that always picks the lowest bounds gets tighter certificates, but coverage — the share of picks whose realised error is within bound — is the quantity that tells you whether the certificate meant anything. Optimising the bound can quietly change which failures you are exposed to.
 
-Target venue (option A): **NQCC SparQ**, 31 December 2026. Options B and C are open, sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

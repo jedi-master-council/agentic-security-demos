@@ -61,7 +61,7 @@ test_lagrange.py
 solutions/
 instructor/
 *.instructor.md
-# Conference submission packages stay in the private demo repositories (double-blind review)
+# Local working folders
 /*/submission/
 
 # Environment variants, IBM Quantum / Qiskit account files, grant proposals and drafts

@@ -1,12 +1,12 @@
 # SEPARATION — demo-7 vs demo-011
 
 **Reinforced:** 2026-09-20 10:28 CEST (Europe/Skopje)  
-**Repo (Mac target):** `~/Projects/demo-7-agentic-malware-triage-raid`  
+**Repo (Mac target):** `~/Projects/demo-7-agentic-malware-triage`  
 **machineId (Mac):** `d32ab1e5-844e-4be9-bbe6-8278028917b7`
 
 ## Hard boundary
 
-| This demo (demo-7 RAID malware triage) | Must NOT enter this repo |
+| This demo (demo-7 malware triage) | Must NOT enter this repo |
 |----------------------------------------|---------------------------|
 | EMBER-class PE features (`cw1521/ember2018-malware`) | demo-011 IPI / reporting corpora |
 | Optional family taxonomy (`Jordan123234/malware-families-catalog`) | `nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1` |
@@ -15,7 +15,7 @@
 
 ## Why
 
-Demo-7 claims agentic **malware triage**. Demo-11 claims **degenerate reporting** under IPI defence evaluation. Mixing IPI/reporting datasets into demo-7 would collapse venue SEPARATION and invite double-counting of empirics.
+Demo-7 claims agentic **malware triage**. Demo-11 claims **degenerate reporting** under IPI defence evaluation. Mixing IPI/reporting datasets into demo-7 would collapse SEPARATION and invite double-counting of empirics.
 
 ## Checklist for every data pull
 

@@ -21,8 +21,6 @@ The fixture defines six synthetic chains with values, seven bridges, a 0.5 per-h
 
 C1 reaches 1887.50 (0.6089) and C2 reaches 1781.25 (0.5746); all other chains stay below the 1550.0 threshold. The only cut edge is C5-C6 and the only articulation chain is C5. After removing C5-C6, the core {C1, C2, C3, C4, C5} holds 2850.0 of 3100.0 (0.9194) as shared exposure, leaving C6 as the single-homed chain.
 
-Target venue (option A): **Journal of Information Security and Applications**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

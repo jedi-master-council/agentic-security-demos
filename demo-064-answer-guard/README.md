@@ -64,7 +64,7 @@ A study assistant should guide a learner without giving the answer away. An answ
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ## Exercise
 

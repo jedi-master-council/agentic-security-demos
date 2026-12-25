@@ -12,8 +12,6 @@
 
 A tool server's manifest description is the only text a client or a model sees before connecting, and its transport metadata is the only signal of whether it expects credentials. A census scans both, and the server names, at two dated snapshots of a registry.
 
-Target venue (option A): **ACM CCS 2027, Cycle 1**. The sequential fallbacks are recorded in the venue plan.
-
 ## Safety Notice
 
 ⚠️ **Teaching demonstration only.**
@@ -36,7 +34,7 @@ Add a server named `pdf-reader2` at t2. Is it confusable? Should edit distance a
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ---
 

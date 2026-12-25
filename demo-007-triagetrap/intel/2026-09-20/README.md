@@ -1,6 +1,6 @@
 # Intel pack — demo-007 (2026-09-20)
 
-**Source repo:** `demo-7-agentic-malware-triage-raid` @ `intel/ember-baseline` (`9af5f9d`)  
+**Source repo:** `demo-7-agentic-malware-triage` @ `intel/ember-baseline` (`9af5f9d`)  
 **Claim level:** exploratory external CPU baseline — **not** confirmatory paper empirics.
 
 ## SEPARATION

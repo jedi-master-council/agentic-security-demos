@@ -21,8 +21,6 @@ The fixture holds ten synthetic entries from four traditions: myth, automaton, d
 
 On the fixture eight entries attribute agency and four claim reciprocity, a gap of 0.400. Myth entries attribute agency in every case but claim reciprocity in one of four; automaton entries do the same in one entry. Companion entries claim both in two of three, because C02 is a disclaimer entry that codes neither.
 
-Target venue (option A): **Minds and Machines**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

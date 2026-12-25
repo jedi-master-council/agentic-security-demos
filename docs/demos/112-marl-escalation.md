@@ -21,8 +21,6 @@ The fixture defines a two-player payoff matrix, learning rate, exploration rate,
 
 The baseline ends with greedy policy aggressive/aggressive and a tail escalation rate of 0.948 (overall 0.926). With the penalty of 3, both learners choose safe and the tail rate falls to 0.054, the residual coming from the 10% random exploration. The tail reduction is 0.894.
 
-Target venue (option A): **Machine Learning**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

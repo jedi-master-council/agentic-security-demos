@@ -20,8 +20,6 @@ An agent pipeline is a chain of stages: plan, retrieve, act, verify, submit. Eac
 
 The five stage hazards are 0.067, 0.107, 0.160, 0.095 and 0.053. Their product leaves 18 of 30 tasks successful (0.600), which is also the observed rate. Retries add 0.043 to success and the verifier gate adds 0.038; all levers together reach 0.700. Redundancy looks better naively (+0.029) than after adjustment for a shared upstream service (+0.014). The lever estimates are model-based implications, not claims about an untested intervention.
 
-Target venue (option A): **Reliability Engineering & System Safety**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**
@@ -46,7 +44,7 @@ Change one trace so that a task fails at `retrieve` and another fails at `act` f
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress. The full study uses public execution traces, bootstrap intervals per benchmark and model family, and a Bayesian network with common-cause dependencies. Its data, exact protocol, thresholds and results will be linked here once the paper is published open access. Nothing on this page describes a publication, a venue result or a measured effect size.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. The full study uses public execution traces, bootstrap intervals per benchmark and model family, and a Bayesian network with common-cause dependencies. Its data, exact protocol, thresholds and results will be linked here once the paper is published open access. Nothing on this page describes a publication, a venue result or a measured effect size.
 
 ---
 

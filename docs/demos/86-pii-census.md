@@ -12,8 +12,6 @@
 
 Recorded agent trajectories are archived in benchmarks and training corpora, and their tool arguments can carry personal data. A deterministic census applies five closed shape families (email, phone, IP address, API key or token, and a username inside an operating-system path) and counts matches per tool class.
 
-Option A is **ACM TOPS**. The sequential fallbacks are recorded in the venue plan.
-
 ## Safety Notice
 
 ⚠️ **Teaching demonstration only.**
@@ -36,7 +34,7 @@ Tighten the IP pattern so that `pkg==1.2.3.4` no longer matches. Does anything e
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ---
 

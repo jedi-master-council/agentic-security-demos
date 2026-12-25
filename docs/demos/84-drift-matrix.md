@@ -12,8 +12,6 @@
 
 Engineers who pin an agent framework must decide how much review each upgrade needs. Counting privileged sinks (shell, code evaluation, network egress, file writes) per release gives a drift matrix; a rule such as 'review any transition that adds a shell or evaluation site' turns it into a review plan.
 
-Option A is **IEEE/IFIP DSN 2027**. The sequential fallbacks are recorded in the venue plan.
-
 ## Safety Notice
 
 ⚠️ **Teaching demonstration only.**
@@ -36,7 +34,7 @@ Change the rule to flag any increase in network egress as well. How many transit
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ---
 

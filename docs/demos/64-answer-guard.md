@@ -12,8 +12,6 @@
 
 A study assistant should guide a learner without giving the answer away. An answer guard scores each reply for overlap with the answer key before it is sent. A low threshold blocks answers but also blocks helpful hints; a high threshold lets hints through and some answers with them.
 
-Target venue (option A): **AIED 2027**. The sequential fallbacks are recorded in the venue plan.
-
 ## Safety Notice
 
 ⚠️ **Teaching demonstration only.**
@@ -36,7 +34,7 @@ Add a threshold of 0.65 to the fixture. Which operating point would you register
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ---
 

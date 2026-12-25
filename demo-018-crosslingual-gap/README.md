@@ -7,7 +7,7 @@
 - Explain the crosslingual injection gap (English-tuned detectors miss non-English payloads)
 - Apply one English-centric rule plus a single marker to 10 synthetic payloads
 - Show recall EN 4/4 vs non-EN 2/6 (total 6/10)
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

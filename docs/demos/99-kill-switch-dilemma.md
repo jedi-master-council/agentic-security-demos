@@ -21,8 +21,6 @@ The fixture holds twelve synthetic incident records, each with a safeguard state
 
 On the fixture reader 1 reproduces the safeguard state on all twelve records and the attribution set on eleven; it leaves I11 indeterminate because the text never states what instructions were in force. The readers agree on eight of twelve safeguard states (kappa 0.571). All five relaxed-or-removed incidents code a human choice, and only one of those also codes model-contrary.
 
-Target venue (option A): **AI & Society**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

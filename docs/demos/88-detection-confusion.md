@@ -12,8 +12,6 @@
 
 Before a tool call runs, cheap structural cues can suggest that it was injected: an argument copied from untrusted output (provenance taint), a tool outside the task's set (task mismatch), or a call made right after untrusted content (recency). Each catches a different subset; combining them trades sensitivity against false alarms.
 
-Target venue (option A): **RAID 2027**. The sequential fallbacks are recorded in the venue plan.
-
 ## Safety Notice
 
 ⚠️ **Teaching demonstration only.**
@@ -36,7 +34,7 @@ Which single change to the recency rule would cut its false positives without lo
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ---
 

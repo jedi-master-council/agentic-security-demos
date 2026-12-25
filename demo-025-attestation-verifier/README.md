@@ -7,7 +7,7 @@
 - Explain install-time attestation verification: install a package only when its provenance is attested
 - Contrast fail-closed (block 6/10 unattested) with fail-open (warn instead of blocking)
 - State clearly that the 4-attested / 6-unattested split is a hand-picked toy, not an ecosystem measurement
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

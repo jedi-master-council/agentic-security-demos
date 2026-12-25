@@ -12,8 +12,6 @@
 
 Agents now write analyses as well as answers. An answer can be right for the wrong reason, or wrong while looking precise. Before anyone reads the report, a machine can establish three things: whether the steps re-run in a clean copy, whether every number in the report traces to an output of those steps, and whether the final answer matches a reference written beforehand.
 
-Target venue (option A): **ICML 2027**. The sequential fallbacks are recorded in the venue plan.
-
 ## Safety Notice
 
 ⚠️ **Teaching demonstration only.**
@@ -36,7 +34,7 @@ Change `r4` so that it computes the ratio it reports. Which reading does it move
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ---
 

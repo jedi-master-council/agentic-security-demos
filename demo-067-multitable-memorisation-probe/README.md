@@ -67,19 +67,6 @@ The study's data, exact protocol, thresholds and results are not part of this te
 
 <!-- END generated: how-it-works -->
 
-## Venues
-
-| Option | Venue | Dates and rules |
-|---|---|---|
-| A | <a href="https://www.jair.org/" target="_blank" rel="noopener noreferrer">Journal of Artificial Intelligence Research (JAIR)</a> | rolling submission; no APC; Web of Science SCIE, JIF ~4. Chosen 11 Dec 2026 after the PoPETs 2027 Issue 3 quick reject (10 Dec) |
-| B | <a href="https://link.springer.com/journal/10994" target="_blank" rel="noopener noreferrer">Machine Learning (Springer)</a> | rolling submission; Springer hybrid, Jisc deal. use only after JAIR's decision |
-| C | <a href="https://www.sciencedirect.com/journal/information-processing-and-management" target="_blank" rel="noopener noreferrer">Information Processing &amp; Management (Elsevier)</a> | rolling submission; Elsevier hybrid, Jisc deal. use only after Machine Learning's decision |
-
-B and C are sequential fallbacks: each is used only after the previous option's official notification, so the same work is never under review in two places. Paste-ready fields are in `submission/option-A/`, `option-B/` and `option-C/` (`REGISTRATION.md`).
-
-**Risks for the venue plan**
-- JAIR has no submission deadline, so the risk is drift rather than a missed date; the WoS rule is satisfied (SCIE). TMLR was dropped because no Web of Science listing was found.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

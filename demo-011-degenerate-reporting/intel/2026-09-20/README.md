@@ -1,6 +1,6 @@
 # Intel pack — demo-011 (2026-09-20)
 
-**Source repo:** `demo-11-degenerate-reporting-raid` @ `paperloop/autofix`  
+**Source repo:** `demo-11-degenerate-reporting` @ `paperloop/autofix`  
 **Claim level:** exploratory P3 / quality-without-R1 path. **Confirmatory R1 parked** (OpenRouter exhausted).
 
 ## Contents

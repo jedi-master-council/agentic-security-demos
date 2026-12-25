@@ -1,6 +1,5 @@
-# DATA_PACK — `demo-11-degenerate-reporting-raid`
+# DATA_PACK — `demo-11-degenerate-reporting`
 
-**Venue:** RAID 2027  
 **Core claim:** Degenerate reporting in IPI defence evaluation: ASR alone is attained by do-nothing policies; evaluations must report the complementary half.  
 **Gap:** R1 confirmatory adaptive loop paused (OpenRouter free tier exhausted). Boundary detector + P3 exploratory pilots already done — paper can advance WITHOUT confirmatory R1.  
 **Generated:** 2026-09-20 10:30 CEST (Europe/Skopje)  

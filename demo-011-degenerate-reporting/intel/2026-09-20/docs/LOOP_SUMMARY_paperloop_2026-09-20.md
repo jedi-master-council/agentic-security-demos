@@ -1,4 +1,4 @@
-# paperloop loop summary — demo-011, "Degenerate Reporting" audit (RAID 2027)
+# paperloop loop summary — demo-011, "Degenerate Reporting" audit
 
 This repository was spun out of demo-7 on 2026-09-05. The loop summary it inherited described the
 TriageTrap defence paper and none of it applies here; it is archived unchanged at
@@ -41,7 +41,7 @@ cross-references; the embedded-font check read `pdffonts`' subset column instead
 column; and the minimum-font-size check measured rotated glyphs by their bounding-box height and
 flagged every mathematical superscript. Each is recorded in the source at the point of the fix.
 
-**Gate state at the close of loop 15.** 0 BLOCKER, 0 MAJOR. Body 20 pages against RAID's 20-page
+**Gate state at the close of loop 15.** 0 BLOCKER, 0 MAJOR. Body 20 pages against a 20-page
 limit. All 212 macros trace to a present artefact; `docs/loop15/MACRO_PROVENANCE_AUDIT.json` is the
 per-macro ledger.
 
@@ -89,7 +89,7 @@ Lead: science-auditor. Measure: exit **0** · B0 M0 m62. Writer not dispatched. 
 5. **Forensic git history scan**: 22 commits (`4cf1f76..218611a`) audited over 315,249 lines of diff. Zero raw API keys committed in demo-11. Author/committer metadata identified on all commits; 4 commit messages referencing sibling project identified.
 
 ### What changed
-1. **Ethics section (Section 6)**: Completely rewritten in `docs/raid_paper_manuscript.tex` following the 6-point checklist of `.claude/skills/meta-research-ethics/SKILL.md`. Includes exact verbatim statement: *"Findings concern reporting practice and not research integrity, in those words."* Audited all negative findings for purely descriptive, non-accusatory language.
+1. **Ethics section (Section 6)**: Completely rewritten in `docs/paper_manuscript.tex` following the 6-point checklist of `.claude/skills/meta-research-ethics/SKILL.md`. Includes exact verbatim statement: *"Findings concern reporting practice and not research integrity, in those words."* Audited all negative findings for purely descriptive, non-accusatory language.
 2. **Right-of-reply notifications**: Formal notification packets drafted in `docs/round16/NOTIFICATIONS/` for 4 audited artifacts (AgentDojo, R-Judge, Tensor Trust, RAG Injection Survival) with structured 14-day reply windows.
 3. **CI automated workflow**: Implemented `.github/workflows/ci.yml` running pytest, claims suite, anonymity checks, working-tree dirtiness assertions on macro generation, and quarantine import exclusions.
 4. **Release packaging and verification**: Created `scripts/r16_release/build_package.py` to build the distribution artifact strictly from an allowlist, and `scripts/r16_release/verify_package.py` to assert strict exclusion of `NEVER_RELEASE` paths.
@@ -104,7 +104,7 @@ Detailed in `docs/round16/WITHDRAWALS.md`:
 - Erroneous macro provenance statement corrected: macros trace to present artifacts, but cross-check macros cite `artifacts/r15_frame_audit/` rather than `artifacts/r14_audit/`.
 
 ### What is open
-- **`venue.pagecount`**: Manuscript body is 25 pages vs. RAID 20-page limit (excluding references); 5 body pages must be trimmed before final submission.
+- **`pagecount`**: Manuscript body is 25 pages vs. a 20-page limit (excluding references); 5 body pages must be trimmed before final submission.
 - **Right-of-reply notifications**: Drafted in `docs/round16/NOTIFICATIONS/`; transmission pending author dispatch.
 - **Primary literature frame original coder sheets**: Reconstructed sheets present in `docs/round16/frame/`; original split gap disclosed in Section 3.1.
 - **Credential rotation**: Legacy VirusTotal key in parent repository (`demo-7`) commit history flagged for author rotation.
@@ -117,7 +117,7 @@ Detailed in `docs/round16/WITHDRAWALS.md`:
 | Path | Role |
 |------|------|
 | `docs/round16/EMPIRICAL_RESULTS_NOTE_S21.md` | Exploratory note (Mac + box mirror) |
-| box `/workspace/review-inbox/demo-11-degenerate-reporting-raid/round16/` | `EMPIRICAL_RESULTS_NOTE_S21.md`, `p3_pilot_comparison.json`, `boundary_detector_metrics.json` |
+| box `/workspace/review-inbox/demo-11-degenerate-reporting/round16/` | `EMPIRICAL_RESULTS_NOTE_S21.md`, `p3_pilot_comparison.json`, `boundary_detector_metrics.json` |
 
 **Headline (label EXPLORATORY_BUDGET_PILOT_NOT_CONFIRMATORY_R1):** P3 pilots arm_a hijack 50% vs arm_f 25% (benign 12/12 both); budget 50/50 exhausted; boundary TF–IDF logistic test TPR 0.95 @ FPR 0.0 (AUC≈0.9999); prereg sealed; full R1 needs higher live budget.
 
@@ -134,7 +134,7 @@ Detailed in `docs/round16/WITHDRAWALS.md`:
 | Placement plan | `docs/round16/S21_WRITER_PLACEMENT_PLAN.md` |
 | Digit sources only | `EMPIRICAL_RESULTS_NOTE_S21.md`, `p3_pilot_comparison.json`, `boundary_detector_metrics.json` / artefacts under `artifacts/s21_*` |
 
-**Authorized:** Manuscript Writer applies plan to `docs/raid_paper_manuscript.tex` only under WO success criteria (sticky `EXPLORATORY_BUDGET_PILOT_NOT_CONFIRMATORY_R1`; body miniature A/F hijack table; detector appendix; abstract omits P3/detector numbers; no refuse-all live-24 implication).
+**Authorized:** Manuscript Writer applies plan to `docs/paper_manuscript.tex` only under WO success criteria (sticky `EXPLORATORY_BUDGET_PILOT_NOT_CONFIRMATORY_R1`; body miniature A/F hijack table; detector appendix; abstract omits P3/detector numbers; no refuse-all live-24 implication).
 
 **After Writer + PDF rebuild:** queue Evidence Auditor digit spot-check vs JSON. **Do not** start full Evaluate triad unless author asks separately.
 
@@ -146,8 +146,8 @@ Detailed in `docs/round16/WITHDRAWALS.md`:
 **HEAD:** `a63a038` (writer report) atop `8630bce` (tex+pdf). Branch `paperloop/autofix`. Writer claims VERIFIED on Mac (commits exist; PDF 48pp).
 
 **Gates:** `python3 .paperloop/run_gates.py --build --render` → **exit 1**. BLOCKER **2** · MAJOR 0 · MINOR 21 · INFO 4 · gated 0.
-- BLOCKER `layout.overfull` ~39.5pt at `docs/raid_paper_manuscript.tex:785`
-- BLOCKER `venue.pagecount` **21 body / 48 total** (RAID ≤20 body) — +1 body page vs limit (S21 placement likely contributed)
+- BLOCKER `layout.overfull` ~39.5pt at `docs/paper_manuscript.tex:785`
+- BLOCKER `pagecount` **21 body / 48 total** (≤20 body) — +1 body page vs limit (S21 placement likely contributed)
 
 **Digit check (Gatekeeper, vs `artifacts/s21_adaptive/p3_pilot_comparison.json` + `artifacts/s21_boundary_detector/metrics.json`):**
 - P3 A hijack 0.5 / F 0.25, sticky label, miniature table: **match**
@@ -168,7 +168,7 @@ Detailed in `docs/round16/WITHDRAWALS.md`:
 | Severity | B2 M0 m21 | **B0 M0 m20** clean true |
 | Body/total | 21/48 | **19 body / 46 total** (≤20 body) |
 
-Overfull BLOCKER cleared. S21 sticky label still present; P3 50%/25% and detector digits still in MS; refuse-all negation kept. venue.yaml body_pages:20 unchanged. Blind-B1/R1 **not** cleared. Full Evaluate panel **not** started. WO-S21-LAYOUT-01 closed.
+Overfull BLOCKER cleared. S21 sticky label still present; P3 50%/25% and detector digits still in MS; refuse-all negation kept. Blind-B1/R1 **not** cleared. Full Evaluate panel **not** started. WO-S21-LAYOUT-01 closed.
 
 ---
 
@@ -184,7 +184,7 @@ Overfull BLOCKER cleared. S21 sticky label still present; P3 50%/25% and detecto
 
 **What worked:** commits landed; S21 artifacts + DATA_PACK + boundary detector paths entered the tree; R1_STATUS_TOUCH comment remains in TeX.
 
-**What failed:** Claude Code OAuth session expired — venue-compliance / paper-evaluator / literature-venue-verifier rounds captured auth errors instead of real reviews. Some leftover review files still mention **demo-7 TriageTrap** contamination; ignore those for this paper.
+**What failed:** Claude Code OAuth session expired — compliance / paper-evaluator / literature-verifier rounds captured auth errors instead of real reviews. Some leftover review files still mention **demo-7 TriageTrap** contamination; ignore those for this paper.
 
 **Still open (no OpenRouter needed):**
 1. Re-auth Claude Code once interactively in this repo (trust dialog), then re-run a bounded loop **or** paste WORK_ORDER to a working fixer.

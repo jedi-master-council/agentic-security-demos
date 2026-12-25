@@ -13,7 +13,7 @@
 - Explain what a derived coverage cue is (a static-analysis pointer, triage ranking, or owners file telling an assessor where to look)
 - Show how a shared wrong input makes two assessors fail *together*, so their agreement stays high while both are wrong
 - Implement a miniature agreement gate and read its pass/fail table sceptically
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

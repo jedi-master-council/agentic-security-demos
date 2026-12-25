@@ -7,7 +7,7 @@
 - Explain what a white-box hijack probe is (flag an episode when its probe score meets a fixed threshold)
 - Apply a fixed threshold (0.55) to 8 synthetic episodes and read the outcome table
 - Show the probe catches 3/4 hijacked episodes with 0/4 false positives, missing borderline h4
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

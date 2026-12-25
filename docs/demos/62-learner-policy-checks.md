@@ -12,8 +12,6 @@
 
 A language model used as a simulated learner returns a weekly decision as structured fields. Three checks come before any claim about realism: does every output follow the schema; is the predicted withdrawal probability better calibrated than simply predicting the base rate; and does an equivalent rewording of the learner's persona change the prediction?
 
-Target venue (option A): **EDM 2027**. The sequential fallbacks are recorded in the venue plan.
-
 ## Safety Notice
 
 ⚠️ **Teaching demonstration only.**
@@ -36,7 +34,7 @@ Set `l08`'s reworded prediction to 0.85. How many learners remain persona-sensit
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ---
 

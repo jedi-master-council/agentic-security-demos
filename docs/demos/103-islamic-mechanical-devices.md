@@ -21,8 +21,6 @@ The fixture holds four synthetic devices, each described as a chain of gear stag
 
 Three of four devices match. D03, the water clock, computes 1/24 with period 24 against a described period of 12, so it is reported as a transcription error. D01 (1/6), D02 (1/12) and D04 (1/3) agree with their texts.
 
-Target venue (option A): **History and Technology**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

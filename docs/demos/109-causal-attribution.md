@@ -21,8 +21,6 @@ The fixture describes a synthetic breach with four candidate causes. The breach 
 
 `weak_credential` receives 2/3 and `misconfig` and `unpatched` 1/6 each; `muted_alert` is a null player with 0. First-cause blame gives `misconfig` everything. The L1 distance is 5/3 = 1.6667.
 
-Target venue (option A): **Journal of Cybersecurity**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

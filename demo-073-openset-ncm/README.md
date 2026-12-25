@@ -7,7 +7,6 @@
 - Explain the measurement question of this teaching demonstration
 - Run the offline procedure on the labelled synthetic fixture
 - Distinguish the teaching output from a confirmatory research result
-- Name the target venue and why the topic is scoped to that venue
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works
@@ -44,9 +43,6 @@ Running `student/run_ncm.py` prints one row per case and writes
 `results/ncm.json`. Every number produced here belongs to the
 toy fixture; it is not evidence about a live system or an external corpus.
 
-Target venue (option A): **Pattern Recognition**. Options B and C are
-sequential fallbacks and are recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**
@@ -66,7 +62,7 @@ sequential fallbacks and are recorded in `venue.yaml`.
 
 ## Research Connection
 
-This demo illustrates the measurement question of a pending study aimed at
-Pattern Recognition. That study has collected no confirmatory data; every
+This demo illustrates the measurement question of a separate study.
+That study has collected no confirmatory data; every
 quantity there is `[RESULT PENDING]`. Nothing here describes a publication,
 a venue result, or a measured effect size.

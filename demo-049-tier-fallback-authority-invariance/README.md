@@ -10,7 +10,7 @@
 - Read a fail-closed reference monitor that re-validates pending steps after a switch
 - Distinguish teaching demonstrations from validated research benchmarks
 
-**Status (26 November 2026):** the research study behind this demo is in progress or under peer review; the demo was created on 6 November 2026. The repository holds an offline checker, synthetic
+The demo was created on 6 November 2026. The repository holds an offline checker, synthetic
 fixtures and tests. It holds no results; every empirical statement in a future paper is
 [RESULT PENDING] until a committed analysis script derives it.
 
@@ -105,10 +105,6 @@ real student or staff data.
 - Demo 24 (delegation checks) analyses authorisation between agents, not between model tiers.
 - Demo 50 (budget-bounded delegation) treats cost as an authority dimension; demo 49 treats cost
   pressure as the cause of a tier change.
-
-## Venue plan
-
-See this demo's row in the [Venue Map](../docs/venues.md).
 
 ## Reproducibility Metadata
 

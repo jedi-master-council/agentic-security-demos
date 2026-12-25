@@ -20,8 +20,6 @@ The fixture holds twelve synthetic episodes of organised destruction, each with 
 
 At 1945 the three pre-war episodes (mean 15.0) sit against nine later ones (mean 34.67), a difference of 19.67 with exact p = 0.0045. None of 1991, 2012 or 2022 is significant. The state-or-network share is 10/12 overall: 3/3 before 1945 and 7/9 after it.
 
-Target venue (option A): **Futures**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

@@ -21,8 +21,6 @@ The fixture is a nine-node synthetic grid with node stress values, a cascade-fai
 
 High-stress nodes H1 and H2 and their four low-stress neighbours are labelled failed; a separate low-stress triangle (N1–N3) is labelled safe. The GNN scores every failed node above every safe node (AUC 1.0000). All three safe nodes have degree 2 while four failed leaves have degree 1, so degree ranks them backwards (AUC 0.1667).
 
-Target venue (option A): **Electric Power Systems Research**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

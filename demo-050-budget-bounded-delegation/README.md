@@ -10,7 +10,7 @@
 - Explain why partial grants are opt-in rather than the default
 - Distinguish teaching demonstrations from validated research benchmarks
 
-**Status (26 November 2026):** the research study behind this demo is in progress or under peer review; the demo was created on 6 November 2026. The repository holds an offline ledger,
+The demo was created on 6 November 2026. The repository holds an offline ledger,
 synthetic fixtures and tests. It holds no results; every empirical statement in a future paper is
 [RESULT PENDING] until a committed analysis script derives it.
 
@@ -104,10 +104,6 @@ Everything runs offline with the Python standard library.
   a conserved quantity that travels with delegated authority.
 - Demo 23 (fault injection) measures dependability under pipeline faults; demo 50 provides a
   control and asks what it costs.
-
-## Venue plan
-
-See this demo's row in the [Venue Map](../docs/venues.md).
 
 ## Reproducibility Metadata
 

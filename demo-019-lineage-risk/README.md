@@ -7,7 +7,7 @@
 - Explain inherited supply-chain risk (a clean child of a flagged parent is still risky)
 - Classify 8 synthetic models by own flags vs inherited risk
 - Show 6/8 risky: 1 origin, 2 introduced, 3 inherited
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

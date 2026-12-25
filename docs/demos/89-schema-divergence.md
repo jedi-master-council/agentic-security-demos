@@ -12,8 +12,6 @@
 
 Agent frameworks share tool schemas but validate arguments differently. A differential probe sends the same boundary payloads (type coercion, bounds, enum case, undeclared keywords, nullability) through two interpretations of one schema and records where they disagree.
 
-Target venue (option A): **ICSE 2028**. The sequential fallbacks are recorded in the venue plan.
-
 ## Safety Notice
 
 ⚠️ **Teaching demonstration only.**
@@ -36,7 +34,7 @@ Make the lenient validator reject undeclared keywords. Which divergences remain?
 
 ## Research Connection
 
-This demo distils, in simplified form, the procedure of a study in the author's research programme that is in progress or under peer review. All scenarios, numbers and verdicts here are synthetic and describe no publication.
+This demo distils, in simplified form, the procedure of a study in the author's research programme. All scenarios, numbers and verdicts here are synthetic and describe no publication.
 
 ---
 

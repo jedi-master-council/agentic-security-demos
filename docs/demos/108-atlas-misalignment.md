@@ -21,8 +21,6 @@ The fixture lists five deployment settings and five divergence types, with twelv
 
 9 of 25 cells are documented (0.360), 3 are claimed-only, and 13 are empty (0.520). Deception has no documented case in any setting. Consumer has three documented cells while education and security have one each.
 
-Target venue (option A): **Computers & Security**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

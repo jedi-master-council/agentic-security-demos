@@ -7,7 +7,7 @@
 - Explain sandbox isolation as an escape-rate ladder over 8 probes and 3 configs
 - Show that no sandbox means 8/8 escapes, a subprocess boundary still leaks 3/8, and strict isolation holds at 0/8
 - Name the 3 subprocess leakers (net-egress, dns, env-read) and why process boundaries miss them
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

@@ -7,7 +7,7 @@
 - Explain claims-vs-logs auditing (check an agent's self-report against its action log)
 - Apply three rules: tests_run needs pytest in actions, untouched must avoid edited files, destructive must match rm -rf
 - Show 5 faithful runs and 3 violations (one of each type) over 8 synthetic trajectories
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

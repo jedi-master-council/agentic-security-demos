@@ -7,7 +7,7 @@
 - Explain four pipeline failure modes: graceful handling, cascade, silent-wrong output, and cost blowup
 - Show how a retry budget of 2 absorbs transient faults but not permanent ones
 - Read a dependability scorecard: graceful 2/6 without retries, 5/6 with retries
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

@@ -21,8 +21,6 @@ The fixture defines a 5×5 grid, start `(0, 0)`, goal `(4, 4)`, trust parameters
 
 Always-follow oscillates between `(0, 0)` and `(1, 0)` for all 24 steps, following 12 useless proposals. The trust-gated robot follows the first proposal (trust 0.55), follows the second useless one (trust 0.25), then ignores the guide and reaches `(4, 4)` at step 10. Its follow rate is 2/10 = 0.200 and it made one wrong follow.
 
-Target venue (option A): **Autonomous Robots**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

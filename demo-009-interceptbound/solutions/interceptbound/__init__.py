@@ -1,6 +1,6 @@
 """
 InterceptBound: Scope- and Provenance-Bounded Autonomous Network Interception.
-ESORICS 2027 Implementation.
+Reference implementation.
 """
 
 from .scope_filter import ScopeFilter, ScopePolicy

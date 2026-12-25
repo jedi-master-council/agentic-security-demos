@@ -21,8 +21,6 @@ The metric is the size-weighted total variation distance between predicted and o
 
 On the fixture the cell-level majority has the lowest distance (0.278), persistence is next (0.389) and the global answer is worst (0.444). The floor is 0.164, below every baseline, so the ranking is not a sampling artefact.
 
-Target venue (option A): **Computers & Education**. Options B and C are the sequential fallbacks recorded in `venue.yaml`.
-
 ## Safety Notice
 
 ⚠️ **This is a teaching demonstration using synthetic fixtures only.**

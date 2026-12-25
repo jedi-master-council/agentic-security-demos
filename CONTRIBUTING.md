@@ -1,6 +1,6 @@
 # Contributing to agentic-security-demos
 
-This repository holds **120 demos** (folders `demo-001` … `demo-119` and `demo-122`): 115 teaching demos and five public pilot extracts. Demos 91–93 are simplified, synthetic teaching versions of journal-first studies listed for the venue plan; demos 94–98 are teaching extracts of research pilots, each with a journal venue ladder; demos 99–116 are public teaching extracts of further studies in the research programme. It maintains high standards for reproducibility, scientific rigor and venue alignment.
+This repository holds **120 demos** (folders `demo-001` … `demo-119` and `demo-122`): 115 teaching demos and five public pilot extracts. Demos 91–93 are simplified, synthetic teaching versions of journal-first studies; demos 94–98 are teaching extracts of research pilots; demos 99–116 are public teaching extracts of further studies in the research programme. It maintains high standards for reproducibility and scientific rigor.
 
 ## 📋 Table of Contents
 - [Code of Conduct](#code-of-conduct)
@@ -16,7 +16,7 @@ This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md). By particip
 ## 🤔 Types of Contributions
 
 ### 🔬 Research Contributions
-- **New experiments** targeting the venue scope
+- **New experiments** within the repository scope
 - **Statistical improvements** to existing analyses (pre-registered plans required)
 - **Replication studies** with independent evidence packages
 - **Adversarial extensions** with seeded, deterministic attack vectors
@@ -28,7 +28,7 @@ This project follows the [Contributor Covenant](CODE_OF_CONDUCT.md). By particip
 - Dependency updates (security patches prioritized)
 
 ### 📚 Documentation
-- Venue-specific reproduction guides
+- Reproduction guides
 - Statistical method explanations
 - API documentation with examples
 
@@ -85,9 +85,8 @@ All research contributions **must** include:
 - Power analysis for sample sizes
 - Sensitivity analyses for key assumptions
 
-### Venue Alignment
-Each repo maintains venue-specific alignment docs:
-- Target venue requirements (page limits, anonymity, artifact eval)
+### Claim Alignment
+Each repo maintains alignment docs:
 - Claim-to-evidence mapping
 - Reviewer anticipation (common objections addressed)
 
@@ -141,7 +140,7 @@ Follow [Conventional Commits](https://www.conventionalcommits.org/):
 
 **Examples:**
 ```
-evidence(agentic-security-demos): add frozen evidence for the multi-venue submission v3
+evidence(agentic-security-demos): add frozen evidence v3
 stats(agentic-security-demos): update power analysis for battery (n=200)
 feat(agentic-security-demos): add new detection rule for injection variant
 fix(agentic-security-demos): resolve eBPF map collision in capture_admission
@@ -151,7 +150,7 @@ fix(agentic-security-demos): resolve eBPF map collision in capture_admission
 - [ ] **Evidence package** uploaded to Zenodo (draft DOI in PR description)
 - [ ] **Analysis plan** pre-registered (if statistical claims)
 - [ ] **Tests** added/updated with ≥90% coverage
-- [ ] **Documentation** updated (README, venue alignment, CHANGELOG.md)
+- [ ] **Documentation** updated (README, CHANGELOG.md)
 - [ ] **CHANGELOG.md** updated under `## Unreleased`
 - [ ] **CI passes** on all supported Python versions
 
@@ -159,7 +158,7 @@ fix(agentic-security-demos): resolve eBPF map collision in capture_admission
 1. **Automated checks** (CI, pre-commit, coverage)
 2. **Maintainer review** (code quality, research standards)
 3. **Statistical review** (for evidence/stats changes)
-4. **Venue alignment review** (for demo-level changes)
+4. **Scope review** (for demo-level changes)
 5. **Merge** (squash commits, preserve evidence trail)
 
 ---

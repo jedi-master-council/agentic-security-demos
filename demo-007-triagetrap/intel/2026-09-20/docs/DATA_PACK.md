@@ -1,6 +1,5 @@
 # DATA_PACK — `demo-7-agentic-malware-triage`
 
-**Venue:** RAID (SEPARATION: malware triage ≠ demo-011 reporting)  
 **Core claim:** Agentic malware triage: LLM/agent pipelines for family/label triage under analyst-assist constraints.  
 **Gap:** SEPARATION from demo-011 mandatory. Needs feature-level malware corpora (EMBER-class), not IPI reporting datasets.  
 **Generated:** 2026-09-20 10:30 CEST (Europe/Skopje)  

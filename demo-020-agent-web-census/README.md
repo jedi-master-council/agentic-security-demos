@@ -7,7 +7,7 @@
 - Explain agent-facing web measurement (which sites publish agent directives, which carry injections)
 - Tally adoption (either directive flag) and exposure (injection text) over 10 synthetic sites
 - Show adoption 4/10 and injections 2/10, both injections on low-popularity sites
-- Distinguish this teaching toy from the research study it illustrates (in progress or under peer review; its data and results are not released here)
+- Distinguish this teaching toy from the research study it illustrates (its data and results are not released here)
 
 <!-- BEGIN generated: how-it-works (tools/figures/docs.py) -->
 ## How it works

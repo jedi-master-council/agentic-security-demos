@@ -168,7 +168,6 @@ nav:
     - Learned Quantum Checking: demos/118-learned-quantum-checking.md
     - PQ Delegation Chains: demos/119-pq-delegation-chains.md
     - Certified Randomness: demos/122-certified-randomness.md
-  - Venue Map: venues.md
   - Course:
     - Course Guide: course/COURSE_GUIDE.md
     - Lab 00 — Setup: course/lab-00-setup.md

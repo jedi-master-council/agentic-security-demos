@@ -26,7 +26,6 @@ A ready-to-run session for a class, reading group or internal training day. Ever
 
 - Run `make verify-safety` before the session and again at the end.
 - Pair participants; one runs the commands, the other records the claim and its limit.
-- Keep the venue map open in a second tab: [Venue Map](../venues.md).
 - Do not present any toy result as evidence about a real system, dataset or population.
 
 ## After the workshop
