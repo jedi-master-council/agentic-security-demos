@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (portfolio sync, 25 December 2026)
+- Re-checked all 122 demo repositories against GitHub and GitLab. All 122 fetched cleanly and both hosts carry identical branch sets for every repository.
+- Fast-forward pushes sent 12 commits across eight inactive demo repositories to both hosts: demos 31, 42, 48, 55, 74, 86, 88 and 94. No force-push, history rewrite or branch deletion was used.
+- At the evening snapshot 62 demo repositories were active within the previous 60 minutes and were skipped under the sync rule; seven of them remain ahead of both hosts by 1–3 commits each. The snapshot has 1,311 uncommitted entries across 118 repositories, left untouched; four repositories are clean. Demo 37's known stray `core.fsmonitor=false` branch remains on neither host.
+- The public catalogue is unchanged at 120 demos (115 teaching demos and five pilot extracts) with 1,120 tests (1,119 passed, one expected failure).
+
 ### Fixed (25 December 2026)
 - Root `Makefile`: `DEMO=1`, `DEMO=01` and `DEMO=001` now select the matching three-digit demo folder on GNU Make 4.4, so the Reproducibility Verification workflow can run every demo.
 
