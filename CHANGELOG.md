@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (portfolio sync, 26 December 2026)
+- Re-checked all 122 demo repositories against GitHub and GitLab; all 154 local git repositories fetched with no failures. Both hosts carry the same branch names for every demo repository except 12 GitHub-only `git-clone/*` branches, which were left untouched; demo 37's known stray `core.fsmonitor=false` branch remains on neither host.
+- Fast-forward pushes sent two commits across two inactive demo repositories to both hosts: demo-1 (`main`, `88c4f3f..4f7554b`) and demo-2 (`main`, `04aca61..70cc252`). Demo-2 left the 60-minute window at 22:12 UTC and was pushed after re-check. No force-push, history rewrite or branch deletion was used.
+- At the 22:12 UTC audit 98 demo repositories were level on both hosts and 24 were non-level: inactive demo-1 (pushed next) and 23 active repositories. At the 22:15 UTC snapshot 49 demo repositories were active within the previous 60 minutes and were skipped; 22 active repositories remained ahead on both hosts by 1–3 commits each. The snapshot has 1,545 uncommitted entries across all 122 repositories, left untouched; no repository was clean.
+- The GitHub venue-table commits through `ea98f7e` (pull requests #29 and #30) were fast-forwarded into local `main` and pushed to GitLab along with this sync's changelog commit. The public catalogue still has 120 demo folders (115 teaching demos and five pilot extracts); no catalogue file changed in this sync apart from this changelog.
+
 ### Changed (venue table, 26 December 2026)
 - Updated the target-venue table for 70 demos: new first choices for demos 22, 41, 63, 82, 88, 89, 93 and 109; a fallback venue replaced or filled in 54 rows; and a first, a second and a third option for the eight demos that had none recorded. Venue names are targets only.
 
