@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed (venue table, 26 December 2026)
+- Updated the target-venue table for 69 demos: new first choices for demos 22, 41, 63, 82, 88, 89, 93 and 109; a fallback venue replaced or filled in 53 rows; and a first, a second and a third option for the eight demos that had none recorded. Venue names are targets only.
+
 ### Changed (portfolio sync, 25 December 2026)
 - Re-checked all 122 demo repositories against GitHub and GitLab. All 122 fetched cleanly and both hosts carry identical branch sets for every repository.
 - Fast-forward pushes sent 15 commits across nine inactive demo repositories to both hosts: demos 23, 31, 42, 48, 55, 74, 86, 88 and 94. Demo-23 was pushed at 18:53 UTC after it left the 60-minute window. No force-push, history rewrite or branch deletion was used.
