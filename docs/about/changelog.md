@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed (venue table, 26 December 2026)
-- Updated the target-venue table for 69 demos: new first choices for demos 22, 41, 63, 82, 88, 89, 93 and 109; a fallback venue replaced or filled in 53 rows; and a first, a second and a third option for the eight demos that had none recorded. Venue names are targets only.
+- Updated the target-venue table for 70 demos: new first choices for demos 22, 41, 63, 82, 88, 89, 93 and 109; a fallback venue replaced or filled in 54 rows; and a first, a second and a third option for the eight demos that had none recorded. Venue names are targets only.
 
 ### Fixed (25 December 2026)
 - Root `Makefile`: `DEMO=1`, `DEMO=01` and `DEMO=001` now select the matching three-digit demo folder on GNU Make 4.4, so the Reproducibility Verification workflow can run every demo.
